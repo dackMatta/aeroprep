@@ -1,0 +1,3939 @@
+{
+ "module": "M17",
+ "questions": [
+  {
+   "exam": 519,
+   "n": 187,
+   "topic": "17.1",
+   "text": "High speed propellers are designed to.",
+   "opts": [
+    "operate at supersonic tip speeds.",
+    "rotate at high RPM.",
+    "operate at high forward speeds."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 188,
+   "topic": "17.1",
+   "text": "When in the windmill position ATM.",
+   "opts": [
+    "assists CTM.",
+    "opposes CTM.",
+    "is not related to CTM."
+   ],
+   "answer": 0,
+   "explain": "ATM normally increases blade angle but in the windmill condition reverses and assists CTM",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 189,
+   "topic": "17.1",
+   "text": "The optimum angle for a fixed pitch propeller is.",
+   "opts": [
+    "15 degrees.",
+    "6 - 10 degrees.",
+    "2 - 4 degrees."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson A&P Powerplant Page 12-4 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 190,
+   "topic": "17.1",
+   "text": "A left handed propeller is one that.",
+   "opts": [
+    "rotates clockwise when viewed from the front.",
+    "is fitted to an engine on the left side of the aircraft.",
+    "rotates clockwise when viewed from the rear."
+   ],
+   "answer": 0,
+   "explain": "Left hand propeller rotates anticlockwise when viewed from the rear.http://www.baypropeller.com/parts.html",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 191,
+   "topic": "17.1",
+   "text": "Forces acting on a propeller are.",
+   "opts": [
+    "torsion, tension and thrust.",
+    "centrifugal, twisting, and bending.",
+    "torque, thrust and centrifugal."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Powerplant Page 12-5 to 127 refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 192,
+   "topic": "17.1",
+   "text": "The blade angle at the root is.",
+   "opts": [
+    "less than the tip.",
+    "greater than the tip.",
+    "same from tip to root."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 13 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 193,
+   "topic": "17.1",
+   "text": "What force on a propeller blade turns the blades to a fine pitch?.",
+   "opts": [
+    "Torque.",
+    "CTM.",
+    "ATM."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 15 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 194,
+   "topic": "17.1",
+   "text": "The purpose of propeller twist is.",
+   "opts": [
+    "to maintain Angle of Attack at the same value along the blade.",
+    "to maintain Blade Angle along the blade.",
+    "coarsen the blade angle at the root."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 13 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 195,
+   "topic": "17.1",
+   "text": "The forces acting on a propeller blade are.",
+   "opts": [
+    "thrust, aerodynamic and tension.",
+    "thrust and torque.",
+    "bending, twisting and centrifugal."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer Jepperson Powerplant Page 125 to 7",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 196,
+   "topic": "17.1",
+   "text": "Blade angle at the root is.",
+   "opts": [
+    "master blade angle.",
+    "high.",
+    "low."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control Pages 55-58 Refer",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 197,
+   "topic": "17.1",
+   "text": "Blade angle is taken from the chord and.",
+   "opts": [
+    "plane of rotation.",
+    "propeller shaft.",
+    "relative airflow."
+   ],
+   "answer": 0,
+   "explain": "Jepperson Aircraft Propellers and Control ",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 198,
+   "topic": "17.1",
+   "text": "What forces act on a propeller blade?.",
+   "opts": [
+    "Bending, CTM and ATM.",
+    "Bending, thrust, torque.",
+    "Thrust and torque."
+   ],
+   "answer": 0,
+   "explain": "Refer Jepperson Aircraft Propellers and Controls Page 14-15 Note Thrust and Torque are both",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 199,
+   "topic": "17.1",
+   "text": "CTM will.",
+   "opts": [
+    "try to bend the blade away from the engine.",
+    "turn the blade about the lateral axis.",
+    "cause the tips to rotate at supersonic speeds."
+   ],
+   "answer": 1,
+   "explain": "Jepperson Aircraft Propellers and Controls page Page 15 refers. Explanation.Jepperson A & P Powerplant Page 126",
+   "source": "bank 2"
+  },
+  {
+   "exam": 520,
+   "n": 200,
+   "topic": "17.1",
+   "text": "A rotating propeller imparts rearwards motion to a.",
+   "opts": [
+    "small mass of air at high velocity.",
+    "large mass of air at low velocity.",
+    "small mass of air at low velocity."
+   ],
+   "answer": 1,
+   "explain": "Reference: Kermode Mechanics of Flight Fig 4.4 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 201,
+   "topic": "17.1",
+   "text": "From reverse pitch, to return to normal pitch it.",
+   "opts": [
+    "passes through coarse then fine.",
+    "passes through coarse.",
+    "passes through fine."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 202,
+   "topic": "17.1",
+   "text": "Propeller efficiency is.",
+   "opts": [
+    "the ratio of output speed to input propeller speed.",
+    "the ratio of the work applied to the geometric pitch to useful work on the C.S.U.",
+    "the ratio of the useful work done by the propeller to work done by the engine on the propeller."
+   ],
+   "answer": 2,
+   "explain": "Reference: Kermode Mechanics of Flight Page 134 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 203,
+   "topic": "17.1",
+   "text": "When in reverse pitch, CTM will tend to move the propeller blades towards.",
+   "opts": [
+    "a position depending on rpm.",
+    "a positive pitch.",
+    "a negative pitch."
+   ],
+   "answer": 1,
+   "explain": "CTM always rotates towards the plane of rotation",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 204,
+   "topic": "17.1",
+   "text": "Geometric Pitch is the distance moved.",
+   "opts": [
+    "in one revolution when slip is maximum.",
+    "in one revolution.",
+    "in one revolution without slip."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls page 15. CTM increases as a function of Centrifugal",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 205,
+   "topic": "17.1",
+   "text": "If the blade angle is increased.",
+   "opts": [
+    "the pitch becomes finer.",
+    "the pitch becomes coarser.",
+    "lateral stability decreases."
+   ],
+   "answer": 1,
+   "explain": "Pitch is an alternative name for blade angle",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 206,
+   "topic": "17.1",
+   "text": "As propeller rotation speed increases the centrifugal turning moment on the blades will.",
+   "opts": [
+    "decrease.",
+    "increase.",
+    "remain constant through r.p.m. range."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls page 15 refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 207,
+   "topic": "17.1",
+   "text": "As a propeller blade moves through the air, forces are produced, which are known as.",
+   "opts": [
+    "lift and drag.",
+    "lift and torque.",
+    "thrust and torque."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 208,
+   "topic": "17.1",
+   "text": "The angle between the resultant airflow direction and the propeller blade plane of rotation is known as.",
+   "opts": [
+    "angle of attack.",
+    "helix angle or angle of advance.",
+    "blade angle."
+   ],
+   "answer": 1,
+   "explain": "The helix angle is the angle between the plane of rotation and the relative airflow",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 209,
+   "topic": "17.1",
+   "text": ".Propeller blade angle.",
+   "opts": [
+    "is constant along the blade length.",
+    "decreases from root to tip.",
+    "increases from root to tip."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Fig 11-33 refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 521,
+   "n": 210,
+   "topic": "17.1",
+   "text": "Coarse pitch is used for.",
+   "opts": [
+    "landing and power checks.",
+    "take off and climb.",
+    "maximum economical cruise in level flight."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls page 30 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 211,
+   "topic": "17.1",
+   "text": "Effective pitch is.",
+   "opts": [
+    "geometric pitch plus slip.",
+    "distance moved in one revolution.",
+    "pitch measured at the master station."
+   ],
+   "answer": 1,
+   "explain": "Effective pitch is geometric pitch minus slip",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 212,
+   "topic": "17.1",
+   "text": "A windmilling Propeller has.",
+   "opts": [
+    "a small negative angle of attack.",
+    "a small positive angle of attack.",
+    "a small positive blade angle."
+   ],
+   "answer": 0,
+   "explain": "Windmilling occurs with a small negative AoA and a small positive blade angle",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 213,
+   "topic": "17.1",
+   "text": "Windmilling causes.",
+   "opts": [
+    "propeller underspeeding.",
+    "Centrifugal Twisting Moment.",
+    "maximum propeller drag."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 214,
+   "topic": "17.1",
+   "text": "Torque acts.",
+   "opts": [
+    "in the same direction as the plane of rotation.",
+    "in opposition to the direction of rotation.",
+    "at right angles to the plane of rotation."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 15 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 215,
+   "topic": "17.1",
+   "text": "The purpose of blade twist is to.",
+   "opts": [
+    "reduce angle of attack at the blade root.",
+    "to even out thrust distribution across the propeller.",
+    "to ensure that tip speed does not go faster than Mach 1."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 14 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 216,
+   "topic": "17.1",
+   "text": "Thrust is greatest.",
+   "opts": [
+    "in the first 50%.",
+    "the same all along the length.",
+    "at 70 to 80% of propeller length."
+   ],
+   "answer": 2,
+   "explain": "Beyond this point the blade chord is reduced to lessen tip thrust",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 217,
+   "topic": "17.1",
+   "text": "CTM changes the pitch of a blade.",
+   "opts": [
+    "bending forward.",
+    "about its twisting axis.",
+    "towards the feather plane."
+   ],
+   "answer": 1,
+   "explain": "CTM reduces pitch towards the plane of rotation, about the twisting axis",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 218,
+   "topic": "17.1",
+   "text": "The velocity of the slipstream behind the aircraft in relation to the ambient air is.",
+   "opts": [
+    "equal.",
+    "less.",
+    "greater."
+   ],
+   "answer": 2,
+   "explain": "If there was not a difference then no thrust would be produced. T = mass ( Vout-Vin)",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 219,
+   "topic": "17.1",
+   "text": "High speed aerofoils are employed at.",
+   "opts": [
+    "the root.",
+    "the master station.",
+    "the tips."
+   ],
+   "answer": 2,
+   "explain": "On helicopters they are called BERP tips",
+   "source": "bank 2"
+  },
+  {
+   "exam": 522,
+   "n": 220,
+   "topic": "17.1",
+   "text": "A right hand propeller.",
+   "opts": [
+    "is always fitted to the starboard engine.",
+    "rotates clockwise when viewed from the rear.",
+    "rotates clockwise when viewed from the front."
+   ],
+   "answer": 1,
+   "explain": "Left or right is determined by sitting in the cockpit and viewing the rotation. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 221,
+   "topic": "17.1",
+   "text": "Given that blade angle is measured from the centre of the hub, the blade angle at the hub is considered to be.",
+   "opts": [
+    "highest.",
+    "Master Station value.",
+    "lowest."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer to Jeppesen Aircraft Propellers and controls page 13",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 222,
+   "topic": "17.1",
+   "text": "A windmilling propeller will create.",
+   "opts": [
+    "more drag in coarse pitch.",
+    "more drag in fine pitch.",
+    "more drag in feather."
+   ],
+   "answer": 1,
+   "explain": "A windmilling propeller is always in fine pitch",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 223,
+   "topic": "17.1",
+   "text": "The chord line of a propeller is.",
+   "opts": [
+    "a line joining the tip to the root of the blade.",
+    "a line joining the tips of the blades.",
+    "a line joining the leading and trailing edges."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 224,
+   "topic": "17.1",
+   "text": "The plane of rotation is defined as.",
+   "opts": [
+    "the plane in which thrust force acts.",
+    "the plane in which the propeller rotates.",
+    "the angle at which the blade strikes the airflow."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 225,
+   "topic": "17.1",
+   "text": "Thrust bending force on a propeller blade.",
+   "opts": [
+    "tends to bend the propeller blade forward at the tip.",
+    "can be used in propeller design to reduce some operation stress.",
+    "intensifies the centrifugal forces to some degrees."
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 226,
+   "topic": "17.1",
+   "text": "What conditions are applied to a propeller blade windmilling?.",
+   "opts": [
+    "Negative angle of attack, thrust positive.",
+    "Negative angle of attack, thrust negative.",
+    "Positive angle of attack, thrust negative."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 227,
+   "topic": "17.1",
+   "text": "The primary purpose of a feathering propeller is to.",
+   "opts": [
+    "prevent propeller damage when an engine fails in flight.",
+    "eliminate the drag created by a windmilling propeller when an engine fails in flight.",
+    "prevent further engine damage when an engine fails in flight."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 228,
+   "topic": "17.1",
+   "text": "Metal at the tip and along the leading edge of a wooden propeller is.",
+   "opts": [
+    "for Anti-icing.",
+    "for balancing.",
+    "for protection."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control page 18 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 229,
+   "topic": "17.2",
+   "text": "A fibreglass composite blade.",
+   "opts": [
+    "will never be struck by lighting.",
+    "requires lightning strike protection.",
+    "does not require lightning strike protection."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 523,
+   "n": 230,
+   "topic": "17.2",
+   "text": "The timber most often used today for propeller construction is.",
+   "opts": [
+    "birch.",
+    "balsa.",
+    "spruce."
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 231,
+   "topic": "17.2",
+   "text": "Electronic torque measuring systems utilise.",
+   "opts": [
+    "stress gauges in the reduction gear.",
+    "strain gauges in the reduction gear.",
+    "pressure transducers in the reduction gear."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 232,
+   "topic": "17.2",
+   "text": "Low torque sensing is used to.",
+   "opts": [
+    "initiate auto-feather.",
+    "increase power.",
+    "increase pitch."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 135",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 233,
+   "topic": "17.2",
+   "text": "Torque sensing is used to.",
+   "opts": [
+    "synchronise blade angle.",
+    "reduce drag.",
+    "reduce drag following engine shutdown."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls page 135 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 234,
+   "topic": "17.2",
+   "text": "The propeller is 'feathered' when the blades are at.",
+   "opts": [
+    "0° to plane of rotation.",
+    "20° to plane of rotation.",
+    "90° to plane of rotation."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls page 75 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 235,
+   "topic": "17.2",
+   "text": "The thrust of a propeller is normally taken by the.",
+   "opts": [
+    "front bearing in the reduction gear.",
+    "propeller rear cone.",
+    "torque meter."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson A&P Powerplant Page 130/1-31 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 236,
+   "topic": "17.2",
+   "text": "On which type of turbo-propeller would you expect to find a parking brake?.",
+   "opts": [
+    "Compounded twin spool.",
+    "Direct coupled twin spool.",
+    "Free turbine."
+   ],
+   "answer": 2,
+   "explain": "The parking brake stops the propeller rotating when the engine is stopped",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 237,
+   "topic": "17.2",
+   "text": "What does the torquemeter reading indicate in a gas turbine engine?.",
+   "opts": [
+    "Torque reaction at the reduction gear.",
+    "The ratio between engine thrust and engine torque.",
+    "Engine torque."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 55 refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 238,
+   "topic": "17.2",
+   "text": "The gear segments on the blade roots of a hydromatic propeller mesh with the.",
+   "opts": [
+    "moving cam.",
+    "torque tubes and eye bolts.",
+    "stationary cam."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson A&P Powerplant Page 1216 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 239,
+   "topic": "17.2",
+   "text": "A propeller is centralised on the propeller shaft by.",
+   "opts": [
+    "the rear pre-load shims.",
+    "the front git seal.",
+    "the front and rear cones."
+   ],
+   "answer": 2,
+   "explain": "Reference: Front and rear cones - Jepperson Aircraft Propellers and Controls",
+   "source": "bank 2"
+  },
+  {
+   "exam": 524,
+   "n": 240,
+   "topic": "17.2",
+   "text": "Reduction gearing allows the.",
+   "opts": [
+    "blade tips to operate below the speed of sound.",
+    "blade tips to operate above the speed of sound.",
+    "blade tips to rotate slower than the root of the propeller blade."
+   ],
+   "answer": 0,
+   "explain": "Propellers always operate slower than the engine to ensure the blade tips do not go sonic",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 241,
+   "topic": "17.2",
+   "text": "When fitting a propeller to a tapered shaft.",
+   "opts": [
+    "ensure fully seated.",
+    "locate the master spline.",
+    "ensure the master spline and blade alignment are in accordance with the MM."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 29 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 242,
+   "topic": "17.2",
+   "text": "What is the purpose of small holes at the tip of wooden propellers?.",
+   "opts": [
+    "Balancing.",
+    "Drainage.",
+    "Pivot points used during manufacture."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 143 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 243,
+   "topic": "17.2",
+   "text": "The thrust face of a propeller blade is the.",
+   "opts": [
+    "blade back or curved side.",
+    "blade face or flat side.",
+    "root to which the gear segment is fitted."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson A&P Powerplant Fig 12-16 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 244,
+   "topic": "17.2",
+   "text": "A turbo-prop engine.",
+   "opts": [
+    "uses a spur gear reduction system.",
+    "uses an epicyclic reduction gear system.",
+    "does not require a reduction gear system due to the propshaft being driven from the low speed compressor."
+   ],
+   "answer": 1,
+   "explain": "All large engines use Epicyclic reduction gearing",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 245,
+   "topic": "17.2",
+   "text": "Total power of a turbo-prop engine is measured in.",
+   "opts": [
+    "Shaft Horsepower (SHP).",
+    "Brake Horsepower (BHP).",
+    "Equivalent Shaft Horsepower (ESHP)."
+   ],
+   "answer": 2,
+   "explain": "ESHP is SHP plus residual thrust",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 246,
+   "topic": "17.2",
+   "text": "The disadvantage of using reverse pitch on a turbo-propeller engine is.",
+   "opts": [
+    "exhaust gas ingestion , high gas temperature and debris ingestion.",
+    "high gas temperature.",
+    "debris ingestion."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson A&P Powerplant page 1233 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 247,
+   "topic": "17.2",
+   "text": "A compound twin spool engine is.",
+   "opts": [
+    "turbo prop twin spool compressor.",
+    "LP Compressor driven by a free turbine.",
+    "turbo prop propeller driven by a power turbine."
+   ],
+   "answer": 0,
+   "explain": "Reference: Rolls Royce Jet Engine Page 5 refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 248,
+   "topic": "17.2",
+   "text": "With the engine stationary the indication that the propeller is in ground fine pitch is.",
+   "opts": [
+    "flight fine pitch stop lever withdrawn.",
+    "blade and spinner markings aligned.",
+    "below stop warning light on."
+   ],
+   "answer": 1,
+   "explain": "Unattributed notes",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 249,
+   "topic": "17.2",
+   "text": "When the power lever on a turbo prop engine is moved from ground idle to flight fine the fuel flow increases and the blade angle.",
+   "opts": [
+    "increases.",
+    "remains the same.",
+    "decreases."
+   ],
+   "answer": 0,
+   "explain": "Ground idle is a lower pitch than flight idle",
+   "source": "bank 2"
+  },
+  {
+   "exam": 525,
+   "n": 250,
+   "topic": "17.2",
+   "text": "How is the blade station measured?.",
+   "opts": [
+    "In inches from the centre of the hub.",
+    "As a percentage of blade length from the tip.",
+    "In inches from the tip."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 10 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 251,
+   "topic": "17.2",
+   "text": "The oil used in the torquemeter system is.",
+   "opts": [
+    "engine oil pressure boosted by a pump driven off the reduction gear.",
+    "DTD 5 8 5.",
+    "PCU oil pressure."
+   ],
+   "answer": 0,
+   "explain": "Rolls Royce The Jet Engine Fig 12-4 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 252,
+   "topic": "17.2",
+   "text": "Which type of turboprop engine is practically free from surge and requires low power for starting?.",
+   "opts": [
+    "Compound twin spool.",
+    "Directly coupled.",
+    "One using a centrifugal compressor."
+   ],
+   "answer": 0,
+   "explain": "Reference: Rolls Royce The Jet Engine page 5 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 253,
+   "topic": "17.2",
+   "text": "Blade stations are measured from the.",
+   "opts": [
+    "tip.",
+    "centre of the hub.",
+    "shank."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 13 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 254,
+   "topic": "17.2",
+   "text": "With a multi-engined aircraft the torque pressure would be.",
+   "opts": [
+    "same on all engines.",
+    "There is only one gauge for all engines.",
+    "similar on all engines."
+   ],
+   "answer": 0,
+   "explain": "All engines are synchronised to the same RPM and are travelling at the same forward speed",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 255,
+   "topic": "17.2",
+   "text": "A two position prop uses.",
+   "opts": [
+    "high pitch for take off, low pitch for climb and descent and high pitch for cruise.",
+    "high pitch for take off and low pitch for cruise.",
+    "low pitch for take off and climb and high pitch for cruise."
+   ],
+   "answer": 2,
+   "explain": "Jepperson aircraft propellers and controls Page 49 Refers. A. during landing. B. during take off. C. in the cruise. Correct Ans-in the cruise. Explanation.Jepperson Aircraft Propellers and Controls Page 136 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 256,
+   "topic": "17.2",
+   "text": "If torque pressure fell to zero during the cruise what would indicate that the gauge had failed?.",
+   "opts": [
+    "Engine would auto feather.",
+    "Engine would overspeed.",
+    "Engine would continue to run."
+   ],
+   "answer": 2,
+   "explain": "Auto feather would engage if torque had actually failed, but if it is just the gauge, then the engine would be unaffected",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 257,
+   "topic": "17.2",
+   "text": "The purpose of using reverse pitch propellers is to.",
+   "opts": [
+    "provide aerodynamic breaking.",
+    "reverse the direction of rotation of the propeller.",
+    "allow aircraft to taxi backwards."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson aircraft propellers and controls Page 97 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 258,
+   "topic": "17.2",
+   "text": "A propeller operating in the Beta range is operating between.",
+   "opts": [
+    "coarse and flight fine pitch.",
+    "maximum reverse pitch and Flight idle pitch.",
+    "Flight Idle and Ground Idle."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jeppesen Aircraft Propellers and controls page 108 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 259,
+   "topic": "17.2",
+   "text": "The CSU oil pump is provided to.",
+   "opts": [
+    "boost engine oil pressure to increase pitch.",
+    "boost engine oil pressure to alter pitch.",
+    "boost engine oil pressure to decrease pitch."
+   ],
+   "answer": 2,
+   "explain": "A CSU is used on a single acting propeller system. Spring pressure + counterweights move it to coarse pitch",
+   "source": "bank 2"
+  },
+  {
+   "exam": 526,
+   "n": 260,
+   "topic": "17.2",
+   "text": "Counterweights are used to.",
+   "opts": [
+    "balance the blades.",
+    "counteract the CTM of the blades.",
+    "counter the ATM of the blades."
+   ],
+   "answer": 1,
+   "explain": "The counterweights are seen on single acting propeller systems",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 261,
+   "topic": "17.2",
+   "text": "The RPM of a windmilling propeller is primarily related to.",
+   "opts": [
+    "EAS.",
+    "TAS.",
+    "IAS."
+   ],
+   "answer": 1,
+   "explain": "Relative airflow is a function of rotational speed and TAS.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 262,
+   "topic": "17.2",
+   "text": "In blade station numbering the stations nearest the hub are.",
+   "opts": [
+    "lowest.",
+    "datum.",
+    "highest."
+   ],
+   "answer": 0,
+   "explain": "Blade stations are measured in inchesfrom the hub",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 263,
+   "topic": "17.2",
+   "text": "Turbo-prop engines require a slightly higher viscosity oil than a turbo-jet engine due to.",
+   "opts": [
+    "higher engine rpm.",
+    "reduction gear and propeller pitch chang mechanism.",
+    "lower engine rpm."
+   ],
+   "answer": 1,
+   "explain": "The mechanical gear system exerts higher forces on the lubricant. C. the camber face. Correct Ans-the flat face. Explanation.The pressure face is the thrust face or blade face. They all mean the same",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 264,
+   "topic": "17.2",
+   "text": "A propeller mounted forward of the engine is known as.",
+   "opts": [
+    "a tractor propeller.",
+    "a pusher propeller.",
+    "hydromatic propeller."
+   ],
+   "answer": 0,
+   "explain": "A tractor propeller pulls the aircraft through the air",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 265,
+   "topic": "17.2",
+   "text": "Contra-rotating propellers are.",
+   "opts": [
+    "propellers on a twin engined aircraft revolving in opposite directions.",
+    "two propellers on the same shaft on one engineeach revolving in a different direction.",
+    "propellers geared to rotate in the opposite direction to the engine."
+   ],
+   "answer": 1,
+   "explain": "Enables extra power to be absorbed",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 266,
+   "topic": "17.2",
+   "text": "An aerodynamic braking propeller goes through.",
+   "opts": [
+    "the feathered pitch position to act as a brake.",
+    "the fine pitch position to act as a brake.",
+    "the coarse pitch position to act as a brake."
+   ],
+   "answer": 1,
+   "explain": "You must go through fine to get to reverse- the braking position. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 267,
+   "topic": "17.2",
+   "text": "The propulsive efficiency of a propellerturbine engine is higher than that of a jet-turbine engine at aircraft speeds.",
+   "opts": [
+    "above approximately 450 mph.",
+    "within the range 450 mph and 700 mph.",
+    "below approximately 450 mph."
+   ],
+   "answer": 2,
+   "explain": "Turbo props are used only below 450 kts as the prop becomes inefficient above this",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 268,
+   "topic": "17.2",
+   "text": "A propeller has the requirement of a.",
+   "opts": [
+    "manufacturers data plate.",
+    "batch number.",
+    "type certificate or equivalent certificate."
+   ],
+   "answer": 2,
+   "explain": "Reference: JAR 25.905 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 269,
+   "topic": "17.2",
+   "text": "Variable pitch propellers are used because they are.",
+   "opts": [
+    "have peak efficiency over a greater speed range.",
+    "reduce vibration and noise.",
+    "more economical."
+   ],
+   "answer": 0,
+   "explain": "range from 150-350 kts",
+   "source": "bank 2"
+  },
+  {
+   "exam": 527,
+   "n": 270,
+   "topic": "17.2",
+   "text": "What is the ground clearance for a Tricycle Geared Aircraft?.",
+   "opts": [
+    "9 inches.",
+    "7 inches.",
+    "1 inch."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 9 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 271,
+   "topic": "17.2",
+   "text": "In a variable pitch propeller system, a decrease in propeller RPM will alter the angle of attack on the blade to.",
+   "opts": [
+    "increase negative torque.",
+    "decrease angle of attack.",
+    "increase angle of attack."
+   ],
+   "answer": 1,
+   "explain": "The blade fines off to maintain RPM",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 272,
+   "topic": "17.2",
+   "text": "To achieve reverse pitch the blade angle must be.",
+   "opts": [
+    "more than 17°.",
+    "less than 0°.",
+    "more than 90°."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 97 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 273,
+   "topic": "17.2",
+   "text": "Centrifugal latches are fitted to lock the propeller.",
+   "opts": [
+    "when stationary.",
+    "in the feathered position.",
+    "in the fine pitch position."
+   ],
+   "answer": 0,
+   "explain": "Used on lightweight single acting propeller systems; latches are used on shutdown to stop spring pressure pushing the blades to the feather position thus making the load on the engine excessive for the next start. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 274,
+   "topic": "17.2",
+   "text": "Counterweights are fitted to blade root to.",
+   "opts": [
+    "counteract ATM.",
+    "counteract CTM.",
+    "assist blade to move to fine pitch."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 71 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 275,
+   "topic": "17.2",
+   "text": "The limits for blade angle are controlled by pitch stops on the.",
+   "opts": [
+    "blade root.",
+    "propeller shaft.",
+    "cylinder."
+   ],
+   "answer": 2,
+   "explain": "Reference: eppersen Aircraft Propellers and Controls Page 81-83 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 276,
+   "topic": "17.2",
+   "text": "The range of angles of a VP propeller is usually limited by.",
+   "opts": [
+    "the fine pitch position.",
+    "coarse and fine pitch stops.",
+    "the feathering angle."
+   ],
+   "answer": 1,
+   "explain": "A Variable Pitch (VP) propeller will have at least 2 stops- coarse and fine; although sophisticated types also have ground fine and reverse pitch stops",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 277,
+   "topic": "17.2",
+   "text": "The purpose of fine pitch stop is to.",
+   "opts": [
+    "maintain maximum RPM at takeoff.",
+    "maintain constant speed in flight.",
+    "prevent the propeller moving below flight fine pitch in flight."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAIP's Leaflet PL/1-1 para 5.2.2 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 278,
+   "topic": "17.2",
+   "text": "Which best describes a Variable Pitch propeller?.",
+   "opts": [
+    "Its blade angles are set with an automatic system with which the pilot has no input.",
+    "Its blade angles can only be set on the ground.",
+    "The blade angles can be changed in flight."
+   ],
+   "answer": 2,
+   "explain": "propellers which can only be adjusted on the ground are known as 'ground adjustable' not 'variable pitch'",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 279,
+   "topic": "17.2",
+   "text": "The holding coil of a hydromatic propeller feathering button switch holds a relay closed that applies power to the propeller.",
+   "opts": [
+    "governor.",
+    "feathering pump motor.",
+    "dome feathering mechanism."
+   ],
+   "answer": 1,
+   "explain": "The feathering pump is required as the existing pressure from the engine will be decaying. The pump is held energised until the prop feather switches sense that the propeller has reached the feather position",
+   "source": "bank 2"
+  },
+  {
+   "exam": 528,
+   "n": 280,
+   "topic": "17.2",
+   "text": "The primary purpose of the front and rear cones for propellers that are installed on splined shafts is to.",
+   "opts": [
+    "reduce stresses between the splines of the propeller and the splines of the shaft.",
+    "prevent metal-to-metal contact between the propeller and the splined shaft.",
+    "position the propeller hub on the splined shaft."
+   ],
+   "answer": 2,
+   "explain": "Reference: AC65-12A. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 529,
+   "n": 281,
+   "topic": "17.2",
+   "text": "The constant-speed control unit is also called a.",
+   "opts": [
+    "propeller pitch control.",
+    "accumulator.",
+    "governor."
+   ],
+   "answer": 2,
+   "explain": "NIL.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 116,
+   "topic": "17.3",
+   "text": "When the compressive force on a speeder spring is reduced, the propeller blades will.",
+   "opts": [
+    "remain fixed.",
+    "coarsen.",
+    "fine off."
+   ],
+   "answer": 1,
+   "explain": "Aircraft Propellers and Controls",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 117,
+   "topic": "17.3",
+   "text": "A hydraulic pitch lock is utilised in a hydromatic propeller to.",
+   "opts": [
+    "prevent the propeller overspeeding in the event of oil supply failure.",
+    "lock out the course pitch oil line in the event of underspeeding.",
+    "lock out the fine pitch oil line in the event of overspeeding."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls page 136",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 118,
+   "topic": "17.3",
+   "text": "When in the beta range, the propeller pitch is controlled.",
+   "opts": [
+    "directly from the pitch change mechanism to the PCU.",
+    "directly from the power lever.",
+    "indirectly from the power lever."
+   ],
+   "answer": 1,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 102",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 119,
+   "topic": "17.3",
+   "text": "On an underspeed condition the blades are turned to.",
+   "opts": [
+    "coarse.",
+    "feather.",
+    "fine."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 55-58 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 120,
+   "topic": "17.3",
+   "text": "In a hydromatic propeller with counterweights, what is used to make the propeller move to fine pitch?.",
+   "opts": [
+    "centrifugal force acting on the counterweight.",
+    "A T M.",
+    "engine oil."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Pages 55- 58",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 121,
+   "topic": "17.3",
+   "text": "Relaxing tension on the governor spring will result in the blade coarsening and.",
+   "opts": [
+    "RPM decreasing, manifold pressure increasing.",
+    "manifold pressure constant, RPM decreasing.",
+    "RPM increasing, manifold pressure increasing."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 59",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 122,
+   "topic": "17.3",
+   "text": "If the speeder spring pressure of a CSU is increased the blade will.",
+   "opts": [
+    "fine off.",
+    "will not move.",
+    "coarsen off."
+   ],
+   "answer": 0,
+   "explain": "Jepperson Aircraft Propellers and Control pages 55-58.Jepperson Aircraft Propellers and Controls Page 32 Low pitch stop is an alternative name on some applications",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 123,
+   "topic": "17.3",
+   "text": "If governor flywheel overcomes the speeder spring, it indicates.",
+   "opts": [
+    "overspeed.",
+    "underspeed.",
+    "onspeed."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Powerplant Page 12-4 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 124,
+   "topic": "17.3",
+   "text": "Pitch control using torque measuring is for.",
+   "opts": [
+    "reducing drag in binding.",
+    "reducing drag in engine failure.",
+    "increasing drag."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control Pages 135 Refer",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 125,
+   "topic": "17.3",
+   "text": "If force is applied to the speeder spring, what will happen?.",
+   "opts": [
+    "Blade angle is frozen in last known position.",
+    "Blade angle finer.",
+    "Blade angle coarsen."
+   ],
+   "answer": 1,
+   "explain": "Fly-weights will move inwards, tricking the CSU to believing there is a reduction in speed, thus decreasing the blade pitch to speed the propeller back up. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 126,
+   "topic": "17.3",
+   "text": "When is superfine pitch used?.",
+   "opts": [
+    "Landing and takeoff.",
+    "In cruise.",
+    "Engine starting to reduce propeller torque loading on starter motor."
+   ],
+   "answer": 2,
+   "explain": "Caips Leaflet PL/1-1 refers to ground fine pitch; believed to be an alternative to Superfine Pitch",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 127,
+   "topic": "17.3",
+   "text": "When the flyweights fly outwards in a PCU, this is known as.",
+   "opts": [
+    "overspeed.",
+    "onspeed.",
+    "low power settings with higher than normal pitch setting for ground manoeuvres."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 55-58",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 128,
+   "topic": "17.3",
+   "text": "In an on speed condition, oil in the tube.",
+   "opts": [
+    "flows in the tubes.",
+    "remains constant.",
+    "flows out of the tubes"
+   ],
+   "answer": 1,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 55-58",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 129,
+   "topic": "17.3",
+   "text": "On a reversing propeller moving to the maximum reversing angle, the propeller goes.",
+   "opts": [
+    "from fine pitch through plane of rotation, fine reverse then course reverse.",
+    "from course pitch through plane of rotation course, fine reverse then course reverse.",
+    "from fine pitch through plane of rotation, course reverse then fine reverse."
+   ],
+   "answer": 0,
+   "explain": "Fine reverse must come before coarse reverse",
+   "source": "bank 2"
+  },
+  {
+   "exam": 513,
+   "n": 130,
+   "topic": "17.3",
+   "text": "If pressure is increased on the speeder spring, rpm increases. What happens to the blade angle?.",
+   "opts": [
+    "Remains unchanged.",
+    "Decreases.",
+    "Increases."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls pages 55-58 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 131,
+   "topic": "17.3",
+   "text": "If a propeller is in fine pitch and then moves to feather it will pass throug.",
+   "opts": [
+    "coarse.",
+    "flight fine only.",
+    "reverse."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Fig 11.1 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 132,
+   "topic": "17.3",
+   "text": "A 'double' acting propeller has.",
+   "opts": [
+    "oil pressure on one side of piston.",
+    "nitrogen or air on one side of piston.",
+    "oil pressure on two sides of piston."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Fig 11-32 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 133,
+   "topic": "17.3",
+   "text": "During normal propeller operation, oil pressure for the governor is provided by.",
+   "opts": [
+    "a variable volume pump.",
+    "the engine driven pump.",
+    "a pump in the governor."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls refer. All governors have a built in pump",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 134,
+   "topic": "17.3",
+   "text": "Oil for an on-speed condition passes through.",
+   "opts": [
+    "neither of the lines.",
+    "the fine pitch line.",
+    "the coarse pitch line."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Pages 55-58 refer. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 135,
+   "topic": "17.3",
+   "text": "If the spur gear pump in a single acting propeller governor failed, the.",
+   "opts": [
+    "blades would turn to a coarse pitch.",
+    "blades would rotate to a fine pitch.",
+    "blades would move to the feather position."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 62 refer",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 136,
+   "topic": "17.3",
+   "text": "The hydromatic variable pitch propeller is operated on the principle of.",
+   "opts": [
+    "a venturi or 'u' tube with mercury.",
+    "an electrical motor moving a gear segment.",
+    "oil pressure moving a piston."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 85 refer",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 137,
+   "topic": "17.3",
+   "text": "The constant speed unit (C.S.U.) governor works on the principle of.",
+   "opts": [
+    "centrifugal twisting moments.",
+    "manual selection through a gearbox.",
+    "spring pressure acting against centrifugal force."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson A&P Powerplant Page 127/8 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 138,
+   "topic": "17.3",
+   "text": "The purpose of the pitch change cams is to.",
+   "opts": [
+    "convert linear motion to rotary motion.",
+    "convert rotary motion to linear motion.",
+    "prevent windmilling."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Gas Turbine Powerplants Fig 12-14 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 139,
+   "topic": "17.3",
+   "text": "The gear type pump in a C.S.U. or P.C.U.",
+   "opts": [
+    "lubricates the entire propeller system.",
+    "assist the governor valve to move.",
+    "boosts engine oil system pressure."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Fig 11-33 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 514,
+   "n": 140,
+   "topic": "17.3",
+   "text": "When an engine fails.",
+   "opts": [
+    "the propeller is feathered using the propeller governor pump.",
+    "the propeller is feathered using an electrical feathering pump.",
+    "the propeller is feathered using counterweights."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson A&P Powerplant Page 1230 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 141,
+   "topic": "17.3",
+   "text": "The purpose of an accumulator in a single acting propeller system is to.",
+   "opts": [
+    "provide back up to the governor pump.",
+    "to port oil to the coarse pitch oil line to assist in feathering the propelle.",
+    "accelerate the unfeathering process."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson A&P Powerplant Page 1226 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 142,
+   "topic": "17.3",
+   "text": "When auto feathering has taken place the feathering pump is switched off by.",
+   "opts": [
+    "carrying out the manual feather drill.",
+    "pressure control drop switch.",
+    "removing the pump circuit breaker or fuse."
+   ],
+   "answer": 0,
+   "explain": "The pump is switched off by pressing the alternate action pump switch-part of the manual feather drill",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 143,
+   "topic": "17.3",
+   "text": "On a free turbine engine it is possible to vary the propeller RPM whilst the engine RPM remains constant.",
+   "opts": [
+    "by operating the Power lever.",
+    "by operating the PCU control Lever.",
+    "it is not possible to vary the propeller RPM."
+   ],
+   "answer": 1,
+   "explain": "The PCU lever changes the pressure on the governor spring thus changing the pitch of the blades. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 144,
+   "topic": "17.3",
+   "text": "A propeller control Unit hydraulic system is supplied with oil from the.",
+   "opts": [
+    "PCU oil tank.",
+    "aircraft hydraulic System.",
+    "engine lubrication oil tank."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 59 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 145,
+   "topic": "17.3",
+   "text": "Low torque sensing is used to initiate.",
+   "opts": [
+    "auto feathering.",
+    "fine pitch selection.",
+    "relighting."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 135 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 146,
+   "topic": "17.3",
+   "text": "What is the purpose of the auto coarsening system?.",
+   "opts": [
+    "To reduce drag during power loss.",
+    "To save the pilot making minor changes when changing altitude.",
+    "To prevent overspeeding in the event of the flight fine pitch stop failing."
+   ],
+   "answer": 2,
+   "explain": "CAIP's Leaflet PL/1-1 refer - note this is not an auto feather system",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 147,
+   "topic": "17.3",
+   "text": "In a single acting propeller, blade angle is increased by.",
+   "opts": [
+    "oil pressure.",
+    "CTM.",
+    "counterweights and a feathering spring."
+   ],
+   "answer": 2,
+   "explain": "CAIP's PL leaflets refer. Oil pressure turns the prop to fine. If the oil pressure is released by the CSU the spring and counterweights drive the prop to feather",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 148,
+   "topic": "17.3",
+   "text": "The function of a propeller pitch lock is to prevent the propeller from.",
+   "opts": [
+    "fining off in the event of pitch lock mechanism failure.",
+    "reducing below flight fine pitch.",
+    "coarsening."
+   ],
+   "answer": 0,
+   "explain": "CAIP's PL leaflets refer to a pitch lock that holds the fine pitch stop in position, but also adds that some manufacturers have a pitch lock device that locks the prop in its last position in the event of failure of the pitch lock mechanism. see Jeppesen Aircraft Propellers and Controls page 136",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 149,
+   "topic": "17.3",
+   "text": "The minimum propeller pitch is established by the.",
+   "opts": [
+    "superfine pitch stop.",
+    "flight fine pitch stop.",
+    "pitch Lock."
+   ],
+   "answer": 0,
+   "explain": "CAIP's PL leaflets refer. Oil pressure turns the prop to fine. If the oil pressure is released by the CSU the spring and counterweights drive the prop to feather",
+   "source": "bank 2"
+  },
+  {
+   "exam": 515,
+   "n": 150,
+   "topic": "17.3",
+   "text": "Oil for the feathering system is taken from.",
+   "opts": [
+    "the engine lubrication system.",
+    "a separate feathering oil tank.",
+    "a feathering reserve in the engine oil tank."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 10 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 151,
+   "topic": "17.3",
+   "text": "What are the centrifugal latches in a single acting propeller used for?.",
+   "opts": [
+    "Prevent Propeller moving to superfine.",
+    "Prevent feathering of the prop on shutdown.",
+    "Prevent CTM."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Fig 11-4 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 152,
+   "topic": "17.3",
+   "text": "In a two position propeller.",
+   "opts": [
+    "ATM turns the prop to fine.",
+    "oil pushes the prop to coarse.",
+    "oil pushes the prop to fine."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson aircraft propellers and controls Page 96 Refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 153,
+   "topic": "17.3",
+   "text": "An overspeed condition causes governor spring pressure to be.",
+   "opts": [
+    "less than centrifugal force.",
+    "the same as centrifugal force.",
+    "more than centrifugal force."
+   ],
+   "answer": 0,
+   "explain": "The bob weights lift the governor valve in this condition, thus they have more force than the spring",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 154,
+   "topic": "17.3",
+   "text": "When the engine is running, the CSU is sensing.",
+   "opts": [
+    "engine RPM.",
+    "propeller tip speed.",
+    "propeller blade angle."
+   ],
+   "answer": 0,
+   "explain": "Engine RPM is sensed via the governor bob weights",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 155,
+   "topic": "17.3",
+   "text": "An accumulator may be fitted to.",
+   "opts": [
+    "feather the propeller.",
+    "unfeather the propeller.",
+    "provide emergency control."
+   ],
+   "answer": 1,
+   "explain": "The accumulator is needed to drive the prop out of feather and hence get it rotating. Normally seen on a single acting propeller system",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 156,
+   "topic": "17.3",
+   "text": "If governor weight spring pressure is reduced.",
+   "opts": [
+    "governor weights will spring outwards raising the governor valve allowing the blades to move to a finer pitch.",
+    "governor weights will spring outwards raising the governor valve allowing the blades to move to a coarser pitch.",
+    "governor weights will pivot inwards raising the governor valve allowing the blades to move to a coarser pitch."
+   ],
+   "answer": 1,
+   "explain": "When 'on speed' spring pressure equals the governor centrifugal force",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 157,
+   "topic": "17.3",
+   "text": "A constant speed variable pitch propeller is running whilst stationary on the ground. If it is facing into a headwind it will.",
+   "opts": [
+    "slow down.",
+    "remain constant.",
+    "speed up."
+   ],
+   "answer": 1,
+   "explain": "A headwind acts the same as increased forward speed. The prop will coarsen off and the speed will remain the same",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 158,
+   "topic": "17.3",
+   "text": "If the TAS of an aircraft increases, the CSU will.",
+   "opts": [
+    "increase the blade angle to provide constant RPM.",
+    "decrease the blade angle to provide constant RPM.",
+    "change the blade angle to provide constant RPM."
+   ],
+   "answer": 0,
+   "explain": "This causes blade to coarsen off to stop overspeeding and as a result the speed remains the same",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 159,
+   "topic": "17.3",
+   "text": "When governor spring load is less than governor weights, the CSU is in.",
+   "opts": [
+    "overspeed.",
+    "underspeed.",
+    "underspeed."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 57 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 516,
+   "n": 160,
+   "topic": "17.3",
+   "text": "An aircraft's propeller system beta range.",
+   "opts": [
+    "is used to produce zero or negative thrust.",
+    "refers to the most fuel efficient pitch range to use at a given engine RPM.",
+    "is used to achieve maximum thrust during takeoff."
+   ],
+   "answer": 0,
+   "explain": "Beta range is used on the ground",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 161,
+   "topic": "17.3",
+   "text": "Manually feathering a hydromechanical propeller means to.",
+   "opts": [
+    "block governor oil pressure from the cylinder of the propeller.",
+    "block governor oil pressure to the cylinder of the propeller.",
+    "port governor oil pressure to the cylinder of the propeller."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 162,
+   "topic": "17.3",
+   "text": "How is the oil pressure delivery on a hydromatic propeller normally stopped after the blades have reached their full-feathered position?.",
+   "opts": [
+    "Pulling out the feathering push-button.",
+    "Stop lugs in the teeth of the rotating cam.",
+    "Electric cut-out pressure switch."
+   ],
+   "answer": 2,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 163,
+   "topic": "17.3",
+   "text": "Counterweights on constant-speed propellers are generally used to.",
+   "opts": [
+    "decrease blade angle.",
+    "unfeather the propeller.",
+    "increase blade angle."
+   ],
+   "answer": 2,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 164,
+   "topic": "17.3",
+   "text": "Constant speed non-feathering McCauley, Hartzell and other propellers of similar design without counterweights increase pitch angle using.",
+   "opts": [
+    "centrifugal twisting moment.",
+    "oil pressure.",
+    "spring pressure."
+   ],
+   "answer": 1,
+   "explain": "Reference: AC65-12A. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 165,
+   "topic": "17.3",
+   "text": "How is a propeller controlled in a large aircraft?.",
+   "opts": [
+    "By engine power lever.",
+    "Independently of the engine.",
+    "By varying teh engine RPM except for feathering and reversing."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 166,
+   "topic": "17.3",
+   "text": "What are the rotational speed and blade pitch angle requirements of a constant-speed propeller during take-off?.",
+   "opts": [
+    "High speed and low pitch angle.",
+    "High speed and high pitch angle.",
+    "Low speed and high pitch angle."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 167,
+   "topic": "17.3",
+   "text": "A constant speed propeller provides maximum efficiency by.",
+   "opts": [
+    "increasing the lift coefficient of the blades.",
+    "adjusting blade angle for most conditions encountered during flight.",
+    "increasing blade pitch as the aircraft speed increases."
+   ],
+   "answer": 1,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 168,
+   "topic": "17.4",
+   "text": "Synchrophasing reduces vibration by the use of.",
+   "opts": [
+    "coordinating the rpm of each engine.",
+    "pulse probes and a single synchrophase unit.",
+    "tachometers and correction motors."
+   ],
+   "answer": 1,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 134. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 169,
+   "topic": "17.4",
+   "text": "Synchronising can only be achieved if the slave propeller is.",
+   "opts": [
+    "within 100 rpm of the master.",
+    "the same speed as the master.",
+    "within 20 rpm of the master."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control page 132 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 517,
+   "n": 170,
+   "topic": "17.4",
+   "text": "Synchronising is carried out to.",
+   "opts": [
+    "match engine rpm.",
+    "match blade phase angle difference.",
+    "match propeller tip speed."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control page 132 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 171,
+   "topic": "17.4",
+   "text": "The synchronisation governor monitors.",
+   "opts": [
+    "thrust tip speeds.",
+    "RPM.",
+    "propeller tip speeds."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 37 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 172,
+   "topic": "17.4",
+   "text": "Synchronisation is used to.",
+   "opts": [
+    "preset the phase angle of propellers.",
+    "reduce the pitch of the fastest running blade.",
+    "reduce vibration and noise."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page131",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 173,
+   "topic": "17.4",
+   "text": "Synchronisation is used.",
+   "opts": [
+    "in flight.",
+    "in flight except landing and take off.",
+    "on the ground."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control Page136 refer to Auto Feather systems",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 174,
+   "topic": "17.4",
+   "text": "The propeller synchronising system is put into operation by.",
+   "opts": [
+    "adjusting the engine rpm then propeller rpm to required speed then switching on.",
+    "adjusting the engine rpm at required cruise speed then switching on the synchroniser.",
+    "switching on the synchronizer then adjust the engine rpm so that all engines adjust together."
+   ],
+   "answer": 1,
+   "explain": "Jepperson aircraft propellers and controls Page 132",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 175,
+   "topic": "17.4",
+   "text": "Propellers are synchronised by the.",
+   "opts": [
+    "prop lever.",
+    "power lever.",
+    "PCU governor."
+   ],
+   "answer": 2,
+   "explain": "Reference: EHJ Pallett Aircraft Electrical Systems Page 182 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 176,
+   "topic": "17.4",
+   "text": "Unlike the automatic synchronizing system, the synchrophasing system of a two-propeller aircraft.",
+   "opts": [
+    "sets the blade phase angle of two constant speed propellers.",
+    "causes the same rotation speed of the two propellers.",
+    "matches the blade angle of variable pitch propellers."
+   ],
+   "answer": 0,
+   "explain": "Synchrophasing is the setting of blade phase angle difference to minimise vibration",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 177,
+   "topic": "17.4",
+   "text": "In a propeller synchrophasing system, an electric actuator.",
+   "opts": [
+    "rotates (controls) the slave engine governor.",
+    "equalizes the governor signals.",
+    "turns the flexible shaft leading to the trimmer assembly."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jeppesen Propellers and controls Fig 13-20 shows the actuator attached to the governor. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 178,
+   "topic": "17.4",
+   "text": "If one signal is lost into the comparator unit when Synchrophasing is operating.",
+   "opts": [
+    "Synchrophasing is lost and the engines continue to function normally.",
+    "the slower engine immediately goes to feather.",
+    "both engines remain running until there is a difference, of commonly, (4 to 5 percent), at which the slower of the engines is then feathered."
+   ],
+   "answer": 0,
+   "explain": "Synchrophasing is used in conjunction with synchronising to reduce aircraft vibration",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 179,
+   "topic": "17.4",
+   "text": "Synchronisation controls RPM within what range?.",
+   "opts": [
+    "150 RPM.",
+    "100 RPM.",
+    "50 RPM."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 132 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 518,
+   "n": 180,
+   "topic": "17.4",
+   "text": "When should synchronisation be used?.",
+   "opts": [
+    "During landing.",
+    "Anytime.",
+    "During cruise."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 132 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 181,
+   "topic": "17.4",
+   "text": "Propeller Synchronizing works utilizing.",
+   "opts": [
+    "RPM Levers.",
+    "governor.",
+    "propeller lever."
+   ],
+   "answer": 1,
+   "explain": "The governor is sometimes known as a comparator unit",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 182,
+   "topic": "17.4",
+   "text": "In relation to a propeller aircraft, synchrophasing would be used on.",
+   "opts": [
+    "turbo prop Aircraft.",
+    "all Multi engine aircraft.",
+    "all Aircraft."
+   ],
+   "answer": 1,
+   "explain": "Synchrophasing can be used on any multi propeller driven aircraft",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 183,
+   "topic": "17.4",
+   "text": "A propeller synchrophasing system allows a pilot to reduce noise and vibration by.",
+   "opts": [
+    "setting the RPM of all propellers exactly the same.",
+    "adjusting the phase angle between the propellers.",
+    "adjusting the plane of rotation of all propellers."
+   ],
+   "answer": 1,
+   "explain": "NIL.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 184,
+   "topic": "17.4",
+   "text": "A propeller synchronising system allows a pilot to reduce noise and vibration by.",
+   "opts": [
+    "adjusting the plane of rotation of all propellers.",
+    "adjusting the phase angle between the propellers.",
+    "setting the RPM of all propellers exactly the same."
+   ],
+   "answer": 2,
+   "explain": "65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 185,
+   "topic": "17.4",
+   "text": "What is the function of automatic propeller synchronizing system on multiengined aircraft?.",
+   "opts": [
+    "To control tip speed of all propellers.",
+    "To control engine RPM and reduce vibration.",
+    "To control the power output of all engines."
+   ],
+   "answer": 1,
+   "explain": "Reference: 65-12A. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 519,
+   "n": 186,
+   "topic": "17.4",
+   "text": "On most reciprocating multiengined aircraft, automatic propeller synchronization is accomplished through the actuation of the.",
+   "opts": [
+    "propeller control levers.",
+    "throttle levers.",
+    "propeller governors."
+   ],
+   "answer": 2,
+   "explain": "AC65-12A.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 1,
+   "topic": "17.5",
+   "text": "Electrically de-iced propeller slip rings have regular resistance checks for.",
+   "opts": [
+    "oxidisation due to altitude.",
+    "open circuit heating elements.",
+    "wear between brushes and slip ring."
+   ],
+   "answer": 1,
+   "explain": "A pair of slip rings conduct power to the heating elements CAIP's leaflet PL/1-4 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 2,
+   "topic": "17.5",
+   "text": "Propeller anti-icing may be achieved by.",
+   "opts": [
+    "using iso-propyl alcohol de-icing fluid sprayed on the blade.",
+    "a using hot air from the compressor.",
+    "using commercial de-icing fluid sprayed on the pro."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control page 124 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 3,
+   "topic": "17.5",
+   "text": "De-icing of the propeller can be monitored by.",
+   "opts": [
+    "an ammeter in the flight deck.",
+    "viewing the deicing fluid level sight glass.",
+    "viewing the blade and observing ice falling off the blade."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control page 129 refers. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 4,
+   "topic": "17.5",
+   "text": "Insulation testing of electrical de-icing systems should be periodically carried out because of.",
+   "opts": [
+    "an open circuit in one of the blades.",
+    "oxidation due to atmospheric conditions.",
+    "wear on the slip rings."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAIPs leaflet PL/1-4 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 5,
+   "topic": "17.5",
+   "text": "Insulation checks on propeller electrical heating elements should be carried out frequently due to.",
+   "opts": [
+    "oxidation of slip ring and brush gear assembly.",
+    "deposits formed due to the wear of slip ring and brush gear assembly.",
+    "short/open circuits in the heating system wires along the propeller blade."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAIP's Leaflet PL/1-4 Para 3.3-2 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 6,
+   "topic": "17.5",
+   "text": "Where is the de-icing boot?.",
+   "opts": [
+    "Tip.",
+    "Trailing edge.",
+    "Root."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Pages 126-127",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 7,
+   "topic": "17.5",
+   "text": "How is anti icing fluid fed to the individual blades?.",
+   "opts": [
+    "Pump to a slinger ring.",
+    "Pump to each blade rubber feed boot.",
+    "Under gravity to the slinger ring then on to the blade."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 124 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 8,
+   "topic": "17.5",
+   "text": "Ice is removed from blades by.",
+   "opts": [
+    "a continuously heated electrical boot.",
+    "inboard and outboard boot sections heated in sequence by action of the timer.",
+    "rubber boots inflated in sequence using compressor hot air."
+   ],
+   "answer": 1,
+   "explain": "Jepperson Aircraft Propellers and Controls Page 126",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 9,
+   "topic": "17.5",
+   "text": "Propeller blades are de-iced by.",
+   "opts": [
+    "electrical heating elements bound in rubber overshoes on the blade leading edges.",
+    "generating eddy currents in the blade.",
+    "electrical heating elements wound around rubber shoes."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 126 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 10,
+   "topic": "17.5",
+   "text": "Electrical power supplies on large aircraft, for electrical deicing are.",
+   "opts": [
+    "AC.",
+    "DC.",
+    "Both AC or DC."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAIPs PL leaflets Refer",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 11,
+   "topic": "17.5",
+   "text": "Propeller slip rings.",
+   "opts": [
+    "minimise slip.",
+    "conduct electrical power for de-icing.",
+    "convey oil for PCU to pitch change mechanism."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 126 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 12,
+   "topic": "17.5",
+   "text": "On an electrical deicing system fast cycle is used.",
+   "opts": [
+    "at high air temperature.",
+    "on the ground.",
+    "at low air temperature."
+   ],
+   "answer": 0,
+   "explain": "Rolls Royce page 151 refers. Slow cycle meaning the elements are on for longer. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 13,
+   "topic": "17.5",
+   "text": "The output of an anti-icing pump is controlled by.",
+   "opts": [
+    "the hand pump.",
+    "a cyclic timer.",
+    "a rheostat."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson aircraft propellers and controls Page 124 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 14,
+   "topic": "17.5",
+   "text": "De-icing fluid goes to a slinger ring from.",
+   "opts": [
+    "a tank in the prop hub, providing constant feed once released.",
+    "an electrical pump.",
+    "a hand pump."
+   ],
+   "answer": 1,
+   "explain": "The pump is controlled by a rheostat to quicken or slow the flow",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 15,
+   "topic": "17.5",
+   "text": "To increase anti icing effectiveness.",
+   "opts": [
+    "increase the AC or DC current.",
+    "increase cycle times.",
+    "use liquid as well as electrical anti icing systems."
+   ],
+   "answer": 0,
+   "explain": "Anticing refers to fluid deicing in Jeppersen Propeller and Controls page 123 therefore it is the rheostat that is adjusted to vary current",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 16,
+   "topic": "17.5",
+   "text": "Propeller de-icing for varying rates of icing can be varied by.",
+   "opts": [
+    "increasing propeller RPM.",
+    "increasing the AC or DC voltage.",
+    "increasing cyclic timing."
+   ],
+   "answer": 2,
+   "explain": "Usually a slow and fast cycle are provided",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 17,
+   "topic": "17.5",
+   "text": "Propeller De-icing can be checked by.",
+   "opts": [
+    "visually checking for ice on the blades.",
+    "checking the the de-icing ammeter.",
+    "checking the torque meter for abnormal readings."
+   ],
+   "answer": 2,
+   "explain": "Disturbed airflow due to ice will reduce the eficiency of the propeller",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 18,
+   "topic": "17.6",
+   "text": "Proper operation of electric deicing boots on individual propeller blades may be best determined by.",
+   "opts": [
+    "feeling the boots to see if they are heating.",
+    "feeling the sequence of boot heating and have an assistant observe the loadmeter indications.",
+    "observing the ammeter or loadmeter for current flow."
+   ],
+   "answer": 1,
+   "explain": "65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 19,
+   "topic": "17.6",
+   "text": "What unit in the propeller anti-icing system controls the output of the pump?.",
+   "opts": [
+    "Pressure relief valve.",
+    "Rheostat.",
+    "Cycling timer."
+   ],
+   "answer": 1,
+   "explain": "65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 20,
+   "topic": "17.6",
+   "text": "Ice formation on the propellers, when the aircraft is in flight, will.",
+   "opts": [
+    "decrease available engine power.",
+    "increase aircraft stall speed and increase noise.",
+    "decrease thrust and cause excessive vibration."
+   ],
+   "answer": 2,
+   "explain": "65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 21,
+   "topic": "17.6",
+   "text": "Propeller fluid anti-icing systems generally use which of the following?.",
+   "opts": [
+    "Isopropyl alcohol. Page",
+    "Ethylene glycol.",
+    "Ethyl alcohol."
+   ],
+   "answer": 0,
+   "explain": "65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 22,
+   "topic": "17.6",
+   "text": "Thrust and camber faces of a propeller should be blended out to.",
+   "opts": [
+    "30 times to the depth of damage.",
+    "5 times the depth of damage.",
+    "10 times to the depth of damage."
+   ],
+   "answer": 0,
+   "explain": "Answer found in unattributed notes",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 23,
+   "topic": "17.6",
+   "text": "An aerodynamic correction factor that is preceded by the letter Q indicates.",
+   "opts": [
+    "thrust balance.",
+    "dynamic balance.",
+    "torque balance."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 24,
+   "topic": "17.6",
+   "text": "Leading edges should be blended out to.",
+   "opts": [
+    "30 times the depth of damage.",
+    "10 times the depth of damage.",
+    "5 times the depth of damage."
+   ],
+   "answer": 1,
+   "explain": "Answer found in unattributed notes",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 25,
+   "topic": "17.6",
+   "text": "If the tip of an electrical overshoe is torn.",
+   "opts": [
+    "it must not be cut back.",
+    "it may be cut back.",
+    "it may be classified as acceptable damage."
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 26,
+   "topic": "17.6",
+   "text": "The shank of the propeller is permitted to have.",
+   "opts": [
+    "no decals fitted.",
+    "no repairs.",
+    "minor repairs."
+   ],
+   "answer": 1,
+   "explain": "Reference: Refer Jepperson A&P Powerplant Page 12-55",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 27,
+   "topic": "17.6",
+   "text": "When blending out a gouge on the face or camber side of a blade, the additional metal to be removed for stress relief is.",
+   "opts": [
+    "0.002 inch.",
+    "0.2 inch.",
+    "0.02 inch."
+   ],
+   "answer": 0,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 28,
+   "topic": "17.6",
+   "text": "Wooden propellers are permitted.",
+   "opts": [
+    "repairs using sawdust and aeroglue.",
+    "no repairs.",
+    "repairs that do not affect weight and balance."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson A&P Powerplant page 1253 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 29,
+   "topic": "17.6",
+   "text": "The preservative used to protect metal blades is.",
+   "opts": [
+    "petroleum jelly.",
+    "brown storage wax.",
+    "lanolin."
+   ],
+   "answer": 2,
+   "explain": "Reference: NIL. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 30,
+   "topic": "17.6",
+   "text": "Composite propellers may have minor repairs carried out by.",
+   "opts": [
+    "any approved composite repair facility.",
+    "the operator.",
+    "any approved 3rd party maintenance organization."
+   ],
+   "answer": 0,
+   "explain": "Must be composite specialist organization",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 31,
+   "topic": "17.6",
+   "text": "Details of propeller overhaul may be found in.",
+   "opts": [
+    "the AMM.",
+    "Airworthiness Notice 55.",
+    "Airworthiness Notice 75."
+   ],
+   "answer": 2,
+   "explain": "Refer CAA Airworthiness Notice 75",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 32,
+   "topic": "17.6",
+   "text": "The ground clearance of a single engine tail wheel aircraft propeller is measured with the aircraft.",
+   "opts": [
+    "tail wheel on the ground.",
+    "in the rigging position.",
+    "tail wheel in the take off position."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer JAR 25.925",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 33,
+   "topic": "17.6",
+   "text": "The structural clearance of a multi engine aircraft propeller.",
+   "opts": [
+    "is taken between the engines with the props aligned.",
+    "is taken from the ground.",
+    "is taken between the prop and the fuselage."
+   ],
+   "answer": 2,
+   "explain": "Reference: Refer JAR 25.925. Sometimes known as tip clearance",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 34,
+   "topic": "17.6",
+   "text": "What position should the blades be when installing the pitch change mechanism onto a hydromatic propeller?.",
+   "opts": [
+    "Full reverse.",
+    "Zero pitch.",
+    "Feather."
+   ],
+   "answer": 2,
+   "explain": "NIL.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 35,
+   "topic": "17.6",
+   "text": "The ground (sea) clearance of a sea plane propeller is.",
+   "opts": [
+    "18 inches.",
+    "9 inches.",
+    "1 inch."
+   ],
+   "answer": 0,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Fig 2-5 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 36,
+   "topic": "17.6",
+   "text": "Cropping is permitted to a maximum of.",
+   "opts": [
+    "½ inch on one blade only.",
+    "1 inch on all blades.",
+    "½ inch on all blades."
+   ],
+   "answer": 1,
+   "explain": "If 1 blade is cropped all must be cropped equally",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 37,
+   "topic": "17.6",
+   "text": "Dynamic balance is confirmed by use of.",
+   "opts": [
+    "a vibration analyser.",
+    "a tracking check.",
+    "knife edges and mandrel."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer Jepperson Powerplant Page 1260",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 38,
+   "topic": "17.6",
+   "text": "A metal propeller may be statically balanced by.",
+   "opts": [
+    "adding or removing lead wool to the hollow blade roots.",
+    "removing metal from the opposite blade.",
+    "adding varnish to the lighter blade."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer Jepperson Powerplant Page 1212. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 39,
+   "topic": "17.6",
+   "text": "Mechanical vibration relating to propellers in a piston powered aircraft.",
+   "opts": [
+    "is due to the crankshaft at intermittent power settings.",
+    "is due to the lead lag of the propeller compared to the engine.",
+    "is due to the power stroke of the engine and may have a more detrimental effect than aerodynamic vibration."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control page 16 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 40,
+   "topic": "17.6",
+   "text": "Aerodynamic Correction Factor (A C F).",
+   "opts": [
+    "corrects for dynamic balance.",
+    "corrects for static balance.",
+    "is indicated in the form of degrees and minutes of pitch."
+   ],
+   "answer": 2,
+   "explain": "A C F adjusts individual blade pitch angle to compensate for aerodynamic differences of blades in manufacture",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 41,
+   "topic": "17.6",
+   "text": "A propeller with an adjustable blade can be adjusted.",
+   "opts": [
+    "in flight.",
+    "on the ground with the engine stationary.",
+    "on the ground with the engine running."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 37 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 42,
+   "topic": "17.6",
+   "text": "Operation with the engine at maximum boost should be limited to.",
+   "opts": [
+    "prop at fine to prevent overstressing the engine.",
+    "prop at windmill to prevent overstressing the engine.",
+    "prop at course to prevent overstressing the engine."
+   ],
+   "answer": 2,
+   "explain": "Maximum Boost indicates maximum power is applied to the prop",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 43,
+   "topic": "17.6",
+   "text": "Damage to a leading edge can be blended in comparison to a blade face.",
+   "opts": [
+    "at a steeper angle.",
+    "by not exceeding 25% of the chord.",
+    "by maintaining a smooth depression."
+   ],
+   "answer": 0,
+   "explain": "10:1 compared to 30:1",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 44,
+   "topic": "17.6",
+   "text": "The longitudinal clearance between the nose wheel and the propeller on a tricycle geared propeller is.",
+   "opts": [
+    "18 inches.",
+    "1/2 inch.",
+    "9 inches."
+   ],
+   "answer": 1,
+   "explain": "Reference: Refer JAR-25.925. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 45,
+   "topic": "17.6",
+   "text": "A tracking check compares.",
+   "opts": [
+    "2 Adjacent blades.",
+    "any 2 blades.",
+    "2 Opposite blades."
+   ],
+   "answer": 1,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Page 32",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 46,
+   "topic": "17.6",
+   "text": "A line of indentations at one blade section can be.",
+   "opts": [
+    "blended within limits.",
+    "left for up to 12 months.",
+    "declared unserviceable."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Control Page 126 Refer",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 47,
+   "topic": "17.6",
+   "text": "Propeller vibration due to a problem with propeller installations would have a.",
+   "opts": [
+    "lower frequency than turbine vibration.",
+    "higher frequency than turbine vibration.",
+    "the same frequency as turbine vibration."
+   ],
+   "answer": 0,
+   "explain": "Propeller RPM is always less than Gas Turbine RPM therefore vibration frequency will always be less",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 48,
+   "topic": "17.6",
+   "text": "Preloading propeller blades before installation prevents.",
+   "opts": [
+    "aerodynamic imbalance on the blades.",
+    "blade distortion.",
+    "blade flutter."
+   ],
+   "answer": 2,
+   "explain": "Preloading refers to shimming the blade gear boss when being mated with the bevel gear cams in the hub",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 49,
+   "topic": "17.6",
+   "text": "When unfeathering a propeller, the blade should be put into what position to stop propeller overspeed?.",
+   "opts": [
+    "Fine pitch.",
+    "Negative pitch.",
+    "Coarse pitch."
+   ],
+   "answer": 2,
+   "explain": "A Prop moved to coarse pitch will rotate the engine without overspeeding.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 50,
+   "topic": "17.6",
+   "text": "Blade angle is measured using a.",
+   "opts": [
+    "propeller protractor.",
+    "bevel protractor.",
+    "clinometer."
+   ],
+   "answer": 0,
+   "explain": "Reference: Refer Jepperson Aircraft Propellers and Controls Fig 1-7",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 51,
+   "topic": "17.6",
+   "text": "Removal of material from the propeller blade tips, resulting in a reduction in propeller diameter is called.",
+   "opts": [
+    "tipping.",
+    "cropping.",
+    "topping."
+   ],
+   "answer": 1,
+   "explain": "If you crop one blade (normally 1 inch maximum) the opposite blade must also be cropped",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 52,
+   "topic": "17.6",
+   "text": "In the Beta range, angle of attack increases. The fuel flow increases, and what else increases?.",
+   "opts": [
+    "Fuel temperature.",
+    "RPM and EGT.",
+    "EPR and fuel temperature."
+   ],
+   "answer": 1,
+   "explain": "If fuel flow increases then RPM and EGT of the Gas Generator must increase",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 53,
+   "topic": "17.6",
+   "text": "With a propeller defect, the frequency of vibration will be.",
+   "opts": [
+    "lower than a turbine defect.",
+    "higher than a turbine defect.",
+    "higher than a auxiliary gearbox defect."
+   ],
+   "answer": 0,
+   "explain": "Propeller vibration is always lower then turbine vibration. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 54,
+   "topic": "17.6",
+   "text": "Blending of propeller blade defects refers to the.",
+   "opts": [
+    "conversion of rough or sharp edges into smooth depression.",
+    "repainting of blade tips after cropping.",
+    "matching of paint finishes for appearances."
+   ],
+   "answer": 0,
+   "explain": "Jepperson Aircraft Propellers and Controls Page 21.Blending is the smoothing of a defect",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 55,
+   "topic": "17.6",
+   "text": "Prior to using the universal propeller protractor.",
+   "opts": [
+    "ensure the propeller blade is at the horizontal.",
+    "determine the reference blade station.",
+    "check date stamp for serviceability."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 3 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 56,
+   "topic": "17.6",
+   "text": "To fit a new front cone to a prop shaft firstly.",
+   "opts": [
+    "etch the propeller serial number to the rear face.",
+    "cut in half with a hacksaw and etch a unique serial number to both halves.",
+    "coat in Engineers blue to ensure seating in the propeller front boss."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 30 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 57,
+   "topic": "17.6",
+   "text": "Which of the following functions requires the use of a propeller blade station?.",
+   "opts": [
+    "Indexing blades.",
+    "Measuring blade angle.",
+    "Propeller balancing."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 58,
+   "topic": "17.6",
+   "text": "To conduct a power check of an internal combustion engine requires.",
+   "opts": [
+    "fine pitch setting and advance the engine to the max RPM setting.",
+    "coarse pitch setting and advance the throttle to the target RPM.",
+    "fine pitch setting and advance the engine to the target RPM setting."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson A&P Powerplant Page 2-16 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 59,
+   "topic": "17.6",
+   "text": "The power output of a turboprop engine is checked by.",
+   "opts": [
+    "reference Thrust.",
+    "reference RPM.",
+    "reference Torque."
+   ],
+   "answer": 2,
+   "explain": "Reference: Rolls Royce Jet Engine Page 137. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 506,
+   "n": 60,
+   "topic": "17.6",
+   "text": "Immediately after blending out damage to to a blade the repair must be.",
+   "opts": [
+    "crack checked.",
+    "re-protected against corrosion.",
+    "balanced."
+   ],
+   "answer": 0,
+   "explain": "Crack check before re-protection",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 61,
+   "topic": "17.6",
+   "text": "How is the efficiency of a turbo prop engine assessed?.",
+   "opts": [
+    "By comparing torque meter pressure against a reference figure.",
+    "By comparing compressor and propeller RPM against a reference figure.",
+    "By correcting propeller RPM for ambient Air temperature and barometric pressure."
+   ],
+   "answer": 2,
+   "explain": "Reference: Rolls Royce The Jet Engine Page 138 Refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 62,
+   "topic": "17.6",
+   "text": "The limits for a tracking check are.",
+   "opts": [
+    "1/8 inch maximum difference between opposite blades.",
+    "1/4 inch maximum difference between adjacent blades.",
+    "1/8 inch maximum difference between all blades."
+   ],
+   "answer": 2,
+   "explain": "Reference: Jepperson Aircraft Propellers and Controls Page 43 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 63,
+   "topic": "17.6",
+   "text": "After a lightning strike.",
+   "opts": [
+    "the heater elements should be checked for continuity and insulation.",
+    "the prop must be tracked.",
+    "the propeller shaft should be checked for concentricity."
+   ],
+   "answer": 0,
+   "explain": "Taken from unattributed notes- has anyone got a reference?",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 64,
+   "topic": "17.6",
+   "text": "After overspeeding to 110%.",
+   "opts": [
+    "no action is required.",
+    "return propeller for overhaul.",
+    "remove propeller for inspection."
+   ],
+   "answer": 0,
+   "explain": "Up to 115% no action is necessary. Correct Ans-decrease. Explanation.A head wind on a dead engine will cause the prop to windmill. Therefore a tail wind must do the opposite",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 65,
+   "topic": "17.6",
+   "text": "Adjustments to a variable pitch propeller are.",
+   "opts": [
+    "individually.",
+    "individually and collectively.",
+    "collectively."
+   ],
+   "answer": 1,
+   "explain": "Taken from unattributed notes- has anyone got a reference?",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 66,
+   "topic": "17.6",
+   "text": "When a propeller has had a report of overspeeding.",
+   "opts": [
+    "the propeller must be removed and tracked.",
+    "procedure is dependant on the extent of overspeeding.",
+    "the propeller must be removed and sent to the manufacturer."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAIPS Lflt PL/1-4 refers inspection after overspeeding depends upon amount of overspeed",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 67,
+   "topic": "17.6",
+   "text": "The most significant effect of stone chips on a propeller is.",
+   "opts": [
+    "thrust output of the propeller.",
+    "structural integrity of the propeller.",
+    "aerodynamic capability of the propeller."
+   ],
+   "answer": 1,
+   "explain": "Cracks are initiated by stone chips etc. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 68,
+   "topic": "17.6",
+   "text": "Ground running an aircraft with a fixed pitch prop with its tail into wind causes the engine RPM to.",
+   "opts": [
+    "made in the air using the synchronizer.",
+    "made on the ground with the engine stationary.",
+    "made on the ground with the engine running."
+   ],
+   "answer": 1,
+   "explain": "Governor spring pressure may be adjusted but only with the engine stationary!!",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 69,
+   "topic": "17.6",
+   "text": "When a propeller is removed, the securing parts are kept with.",
+   "opts": [
+    "the engine.",
+    "the propeller.",
+    "all separately in cases."
+   ],
+   "answer": 0,
+   "explain": "It is believed that the securing parts stay with the engine, but no reference can be found to support this",
+   "source": "bank 2"
+  },
+  {
+   "exam": 507,
+   "n": 70,
+   "topic": "17.6",
+   "text": "During engine warm up the mixture should be at.",
+   "opts": [
+    "lean, blades at superfine.",
+    "rich, blades at superfine.",
+    "rich, blades at feather."
+   ],
+   "answer": 1,
+   "explain": "A&P Mechanics EA65 states that engines should not be warmed up with a lean mixture and you would not do it with the prop in feather, the engine load would be too great therefore b must be correct",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 71,
+   "topic": "17.6",
+   "text": "When unfeathering a propeller use.",
+   "opts": [
+    "minimum RPM/min throttle.",
+    "maximum RPM/min throttle.",
+    "any RPM min throttle."
+   ],
+   "answer": 0,
+   "explain": "A correspondent reports that for a SAAB 340 the power lever is set at ground idle (940 RPM) and the condition lever at unfeather",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 72,
+   "topic": "17.6",
+   "text": "How is the concentricity of a propeller shaft checked?.",
+   "opts": [
+    "Ring gauge.",
+    "Dial Test Indicator (DTI).",
+    "Micrometer."
+   ],
+   "answer": 1,
+   "explain": "CAIPs show DTI's checking concentricity of crankshafts etc. C. zero boost pressure and actual air pressure is used. Correct Ans-zero boost pressure and actual air pressure is used. Explanation.CAIPs Leaflet EL/3-2 para 9.8.3 refers to testing on the fine pitch stops and at the same manifold pressure indicated before the engine was started (IE zero boost), corrected for",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 73,
+   "topic": "17.6",
+   "text": "A splined hub is found be loose with the.",
+   "opts": [
+    "front cones bottomed against the front end of the splines.",
+    "excessive spline wear.",
+    "retaining nut torque loading too low."
+   ],
+   "answer": 0,
+   "explain": "Cones used to centralise hubs on shafts. If they do not seat properly the hub cannot be held firm. See Jeppesen propellers and controls fig 5-19",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 74,
+   "topic": "17.6",
+   "text": "The cause of propeller out-of-track vibration is.",
+   "opts": [
+    "propeller blade angle too large.",
+    "static imbalance.",
+    "blade stiffness not exactly matched."
+   ],
+   "answer": 2,
+   "explain": "Vibration caused by blades being out of track means that the blades do not rotate in the same plane of rotation. Variable blade stiffness could cause the blades to flex and thus cause the blades not to track in the same plane",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 75,
+   "topic": "17.6",
+   "text": "Propeller slip rings should be.",
+   "opts": [
+    "cleaned and left dry.",
+    "lubricated with graphite grease.",
+    "lubricated with silicon grease."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAIPs PL/1-4 para 3.2.8 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 76,
+   "topic": "17.6",
+   "text": "On propeller securing plates circlips should be.",
+   "opts": [
+    "used once only.",
+    "annealed and the springiness put back into the circlip before it can be used again.",
+    "used again as long as the circlip springs back first time."
+   ],
+   "answer": 0,
+   "explain": "Lycoming have issued mandatory service bulletin 240S dated 3 Feb 2003 stating that circlips, lockplates shims and retaining rings must be replaced at overhaul or removal regardless of condition. DOWNLOAD OUR MOBILE APP FROM PLAY STORE @DGCA QUESTION PAPERS IF YOU HAVE PREVIOUS SESSION QUESTION PAPERS, SHARE WITH US AT AVIATORSLINKS@GMAIL.COM 17.5 Propeller Ice Protection 17.6 Propeller Maintenance 17.7 Propeller Storage and Preservation Explanation.The counterweights are the clue here. This is a single acting propeller, therefore if the tank is full the spring must be fully extended to counteract an overspeed condition",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 77,
+   "topic": "17.6",
+   "text": "Where would you find information on RPM and Power ratings?.",
+   "opts": [
+    "Engine Log book.",
+    "Painted onto the propeller.",
+    "Etched on the Propeller."
+   ],
+   "answer": 0,
+   "explain": "CAIPs leaflet EL/3-2 states that the reference RPM is recorded in the engine log book for power assurance checks",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 78,
+   "topic": "17.6",
+   "text": "If a 2 blade prop is placed on a knife edge and it ends up horizontal (blades at 3 and 9 o'clock positions), it is said to be in balance.",
+   "opts": [
+    "vertically.",
+    "horizontally.",
+    "dynamically."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jeppersen Aircraft Propellers and Controls Page 20 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 79,
+   "topic": "17.6",
+   "text": "Which of the following defects is cause for rejection of wooden propellers?.",
+   "opts": [
+    "Solder missing from screw heads securing metal tipping.",
+    "An oversize hub or bolthole or elongated bolt holes.",
+    "No protective coating on propeller."
+   ],
+   "answer": 1,
+   "explain": "Solder or finish can be replaced elongated holes cannot",
+   "source": "bank 2"
+  },
+  {
+   "exam": 508,
+   "n": 80,
+   "topic": "17.6",
+   "text": "Which of the following is used to correct horizontal imbalance of a wooden propeller?.",
+   "opts": [
+    "Solder.",
+    "Brass screws.",
+    "Shellac."
+   ],
+   "answer": 0,
+   "explain": "CAIPs state that adding solder to the metal tiping of the blade is the correct method for horizontal balance. Brass screws are added for vertical imbalance on the lightwieght side of the hub",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 81,
+   "topic": "17.6",
+   "text": "Which of the following determines oil and grease specifications for lubrication of propellers?.",
+   "opts": [
+    "Propeller manufacturers.",
+    "Airframe manufacturers.",
+    "Engine Manufacturers."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A. A. To support the propeller on the balance knives. B. To mark the propeller blades where weights are to be be attached. C. To level the balance stand. Correct Ans-To support the propeller on the balance knives. Explanation.AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 82,
+   "topic": "17.6",
+   "text": "The application of more protective coating on one blade than another when refinishing a wood propeller.",
+   "opts": [
+    "should never be done.",
+    "has little or no effect on operating characteristics.",
+    "may be necessary to achieve final balancing."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 83,
+   "topic": "17.6",
+   "text": "Apparent engine roughness is often a result of propeller unbalance. The effect of an unbalanced propeller will usually be.",
+   "opts": [
+    "greater at low RPM.",
+    "greater at high RPM.",
+    "approximately the same at all speeds."
+   ],
+   "answer": 1,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 84,
+   "topic": "17.6",
+   "text": "Propeller aerodynamic (thrust) imbalance can be largely eliminated by.",
+   "opts": [
+    "static balancing.",
+    "correct blade contouring and angle setting.",
+    "keeping the propeller blades within the same plane of rotation."
+   ],
+   "answer": 1,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 85,
+   "topic": "17.6",
+   "text": "What type of imbalance will cause a twobladed propeller to have a persistent tendency to come to rest in a horizontal position (with the blades parallel to the ground) while being checked on a propeller balance beam?.",
+   "opts": [
+    "Vertical.",
+    "Horizontal.",
+    "Harmonic."
+   ],
+   "answer": 0,
+   "explain": "Ans-fresh water. Explanation.AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 86,
+   "topic": "17.6",
+   "text": "How can a steel propeller hub be tested for cracks?.",
+   "opts": [
+    "By magnetic particle inspection.",
+    "By etching.",
+    "By anodizing."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 87,
+   "topic": "17.6",
+   "text": "Which of the following defects is cause of rejection of a wood propeller?.",
+   "opts": [
+    "No protective coating on propeller.",
+    "An oversize hub or bolt hole, or elongated bolt holes.",
+    "Solder missing from screw heads securing metal tipping."
+   ],
+   "answer": 1,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 88,
+   "topic": "17.6",
+   "text": "Longitudinal (fore and aft) clearance of constant speed propeller blades or cuffs must be at least 1/2 inch (12.7 mm) between propeller parts and stationary parts of the aircraft. This clearance is with the propeller blades.",
+   "opts": [
+    "at the lowest pitch angle.",
+    "at take-off pitch (maximum thrust) angle.",
+    "feathered or in the most critical pitch configuration."
+   ],
+   "answer": 2,
+   "explain": "Reference: JAR 23. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 89,
+   "topic": "17.6",
+   "text": "When lubricating a Hartzell propeller blade with grease, to prevent damage to the blade seals, the service manual may recommend on some models to.",
+   "opts": [
+    "remove the seals prior to greasing and reinstall them afterwards.",
+    "remove one of the two grease nipples for the blade, and grease the blade through the remaining nipple.",
+    "pump grease into both grease nipples for the blade simultaneously."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 509,
+   "n": 90,
+   "topic": "17.6",
+   "text": "When running-up an engine and testing a newly installed hydromatic propeller, it is necessary to exercise the propeller by moving the governor control through its entire travel several times to.",
+   "opts": [
+    "seat the blades fully against the low pitch stop.",
+    "remove any entrapped air.",
+    "test the maximum RPM setting of the governor."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 91,
+   "topic": "17.6",
+   "text": "What is indicated when the front cone bottoms while installing a propeller?.",
+   "opts": [
+    "Blade angles are incorrect.",
+    "Rear cone should be moved forward.",
+    "Propeller-dome combination is incorrect."
+   ],
+   "answer": 1,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 92,
+   "topic": "17.6",
+   "text": "Which of the following statements concerning the installation of a new fixed-pitch wood propeller is true?.",
+   "opts": [
+    "NAS close-tolerance bolts should be used to install the propeller.",
+    "Inspect the bolts for tightness after the first flight and again after the first 25 hours of flying.",
+    "If a separate metal hub is used, final track should be accomplished prior to installing the hub in the propeller."
+   ],
+   "answer": 1,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 93,
+   "topic": "17.6",
+   "text": "If the propeller cone or hub cone seats show evidence of galling and wear, the most likely cause is.",
+   "opts": [
+    "the propeller retaining nut was not tight enough during previous operation.",
+    "the pitch change stops were located incorrectly, causing the cone seats to act as the high pitch stop.",
+    "the front cone was not fully bottomed against the crankshaft splines during installation."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 94,
+   "topic": "17.6",
+   "text": "On aircraft equiped with hydraulically operated constant speed propellers, all ignition and magneto checking is done with the propeller in which position?.",
+   "opts": [
+    "High RPM.",
+    "Low RPM.",
+    "High pitch range."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 95,
+   "topic": "17.6",
+   "text": "Propeller blade tracking is the process of determining.",
+   "opts": [
+    "the positions of the tips of the propeller blades relative to each other.",
+    "that the blade angles are within specified tolerance of each other.",
+    "the plane of rotation of the propeller with respect to the aircraft longitudinal axis."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 96,
+   "topic": "17.6",
+   "text": "In what position is the constant-speed propeller control placed to check the magnetos?.",
+   "opts": [
+    "Full increase, low propeller blade pitch angle.",
+    "Full increase, high propeller blade pitch angle.",
+    "Full decrease, low propeller blade pitch angle."
+   ],
+   "answer": 0,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 97,
+   "topic": "17.6",
+   "text": "Oil leakage around the rear cone of a hydromatic propeller usually indicates a defective.",
+   "opts": [
+    "piston gasket.",
+    "dome-barrel oil seal.",
+    "spider-shaft oil seal."
+   ],
+   "answer": 2,
+   "explain": "Reference: NIL. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 98,
+   "topic": "17.6",
+   "text": "Maximum taper contact between crankshaft and propeller hub is determined by using.",
+   "opts": [
+    "a micrometer.",
+    "bearing blue colour transfer.",
+    "a surface gauge."
+   ],
+   "answer": 1,
+   "explain": "NIL. A. the propeller can be installed in only one position. B. check carefully for front cone bottoming against the pins. C. install the propeller so that the blades are positioned for hand propping. Correct Ans-the propeller can be installed in only one position. Explanation.AC65-12A. DOWNLOAD OUR MOBILE APP FROM PLAY STORE @DGCA QUESTION PAPERS IF YOU HAVE PREVIOUS SESSION QUESTION PAPERS, SHARE WITH US AT AVIATORSLINKS@GMAIL.COM 17.5 Propeller Ice Protection 17.6 Propeller Maintenance 17.7 Propeller Storage and Preservation Explanation.NIL",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 99,
+   "topic": "17.6",
+   "text": "Repairs of aluminium alloy adjustable pitch propellers are not permitted to be made on the.",
+   "opts": [
+    "shank.",
+    "face.",
+    "back."
+   ],
+   "answer": 0,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 510,
+   "n": 100,
+   "topic": "17.6",
+   "text": "Which of the following methods is used to straighten a bent aluminium propeller blade that is within repairable limits?.",
+   "opts": [
+    "Cold straightening only.",
+    "Careful heating to accomplish straightening, followed by heat treatment to store original strength.",
+    "Either hot or cold straightening, depending on the location and severity of damage."
+   ],
+   "answer": 0,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 101,
+   "topic": "17.6",
+   "text": "It is important that nicks in aluminium alloy propeller blades be repaired as soon as possible in order to.",
+   "opts": [
+    "equalize the centrifugal loads between the blades.",
+    "maintain equal aerodynamic characteristics between blades.",
+    "eliminate stress concentration points."
+   ],
+   "answer": 2,
+   "explain": "Reference: AC43.13-1B. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 102,
+   "topic": "17.6",
+   "text": "Minor surface damage located in a repairable area, but not on the leading or trailing edges of aluminium blades, may be repaired by first.",
+   "opts": [
+    "sanding and applying a proper filler.",
+    "filing with a half round or flat file.",
+    "filing with a riffle file."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 103,
+   "topic": "17.6",
+   "text": "Minor surface damage located in a repairable area, but not on the leading or trailing edges of composite blades, may be repaired by.",
+   "opts": [
+    "filing with a half round or flat file.",
+    "filing with a riffle file.",
+    "sanding and applying a proper filler."
+   ],
+   "answer": 2,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 104,
+   "topic": "17.6",
+   "text": "After removal of aluminium blade damage, the affected surface should be polished with.",
+   "opts": [
+    "powdered soapstone.",
+    "fine steel wool.",
+    "very fine sandpaper."
+   ],
+   "answer": 2,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 105,
+   "topic": "17.6",
+   "text": "When preparing a propeller blade for inspection it should be cleaned with.",
+   "opts": [
+    "steel wool.",
+    "mild soap and water.",
+    "methyl ethyl ketone."
+   ],
+   "answer": 1,
+   "explain": "AC65-12A",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 106,
+   "topic": "17.6",
+   "text": "What method would you use to inspect an aluminium propeller blade when a crack is suspected?.",
+   "opts": [
+    "A bright light and magnifying glass.",
+    "Magnetic particle inspection.",
+    "Dye penetrant inspection."
+   ],
+   "answer": 2,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 107,
+   "topic": "17.6",
+   "text": "Removal of propeller blade tips within the Type Certificate Data Sheet limits to correct a defect is.",
+   "opts": [
+    "a major repair.",
+    "a major modification.",
+    "permitted under the privileges and limitations of a category B1 licence."
+   ],
+   "answer": 0,
+   "explain": "NILL",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 108,
+   "topic": "17.6",
+   "text": "Which of the following generally renders an aluminium alloy propeller unrepairable?.",
+   "opts": [
+    "A transverse crack of any size.",
+    "Any repairs that would require shortening and re-contouring of blades.",
+    "Any slag inclusions or cold shuts."
+   ],
+   "answer": 0,
+   "explain": "AC43.13-1B",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 109,
+   "topic": "17.6",
+   "text": "What is the acceptable amount of cushion in a governor control lever?.",
+   "opts": [
+    "1/4 inch.",
+    "1/8 inch.",
+    "3/8 inch."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 511,
+   "n": 110,
+   "topic": "17.7",
+   "text": "Rubber components should be stored in.",
+   "opts": [
+    "the dark.",
+    "natural light.",
+    "flouresent light."
+   ],
+   "answer": 0,
+   "explain": "Reference: NIL. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 111,
+   "topic": "17.7",
+   "text": "The maximum storage periods for installed propellers are detailed in the.",
+   "opts": [
+    "Airworthiness Notices.",
+    "aircraft Maintenance Manual.",
+    "propeller overhaul and repair manual."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 112,
+   "topic": "17.7",
+   "text": "When storing wooden propellers.",
+   "opts": [
+    "store in a dry well ventilated and illuminated location.",
+    "store in a horizontal position.",
+    "wrap in greaseproof paper."
+   ],
+   "answer": 1,
+   "explain": "Reference: Jepperson A&P Powerplant Page 1254 refers",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 113,
+   "topic": "17.7",
+   "text": "A wooden propeller should be stored.",
+   "opts": [
+    "a dry and well ventilated area.",
+    "a warm but light storeroom.",
+    "in a room with high humidity to stop it drying and cracking."
+   ],
+   "answer": 0,
+   "explain": "A&P Technician Powerplant textbook 12-54",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 114,
+   "topic": "17.7",
+   "text": "A wooden propeller in storage.",
+   "opts": [
+    "should be wrapped loosely.",
+    "should be wrapped tightly.",
+    "should not be wrapped at-all."
+   ],
+   "answer": 2,
+   "explain": "A&P Technician Powerplant textbook 12-54",
+   "source": "bank 2"
+  },
+  {
+   "exam": 512,
+   "n": 115,
+   "topic": "17.7",
+   "text": "A VP propeller mechanism, for storage for long periods should.",
+   "opts": [
+    "be filled with special inhibiting oil to prevent condensation and corrosion.",
+    "be filled with the normal operating oil to prevent condensation and corrosion.",
+    "should be completely emptied and dried."
+   ],
+   "answer": 2,
+   "explain": "NIL.",
+   "source": "bank 2"
+  }
+ ]
+}

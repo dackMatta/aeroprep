@@ -1,0 +1,3437 @@
+{
+ "module": "M4",
+ "questions": [
+  {
+   "exam": 1,
+   "n": 1,
+   "topic": "4.1",
+   "text": "What gives the colour of an LED?",
+   "opts": [
+    "The type of gas used inside it",
+    "The active element",
+    "The plastic it is encased in"
+   ],
+   "answer": 1,
+   "explain": "The active element is the element used in the doping of the semiconductor material. Aircraft Electricity and Electronics 5th Edition Eismin Page 121"
+  },
+  {
+   "exam": 1,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A germanium diode is used for",
+   "opts": [
+    "modulation",
+    "voltage stabilization",
+    "rectification"
+   ],
+   "answer": 2,
+   "explain": "Germanium diode has the least forward bias voltage drop and is best for recification"
+  },
+  {
+   "exam": 1,
+   "n": 3,
+   "topic": "4.1",
+   "text": "Why is a diode put in parallel with an LED?",
+   "opts": [
+    "To protect it from AC",
+    "So it will work only above a certain voltage",
+    "So it will work only below a certain voltage"
+   ],
+   "answer": 0,
+   "explain": "An LED has a high forward bias voltage drop but is easily damaged when reverse biased. AC is therefore not good for an LED"
+  },
+  {
+   "exam": 1,
+   "n": 4,
+   "topic": "4.1",
+   "text": "When testing the forward bias of a diode with a multimeter",
+   "opts": [
+    "it does not matter which terminal the positive lead of the ohmeter is placed",
+    "the positive lead of the ohmeter is placed on the cathode",
+    "the positive lead of the ohmeter is placed on the anode"
+   ],
+   "answer": 2,
+   "explain": "To test forward bias, the positive lead of the multimeter must be placed on the anode. Note: If the question says 'moving coil meter' then it would be the negative lead on the anode, since the negative side of the battery in such a meter is connected to the + lead. Aircraft Electricity and Electronics 5th Edition Eismin Page 113"
+  },
+  {
+   "exam": 1,
+   "n": 5,
+   "topic": "4.1",
+   "text": "In an NPN transistor the P is the",
+   "opts": [
+    "base",
+    "emitter",
+    "collector"
+   ],
+   "answer": 0,
+   "explain": "NPN or PNP, the middle one is always the Base. Aircraft Electricity and Electronics 5th Edition Eismin Page 116"
+  },
+  {
+   "exam": 1,
+   "n": 6,
+   "topic": "4.3",
+   "text": "The output of a tachogenerator is",
+   "opts": [
+    "proportional to acceleration",
+    "proportional to position",
+    "proportional to speed of rotation"
+   ],
+   "answer": 2,
+   "explain": "Read up on tachogenerators"
+  },
+  {
+   "exam": 1,
+   "n": 7,
+   "topic": "4.3",
+   "text": "AC power is supplied to",
+   "opts": [
+    "torque receiver only",
+    "torque transmitter only",
+    "both the torque receiver and torque transmitter"
+   ],
+   "answer": 2,
+   "explain": "Read up on torque synchros"
+  },
+  {
+   "exam": 1,
+   "n": 9,
+   "topic": "4.2",
+   "text": "How is a PCB protected after manufacture?",
+   "opts": [
+    "With non-conductive varnish",
+    "With wax",
+    "By conformal coating"
+   ],
+   "answer": 2,
+   "explain": "Although varnish is often used on PCBs, 'conformal coating' is the name of the process usually applied to aircraft use PCBs. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 1,
+   "n": 10,
+   "topic": "4.3",
+   "text": "A differential synchro",
+   "opts": [
+    "can only be used as a receiver",
+    "can be used as either a transmitter or a receiver",
+    "can only be used as a transmitter"
+   ],
+   "answer": 1,
+   "explain": "The TDX is a transmitter, the TDR is a receiver."
+  },
+  {
+   "exam": 2,
+   "n": 1,
+   "topic": "4.1",
+   "text": "Which of the following describes the characteristics of a Thyristor?",
+   "opts": [
+    "High voltage handling",
+    "High current handling",
+    "High power handling"
+   ],
+   "answer": 1,
+   "explain": "A thyristor (such as an SCR) is a high current switching device"
+  },
+  {
+   "exam": 2,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A semiconductor doped with an element having a valency of 5 will produce",
+   "opts": [
+    "either an N type or a P type depending on what type of semiconductor material is used",
+    "an N type material",
+    "a P type material"
+   ],
+   "answer": 1,
+   "explain": "Pentavalent materials make an N type material due to its extra electron. Aircraft Electricity and Electronics 5th Edition Eismin Page 110"
+  },
+  {
+   "exam": 2,
+   "n": 3,
+   "topic": "4.1",
+   "text": "What are the ideal characteristics of an Op Amp?",
+   "opts": [
+    "Infinite gain, infinite input Impedance and zero output impedance",
+    "Low gain, infinite input Impedance and zero output impedance",
+    "Infinite gain, infinite input Impedance and infinite output impedance"
+   ],
+   "answer": 0,
+   "explain": "Read up on Op Amps"
+  },
+  {
+   "exam": 2,
+   "n": 5,
+   "topic": "4.1",
+   "text": "What gate does the following Boolean expression represent F = A.B.C",
+   "opts": [
+    "OR",
+    "NOT",
+    "AND"
+   ],
+   "answer": 2,
+   "explain": "You must know the Boolean expressions"
+  },
+  {
+   "exam": 2,
+   "n": 6,
+   "topic": "4.1",
+   "text": "What gate does the following Boolean expression represent F = A+B+C",
+   "opts": [
+    "NOT",
+    "NOR",
+    "OR"
+   ],
+   "answer": 2,
+   "explain": "You must know the Boolean expressions"
+  },
+  {
+   "exam": 2,
+   "n": 7,
+   "topic": "4.1",
+   "text": "To decrease the voltage gain of a common emitter amplifier you would increase the resistance in the",
+   "opts": [
+    "emitter circuit",
+    "base circuit",
+    "collector circuit"
+   ],
+   "answer": 2,
+   "explain": "Decreasing the collector resistance (RL) increases the output voltage of the transistor."
+  },
+  {
+   "exam": 2,
+   "n": 8,
+   "topic": "4.3",
+   "text": "A resolver has",
+   "opts": [
+    "2 coils on the rotor and 3 coils on the stator",
+    "3 coils on the rotor and 2 coils on the stator",
+    "2 coils on the rotor and 2 coils on the stator"
+   ],
+   "answer": 2,
+   "explain": "Read up on resolvers"
+  },
+  {
+   "exam": 2,
+   "n": 9,
+   "topic": "4.3",
+   "text": "The 'null' point on a control synchro is when the two rotors are",
+   "opts": [
+    "at 90o to each other",
+    "wired in series",
+    "parallel to each other"
+   ],
+   "answer": 0,
+   "explain": "Read up on synchros"
+  },
+  {
+   "exam": 2,
+   "n": 10,
+   "topic": "4.1",
+   "text": "A FET when compared to a junction transistor is",
+   "opts": [
+    "current operated",
+    "high impedance",
+    "low impedance"
+   ],
+   "answer": 1,
+   "explain": "The biggest advantage of a FET is its high input impedence"
+  },
+  {
+   "exam": 3,
+   "n": 1,
+   "topic": "4.1",
+   "text": "What type of diode would be used to stop voltage spikes across a coil of a relay?",
+   "opts": [
+    "Gunn diode",
+    "Schottky diode",
+    "Double acting diode"
+   ],
+   "answer": 2,
+   "explain": "Read up on the different types of diode. Aircraft Electricity and Electronics 5th Edition Eismin Page 121"
+  },
+  {
+   "exam": 3,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A silicon diode, when compared to a germanium diode has",
+   "opts": [
+    "less forward bias voltage",
+    "a higher forward bias voltage",
+    "the same forward bias voltage"
+   ],
+   "answer": 1,
+   "explain": "Si = 0.6V, Ge = 0.2V. Aircraft Electricity and Electronics 5th Edition Eismin Page"
+  },
+  {
+   "exam": 3,
+   "n": 3,
+   "topic": "4.1",
+   "text": "A zener diode is used for",
+   "opts": [
+    "voltage stabilization",
+    "modulation",
+    "rectification"
+   ],
+   "answer": 0,
+   "explain": "Read up on the different types of diode"
+  },
+  {
+   "exam": 3,
+   "n": 4,
+   "topic": "4.2",
+   "text": "A multi-layer PCB has",
+   "opts": [
+    "one layer on either side",
+    "two or more layers on one or both sides",
+    "two or more layers connected in series"
+   ],
+   "answer": 1,
+   "explain": "CAIPs MMC/1-1 Para 15."
+  },
+  {
+   "exam": 3,
+   "n": 5,
+   "topic": "4.3",
+   "text": "When a servomotor overshoots after a step input and oscillates it is",
+   "opts": [
+    "over damped",
+    "critically damped",
+    "under damped"
+   ],
+   "answer": 2,
+   "explain": "Get a copy of Pallett's Automatic Flight Control and read up on servos"
+  },
+  {
+   "exam": 3,
+   "n": 6,
+   "topic": "4.3",
+   "text": "The rotor of a desynn indicator is",
+   "opts": [
+    "an AC magnet",
+    "a permanent magnet",
+    "an electromagnet"
+   ],
+   "answer": 1,
+   "explain": "Read up on Desynn system. Aircraft Electricity and Electronics 5th Edition Eismin Page 352"
+  },
+  {
+   "exam": 3,
+   "n": 7,
+   "topic": "4.1",
+   "text": "The position feedback from a potentiometer is",
+   "opts": [
+    "90 degrees out of phase",
+    "in phase",
+    "anti-phase"
+   ],
+   "answer": 2,
+   "explain": "Get a copy of Pallett's Automatic Flight Control and read up on servos"
+  },
+  {
+   "exam": 3,
+   "n": 8,
+   "topic": "4.3",
+   "text": "A differential synchro has",
+   "opts": [
+    "3 phase stator, 3 phase rotor",
+    "single phase stator, 2 phase rotor",
+    "3 phase stator, single phase rotor"
+   ],
+   "answer": 0,
+   "explain": "Get a copy of Pallett's Automatic Flight Control and read up on synchros"
+  },
+  {
+   "exam": 3,
+   "n": 9,
+   "topic": "4.3",
+   "text": "When a servomotor has stopped, the rate feedback from a tachogenerator is",
+   "opts": [
+    "maximum and in phase",
+    "zero",
+    "maximum and anti-phase"
+   ],
+   "answer": 1,
+   "explain": "Get a copy of Pallett's Automatic Flight Control and read up on servos"
+  },
+  {
+   "exam": 3,
+   "n": 10,
+   "topic": "4.3",
+   "text": "A tachogenerator is usually used for",
+   "opts": [
+    "rate feedback",
+    "position feedback",
+    "angular feedback"
+   ],
+   "answer": 0,
+   "explain": "Get a copy of Pallett's Automatic Flight Control and read up on servos"
+  },
+  {
+   "exam": 4,
+   "n": 2,
+   "topic": "4.3",
+   "text": "Differential synchros have",
+   "opts": [
+    "a transmitter only",
+    "a receiver only",
+    "a transmitter and a receiver"
+   ],
+   "answer": 2,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 4,
+   "n": 3,
+   "topic": "4.1",
+   "text": "In an integrated circuit, the components are mounted",
+   "opts": [
+    "by means of wires connecting them",
+    "by metal screws",
+    "by metal oxide film"
+   ],
+   "answer": 2,
+   "explain": "A metal oxide film is etched onto the surface of the IC to make the conductors."
+  },
+  {
+   "exam": 4,
+   "n": 5,
+   "topic": "4.1",
+   "text": "One characteristic of the emitter follower is",
+   "opts": [
+    "low current amplification",
+    "high voltage amplification",
+    "low resistance output"
+   ],
+   "answer": 2,
+   "explain": "The emitter follower (common collector) has the lowest output resistance of all three configurations."
+  },
+  {
+   "exam": 4,
+   "n": 6,
+   "topic": "4.3",
+   "text": "A reduction from the optimum setting of the velocity feedback in a servo loop could cause",
+   "opts": [
+    "low servo gain",
+    "slow response",
+    "instability"
+   ],
+   "answer": 2,
+   "explain": "See Pallett Automatic Flight Control pg 88."
+  },
+  {
+   "exam": 4,
+   "n": 7,
+   "topic": "4.3",
+   "text": "In a torque synchro system, the power supply is connected to",
+   "opts": [
+    "the rotor windings of the transmitter only",
+    "the rotor windings of both the transmitter and receiver",
+    "the stator windings of the transmitter"
+   ],
+   "answer": 1,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 135. Aircraft Electricity and Electronics 5th Edition Eismin Page 185/6"
+  },
+  {
+   "exam": 4,
+   "n": 8,
+   "topic": "4.1",
+   "text": "The phase difference between the supplies of a two phase induction motor is",
+   "opts": [
+    "90o",
+    "0o",
+    "180o"
+   ],
+   "answer": 0,
+   "explain": "The phase difference of the two phases applied to an induction motor is 90 degrees."
+  },
+  {
+   "exam": 4,
+   "n": 9,
+   "topic": "4.3",
+   "text": "To reduce overshoot errors in a synchro",
+   "opts": [
+    "the gain of the amplifier is increased",
+    "the system will have velocity feedback",
+    "the system will have position feedback"
+   ],
+   "answer": 1,
+   "explain": "Velocity feedback is used to reduce overshoot and oscillations."
+  },
+  {
+   "exam": 4,
+   "n": 10,
+   "topic": "4.3",
+   "text": "A synchro transformer is used to",
+   "opts": [
+    "derive an error voltage from a synchro transmitter signal and a shaft position",
+    "obtain a 26 volt AC reference",
+    "add the output of two synchro transmitters"
+   ],
+   "answer": 0,
+   "explain": "See Pallett Automatic Flight Control pg 135."
+  },
+  {
+   "exam": 5,
+   "n": 2,
+   "topic": "4.3",
+   "text": "Reversal of the complete power to a torque synchro system will",
+   "opts": [
+    "have no effect",
+    "cause reverse rotation of the receiver rotor",
+    "displace the receiver rotor by 180o"
+   ],
+   "answer": 0,
+   "explain": "Since both rotors are supplied with the same AC, reversing the connections to both will have no effect."
+  },
+  {
+   "exam": 5,
+   "n": 3,
+   "topic": "4.3",
+   "text": "The power supply to a torque synchro system is",
+   "opts": [
+    "AC",
+    "DC",
+    "AC or DC"
+   ],
+   "answer": 0,
+   "explain": "See PAllett Aircraft Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 5,
+   "n": 5,
+   "topic": "4.1",
+   "text": "When a positive voltage is applied to the base of a normally biased n-p-n common emitter amplifier",
+   "opts": [
+    "the collector voltage goes less positive",
+    "the base current decreases",
+    "the emitter current decreases"
+   ],
+   "answer": 0,
+   "explain": "Sketch the circuit and work it out."
+  },
+  {
+   "exam": 5,
+   "n": 6,
+   "topic": "4.1",
+   "text": "An amplifier current gain will be slightly less than 1, but its voltage gain will be high, if it is connected in the",
+   "opts": [
+    "common collector configuration",
+    "common emitter configuration",
+    "common base configuration"
+   ],
+   "answer": 2,
+   "explain": "Only the common base configuration provides a current gain of less than 1."
+  },
+  {
+   "exam": 5,
+   "n": 7,
+   "topic": "4.3",
+   "text": "An open loop system is one which has",
+   "opts": [
+    "position feedback only",
+    "rate feedback loop",
+    "no direct feedback loop"
+   ],
+   "answer": 2,
+   "explain": "Open loop has no feedback."
+  },
+  {
+   "exam": 5,
+   "n": 8,
+   "topic": "4.3",
+   "text": "Mechanical friction in a servo results in",
+   "opts": [
+    "increased inertia",
+    "reduced gain",
+    "increased damping"
+   ],
+   "answer": 2,
+   "explain": "Friction devices are sometimes used to increase damping and thus decrease oscillations."
+  },
+  {
+   "exam": 5,
+   "n": 9,
+   "topic": "4.1",
+   "text": "The position feedback signal is",
+   "opts": [
+    "in phase with the input demand signal",
+    "phase advanced by 90o with respect to the input signal",
+    "in anti-phase with the demand signal"
+   ],
+   "answer": 2,
+   "explain": "The positive feedback must be in anti-phase if it is to oppose the demand input."
+  },
+  {
+   "exam": 5,
+   "n": 10,
+   "topic": "4.3",
+   "text": "A servo system that overshoots and oscillates is",
+   "opts": [
+    "under damped",
+    "over damped",
+    "critically damped"
+   ],
+   "answer": 0,
+   "explain": "Oscillations are caused by an underdamped system."
+  },
+  {
+   "exam": 6,
+   "n": 1,
+   "topic": "4.3",
+   "text": "The power supply to a torque synchro system is connected to",
+   "opts": [
+    "the transmitter rotor only",
+    "the transmitter stator",
+    "the transmitter and receiver rotors"
+   ],
+   "answer": 2,
+   "explain": "See Pallett Aircraft |Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 6,
+   "n": 2,
+   "topic": "4.3",
+   "text": "If the rotor of the receiver in a torque synchro system was prevented from aligning with the transmitter rotor, then",
+   "opts": [
+    "a high current will flow in the stator windings",
+    "the transmitter rotor will turn to align with the receiver rotor",
+    "the receiver will overheat"
+   ],
+   "answer": 0,
+   "explain": "Current flows in the stator whenever the rotor are not in correspondence."
+  },
+  {
+   "exam": 6,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A zener diode",
+   "opts": [
+    "allows current to flow in one direction",
+    "acts like a switch",
+    "stabilizes voltage at a predetermined level"
+   ],
+   "answer": 2,
+   "explain": "Zener diodes are usually used in voltage regulator circuits. Aircraft Electricity and Electronics 5th Edition Eismin Page 385"
+  },
+  {
+   "exam": 6,
+   "n": 5,
+   "topic": "4.1",
+   "text": "The common collector amplifier is sometimes called the emitter follower circuit because",
+   "opts": [
+    "the emitter voltage follows the collector voltage",
+    "the emitter current follows the collector current",
+    "the emitter voltage follows the base voltage"
+   ],
+   "answer": 2,
+   "explain": "Read up on transistor configurations and their respective outputs/inputs."
+  },
+  {
+   "exam": 6,
+   "n": 6,
+   "topic": "4.1",
+   "text": "In a toroidal resistance transmitter indicator system, the power supply is connected to",
+   "opts": [
+    "the rotor",
+    "the resistor slab",
+    "the brushes"
+   ],
+   "answer": 2,
+   "explain": "A toroidal resistance indicator is better known as a Desynn indicator."
+  },
+  {
+   "exam": 6,
+   "n": 7,
+   "topic": "4.3",
+   "text": "When a servo has reached its null and stopped, the velocity feedback is",
+   "opts": [
+    "maximum and in phase",
+    "maximum and anti-phase",
+    "zero"
+   ],
+   "answer": 2,
+   "explain": "Velocity feedback will stop when the load is at rest."
+  },
+  {
+   "exam": 6,
+   "n": 8,
+   "topic": "4.3",
+   "text": "The primary purpose of rate feedback in a positional servo system is to",
+   "opts": [
+    "ensure system linearity",
+    "ensure minimum response time",
+    "prevent excessive overshoot"
+   ],
+   "answer": 2,
+   "explain": "Rate feedback is to prevent excesive overshoot and oscillation."
+  },
+  {
+   "exam": 6,
+   "n": 9,
+   "topic": "4.3",
+   "text": "In an AC rate servo, a steady input will result in the servomotor",
+   "opts": [
+    "rotating to a new datum position",
+    "rotating at a constant speed",
+    "oscillating about a new datum"
+   ],
+   "answer": 1,
+   "explain": "An AC rate servo is designed to rotate a load (such as a radar dish) at a constant speed continually."
+  },
+  {
+   "exam": 6,
+   "n": 10,
+   "topic": "4.3",
+   "text": "An E&I bar output at datum has",
+   "opts": [
+    "an imbalance of voltages in the secondary windings",
+    "no induced voltage in the secondary windings",
+    "equal and opposite voltages induced in the secondary"
+   ],
+   "answer": 2,
+   "explain": "See Pallett Automatic Flight Control pg 130."
+  },
+  {
+   "exam": 7,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A non-inverting op-amp",
+   "opts": [
+    "has a non-inverting input and an inverting output",
+    "a non-inverting input connection only",
+    "has an inverting input and a non-inverting output"
+   ],
+   "answer": 1,
+   "explain": "Read up on op amps."
+  },
+  {
+   "exam": 7,
+   "n": 2,
+   "topic": "4.1",
+   "text": "Amplifiers may be classified as",
+   "opts": [
+    "voltage amplifiers or power amplifiers",
+    "voltage amplifiers or impedance amplifiers",
+    "common emitter or common collector amplifiers"
+   ],
+   "answer": 0,
+   "explain": "Amplifiers are classified as either voltage or power amplifiers."
+  },
+  {
+   "exam": 7,
+   "n": 3,
+   "topic": "4.1",
+   "text": "What is a shottky diode used for?",
+   "opts": [
+    "Very high frequency applications",
+    "Rectification",
+    "Stabilsation"
+   ],
+   "answer": 0,
+   "explain": "A shottky diode has very little junction capacitance and can be used for very high frequency swiching applications."
+  },
+  {
+   "exam": 7,
+   "n": 4,
+   "topic": "4.3",
+   "text": "The result of cross connecting two of the transmission leads in a torque synchro system and then turning the rotor of the transmitter 60o clockwise would be",
+   "opts": [
+    "the receiver would move 60o anticlockwise",
+    "the receiver would move 120o anticlockwise",
+    "the receiver would move 60o clockwise"
+   ],
+   "answer": 0,
+   "explain": "Read up on synchro faults."
+  },
+  {
+   "exam": 7,
+   "n": 5,
+   "topic": "4.3",
+   "text": "The control windings of a two phase servomotor is supplied with AC voltage of",
+   "opts": [
+    "variable phase",
+    "constant amplitude",
+    "variable amplitude, variable phase"
+   ],
+   "answer": 2,
+   "explain": "The control windings are fed with variable amplitude AC but the amplitude can be positive (in phase) or negative (anti-phase)."
+  },
+  {
+   "exam": 7,
+   "n": 6,
+   "topic": "4.3",
+   "text": "In a torque synchro that includes a differential synchro the power supply is connected to",
+   "opts": [
+    "all three rotors",
+    "the transmitter rotor only",
+    "the transmitter and receiver rotors only"
+   ],
+   "answer": 2,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 7,
+   "n": 7,
+   "topic": "4.3",
+   "text": "A differential synchro rotor has",
+   "opts": [
+    "three windings",
+    "one winding",
+    "two windings"
+   ],
+   "answer": 0,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 7,
+   "n": 8,
+   "topic": "4.3",
+   "text": "If the rotor of a control synchro sticks",
+   "opts": [
+    "the position feedback will oscillate",
+    "high current will flow",
+    "the system hunts"
+   ],
+   "answer": 1,
+   "explain": "High current flows in the stators whenever the rotors are not in correspondence."
+  },
+  {
+   "exam": 7,
+   "n": 9,
+   "topic": "4.3",
+   "text": "With the reversal of the connections to the rotor of the transmitter of a torque synchro, the position of the receiver rotor will be",
+   "opts": [
+    "changed by 180o",
+    "unchanged",
+    "changed by 120o"
+   ],
+   "answer": 0,
+   "explain": "Read up on synchro faults"
+  },
+  {
+   "exam": 7,
+   "n": 10,
+   "topic": "4.3",
+   "text": "The application of a 'stick-off' voltage to a control synchro servo system is",
+   "opts": [
+    "to prevent alignment to a false null",
+    "to overcome the effect of static friction",
+    "to overcome the effect of viscous friction"
+   ],
+   "answer": 0,
+   "explain": "Stick-off voltage is to prevent alignment to a false null (i.e. 180 degrees out) when system is switched off."
+  },
+  {
+   "exam": 8,
+   "n": 1,
+   "topic": "4.1",
+   "text": "When removing a microprocessor",
+   "opts": [
+    "ensure the power is OFF to avoid static discharge",
+    "no damage is done by static discharge",
+    "considerable damage can be done by static discharge"
+   ],
+   "answer": 2,
+   "explain": "Read up on microprocessors."
+  },
+  {
+   "exam": 8,
+   "n": 2,
+   "topic": "4.1",
+   "text": "An amplifier can provide both voltage gain and current gain when it is connected in the",
+   "opts": [
+    "common collector configuration",
+    "common base configuration",
+    "common emitter configuration"
+   ],
+   "answer": 2,
+   "explain": "Only the common emitter configuration provides both current and voltage gain greater than 1."
+  },
+  {
+   "exam": 8,
+   "n": 3,
+   "topic": "4.1",
+   "text": "How do you increase voltage gain of an amplifier?",
+   "opts": [
+    "decrease base circuit bias",
+    "increase input resistance",
+    "decrease input resistance"
+   ],
+   "answer": 2,
+   "explain": "Amplifier gain = feedback resistance / input resistance."
+  },
+  {
+   "exam": 8,
+   "n": 4,
+   "topic": "4.3",
+   "text": "In a resolver synchro the stator windings are electrically displaced by",
+   "opts": [
+    "180o",
+    "90o",
+    "120o"
+   ],
+   "answer": 1,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 8,
+   "n": 5,
+   "topic": "4.3",
+   "text": "A servo system may include a brake, an automatic trim system is one example where a brake is used. The brake is",
+   "opts": [
+    "applied during trimming to prevent servo runaway",
+    "applied during trimming to prevent oscillations about the demand position",
+    "applied when trimming is complete to prevent stabilizer creep"
+   ],
+   "answer": 2,
+   "explain": "The trim switch often consists of 2 separate switches. One is to release the brake, the other is to switch on the motor."
+  },
+  {
+   "exam": 8,
+   "n": 6,
+   "topic": "4.3",
+   "text": "A resolver synchro output is obtained from a rotor with",
+   "opts": [
+    "two coils at 90o",
+    "one single coil",
+    "three coils at 120o"
+   ],
+   "answer": 0,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 135."
+  },
+  {
+   "exam": 8,
+   "n": 7,
+   "topic": "4.3",
+   "text": "In a control synchro the stator current ceases to flow when",
+   "opts": [
+    "when the two rotors are aligned",
+    "when power is removed",
+    "the CT rotor is at null"
+   ],
+   "answer": 1,
+   "explain": "In a control synchro, the stator is supplied with current at all times, whatever the transformer rotor position."
+  },
+  {
+   "exam": 8,
+   "n": 8,
+   "topic": "4.3",
+   "text": "In a speed control servo system (rate control), the purpose of the tachogenerator is",
+   "opts": [
+    "to make the deflection proportional to servo demand",
+    "to make it run at constant speed",
+    "to make the velocity proportional to servo demand"
+   ],
+   "answer": 1,
+   "explain": "The tachogenerator is to make the load rus at a constant speed."
+  },
+  {
+   "exam": 8,
+   "n": 9,
+   "topic": "4.3",
+   "text": "The result of reversing the rotor connections to the receiver of a torque synchro system is that the rotor position",
+   "opts": [
+    "is changed by 120o",
+    "is unchanged",
+    "is changed by 180o"
+   ],
+   "answer": 2,
+   "explain": "Read up on synchro faults."
+  },
+  {
+   "exam": 8,
+   "n": 10,
+   "topic": "4.3",
+   "text": "The rotor of a torque synchro indicator is",
+   "opts": [
+    "short circuited",
+    "supplied with an excitation voltage",
+    "connected in series with the transmitter stator coil"
+   ],
+   "answer": 1,
+   "explain": "The excitation voltage is that necessary to magnetise the rotor."
+  },
+  {
+   "exam": 9,
+   "n": 1,
+   "topic": "4.1",
+   "text": "When a hole diffuses from a p-region to the n-region it",
+   "opts": [
+    "lowers the potential barrier",
+    "becomes a minority carrier in the n-region",
+    "raises the potential barrier"
+   ],
+   "answer": 2,
+   "explain": "This is decriptive of holes crossing the PN junction to form the depletion layer. Aircraft Electricity and Electronics 5th Edition Eismin Page 111"
+  },
+  {
+   "exam": 9,
+   "n": 2,
+   "topic": "4.1",
+   "text": "How are the pins numbered on an op-amp IC?",
+   "opts": [
+    "counter clockwise from the dot",
+    "clockwise from the dot",
+    "from left to right from the dot"
+   ],
+   "answer": 0,
+   "explain": "Pins on an IC are always numbered counter-clockwise from the dot. Aircraft Electricity and Electronics 5th Edition Eismin Page 140"
+  },
+  {
+   "exam": 9,
+   "n": 3,
+   "topic": "4.3",
+   "text": "To increase the output of a servo amplifier, it is necessary to",
+   "opts": [
+    "increase the tacho feedback",
+    "reduce the tacho feedback",
+    "increase the position feedback"
+   ],
+   "answer": 1,
+   "explain": "Tachogenerator feedback opposes the error signal and thus reduces amplifier output."
+  },
+  {
+   "exam": 9,
+   "n": 4,
+   "topic": "4.1",
+   "text": "Angular displacement of the control coils with respect to the reference coils in a two phase induction motor are",
+   "opts": [
+    "90o, 120o",
+    "0o, 180o",
+    "90o, 270o"
+   ],
+   "answer": 2,
+   "explain": "Read up on induction motors."
+  },
+  {
+   "exam": 9,
+   "n": 5,
+   "topic": "4.3",
+   "text": "a two phase induction motor used in a servomechanism",
+   "opts": [
+    "runs with no slip",
+    "is self starting under light loads",
+    "will always require a starter"
+   ],
+   "answer": 1,
+   "explain": "Read up on induction motors."
+  },
+  {
+   "exam": 9,
+   "n": 6,
+   "topic": "4.3",
+   "text": "A servomotor having only a tachogenerator as a feedback device will",
+   "opts": [
+    "null out at a position dependant upon input error voltage",
+    "vary its speed with input error voltage",
+    "have a constant speed for any given input voltage"
+   ],
+   "answer": 2,
+   "explain": "With only a tacho feedback it is a rate servo."
+  },
+  {
+   "exam": 9,
+   "n": 7,
+   "topic": "4.3",
+   "text": "A hysteresis servo motor is used in a servomechanism because",
+   "opts": [
+    "low inertia",
+    "it has good starting characteristics",
+    "good speed/voltage relationship"
+   ],
+   "answer": 1,
+   "explain": "Read up on the hysteresis motor."
+  },
+  {
+   "exam": 9,
+   "n": 8,
+   "topic": "4.3",
+   "text": "The null position of a torque synchro system is when",
+   "opts": [
+    "the TX and TR rotors are 120o to each other",
+    "the TX and TR rotors are 90o to each other",
+    "the TX and TR rotors are parallel to each other"
+   ],
+   "answer": 2,
+   "explain": "TX and TR rotors must be parallel to be at the null position."
+  },
+  {
+   "exam": 9,
+   "n": 9,
+   "topic": "4.3",
+   "text": "Reversal of two of the stator connections on a torque synchro receiver would cause",
+   "opts": [
+    "the transmitter to become the receiver",
+    "the output to move the reverse direction to the input",
+    "the output to move the same direction as the input"
+   ],
+   "answer": 1,
+   "explain": "Read up on synchro faults."
+  },
+  {
+   "exam": 9,
+   "n": 10,
+   "topic": "4.3",
+   "text": "An AC tachogenerator stator has",
+   "opts": [
+    "three windings 120o apart",
+    "two windings 90o apart",
+    "two windings 180o apart"
+   ],
+   "answer": 1,
+   "explain": "Read up on the tachogenerator."
+  },
+  {
+   "exam": 10,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A junction diode",
+   "opts": [
+    "has one p-n junction",
+    "can handle only very small currents",
+    "is similar to a vacuum diode but cannot rectify"
+   ],
+   "answer": 0,
+   "explain": "Read up on the diode definitions. Aircraft Electricity and Electronics 5th Edition Eismin Page 111"
+  },
+  {
+   "exam": 10,
+   "n": 2,
+   "topic": "4.3",
+   "text": "When the rotor of an AC tachogenerator is stationary, the rotor has",
+   "opts": [
+    "no magnetic fields",
+    "low circulating currents",
+    "no circulating currents"
+   ],
+   "answer": 1,
+   "explain": "A small amount of residual voltage exists on the output winding of an AC tachogenerator when it is stationary."
+  },
+  {
+   "exam": 10,
+   "n": 3,
+   "topic": "4.3",
+   "text": "The output of a tachogenerator should be",
+   "opts": [
+    "linear",
+    "exponential",
+    "sinusoidal"
+   ],
+   "answer": 2,
+   "explain": "The output should be the same waveform as the input, i.e. sinusoidal."
+  },
+  {
+   "exam": 10,
+   "n": 4,
+   "topic": "4.3",
+   "text": "With a constant input to a speed control servo, the servo motor",
+   "opts": [
+    "moves at a constant speed",
+    "oscillates, but otherwise does not move",
+    "moves to a certain position"
+   ],
+   "answer": 0,
+   "explain": "A speed control servo moves the load (e.g. a radar dish) at constant speed."
+  },
+  {
+   "exam": 10,
+   "n": 5,
+   "topic": "4.3",
+   "text": "A closed loop servomechanism",
+   "opts": [
+    "must only have position feedback",
+    "must have both position and velocity feedback",
+    "can have either position or velocity feedback"
+   ],
+   "answer": 2,
+   "explain": "A closed loop servomechanism can have either position feedback or velocity feedback or both."
+  },
+  {
+   "exam": 10,
+   "n": 6,
+   "topic": "4.3",
+   "text": "Critical damping in a servomechanism is",
+   "opts": [
+    "the critical damping required for the optimum damping of the servomechanism",
+    "the amount of damping that results in the load just not oscillating",
+    "the point which allows just one overshoot before the load comes to rest"
+   ],
+   "answer": 1,
+   "explain": "Critical damping results in the fastest time to demand position without any overshoot."
+  },
+  {
+   "exam": 10,
+   "n": 7,
+   "topic": "4.3",
+   "text": "In a control synchro system the power supply is connected to the",
+   "opts": [
+    "transmitter and receiver rotors",
+    "transmitter rotor and amplifier",
+    "receiver rotor and amplifier"
+   ],
+   "answer": 1,
+   "explain": "See Pallett Aircraft Instrumants and Integrated Systems pg 141."
+  },
+  {
+   "exam": 10,
+   "n": 8,
+   "topic": "4.3",
+   "text": "Reverse rotation of a control transformer rotor can be caused by",
+   "opts": [
+    "connections to the transmitter rotor reversed",
+    "connections between the transformer rotor and the amplifier reversed",
+    "short circuit between two transmission lines"
+   ],
+   "answer": 1,
+   "explain": "Reversing the connections to the amplifier will make the motor run backwards. Then the feedback will drive the transformer rotor in the wrong direction."
+  },
+  {
+   "exam": 10,
+   "n": 9,
+   "topic": "4.3",
+   "text": "Velocity feedback",
+   "opts": [
+    "prevents dead space errors",
+    "assists the demand input",
+    "opposes the demand input"
+   ],
+   "answer": 2,
+   "explain": "Velocity feedback is anti-phase to the demand input and opposes it."
+  },
+  {
+   "exam": 10,
+   "n": 10,
+   "topic": "4.1",
+   "text": "Velocity lag can be decreased by",
+   "opts": [
+    "decreasing the coulomb friction in the system",
+    "introduction of an integrator",
+    "keeping the error detector (summing point) output as low as possible"
+   ],
+   "answer": 0,
+   "explain": "Coulomb friction is one of the things which causes velocity lag."
+  },
+  {
+   "exam": 11,
+   "n": 1,
+   "topic": "4.1",
+   "text": "The junction barrier offers opposition to only",
+   "opts": [
+    "holes in the p-region",
+    "free electrons in the n-region",
+    "majority carriers in both regions"
+   ],
+   "answer": 2,
+   "explain": "Read up on semiconductor theory."
+  },
+  {
+   "exam": 11,
+   "n": 2,
+   "topic": "4.3",
+   "text": "An increase in velocity feedback will",
+   "opts": [
+    "have no effect on speed",
+    "decrease the speed the load moves",
+    "increase the speed the load moves"
+   ],
+   "answer": 1,
+   "explain": "Velocity feedback opposes demand input therefore it reduces thew speed the load moves."
+  },
+  {
+   "exam": 11,
+   "n": 3,
+   "topic": "4.1",
+   "text": "A two phase motor will stop when",
+   "opts": [
+    "the control phase is zero",
+    "the reference phase is reversed",
+    "the control phase is reversed"
+   ],
+   "answer": 0,
+   "explain": "A two phase motor will stop when the control phase is zero (i.e. no output)."
+  },
+  {
+   "exam": 11,
+   "n": 4,
+   "topic": "4.3",
+   "text": "A tachogenerator output is",
+   "opts": [
+    "variable frequency, constant voltage",
+    "variable voltage, constant frequency",
+    "variable frequency, variable voltage"
+   ],
+   "answer": 1,
+   "explain": "A tachogenerator output is the same frequency as the input (i.e. constant) but the voltage varies."
+  },
+  {
+   "exam": 11,
+   "n": 5,
+   "topic": "4.3",
+   "text": "Rate feedback can be obtained from a",
+   "opts": [
+    "tachogenerator",
+    "synchro",
+    "potentiometer"
+   ],
+   "answer": 0,
+   "explain": "A tachogenerator produces rate feedback."
+  },
+  {
+   "exam": 11,
+   "n": 6,
+   "topic": "4.1",
+   "text": "Positional feedback can be obtained from a",
+   "opts": [
+    "synchro",
+    "potentiometer",
+    "tachogenerator"
+   ],
+   "answer": 1,
+   "explain": "A potentiomenter produces positional feedback"
+  },
+  {
+   "exam": 11,
+   "n": 7,
+   "topic": "4.3",
+   "text": "The frictional force in a servomechanism that is proportional to speed is called",
+   "opts": [
+    "viscous friction",
+    "coulomb friction",
+    "stiction"
+   ],
+   "answer": 0,
+   "explain": "Viscous friction is proportional to speed."
+  },
+  {
+   "exam": 11,
+   "n": 8,
+   "topic": "4.3",
+   "text": "The 'null' point in a control synchro is when the two rotors are",
+   "opts": [
+    "parallel to each other",
+    "wired in series",
+    "at 90o to each other"
+   ],
+   "answer": 2,
+   "explain": "In a control synchro the null position is when the rotors are 90 degrees to each other (unlike a torque synchro where they must be parallel to each other)."
+  },
+  {
+   "exam": 11,
+   "n": 9,
+   "topic": "4.3",
+   "text": "If two of the stator leads are cross connected in a control synchro system, a 25o clockwise rotation of the input rotor would result in the output rotor",
+   "opts": [
+    "moving 25o clockwise",
+    "moving 180o to rectify the defect",
+    "moving 25o anticlockwise"
+   ],
+   "answer": 2,
+   "explain": "Cross connecting two stator leads of a control synchro will make the magnetic field in the receiver rotate in the opposite direction as the transmitter."
+  },
+  {
+   "exam": 11,
+   "n": 10,
+   "topic": "4.3",
+   "text": "Damping in a servomechanism is easier to apply if",
+   "opts": [
+    "the mechanism is light and has low inertia",
+    "the mechanism is heavy and has high inertia",
+    "the mechanism is light and has high inertia"
+   ],
+   "answer": 0,
+   "explain": "Overshoot and oscillation is greatest when the mechanism is heavy and has a high inertia."
+  },
+  {
+   "exam": 12,
+   "n": 1,
+   "topic": "4.1",
+   "text": "Reverse bias",
+   "opts": [
+    "lowers the potential barrier",
+    "raises the potential barrier",
+    "greatly increases the majority carrier current"
+   ],
+   "answer": 1,
+   "explain": "Read up on semiconductor theory."
+  },
+  {
+   "exam": 12,
+   "n": 2,
+   "topic": "4.3",
+   "text": "If the electrical connections to the feedback generator in a control synchro system were disconnected, the",
+   "opts": [
+    "system would tend to oscillate",
+    "motor would run in the wrong direction",
+    "input signal to the amplifier would reduce"
+   ],
+   "answer": 0,
+   "explain": "Feedback from the tachogenerator prevents overspeed and overshoot, so disconnecting the feedback will cause the load to overshoot and oscillate."
+  },
+  {
+   "exam": 12,
+   "n": 3,
+   "topic": "4.3",
+   "text": "An increase in servo amplifier gain",
+   "opts": [
+    "reduces the speed of the system",
+    "increases system response",
+    "reduces tendency to hunt"
+   ],
+   "answer": 1,
+   "explain": "Increasing servo-amplifier gain will make the system respond faster but will also cause it to overshoot and oscillate (hunt)."
+  },
+  {
+   "exam": 12,
+   "n": 4,
+   "topic": "4.3",
+   "text": "In a control synchro the stator current ceases to flow when the",
+   "opts": [
+    "CT rotor is at null",
+    "power is removed",
+    "two rotors are aligned"
+   ],
+   "answer": 1,
+   "explain": "In a control synchro current flows in the stator lines at all times, regardless of the position of the tarnsformer rotor."
+  },
+  {
+   "exam": 12,
+   "n": 5,
+   "topic": "4.1",
+   "text": "The term 'velocity lag' refers to a",
+   "opts": [
+    "acceleration error",
+    "speed error",
+    "position error"
+   ],
+   "answer": 2,
+   "explain": "Velocity lag is the difference between the demand input and the load position. It is therefore a position error."
+  },
+  {
+   "exam": 12,
+   "n": 6,
+   "topic": "4.3",
+   "text": "The rotor of an AC tachogenerator",
+   "opts": [
+    "rotates at constant speed",
+    "has skewed slots",
+    "has a copper, brass or aluminium cylinder"
+   ],
+   "answer": 2,
+   "explain": "An AC generator rotor is made from a diamagnetic material such as copper, brass or aluminium."
+  },
+  {
+   "exam": 12,
+   "n": 7,
+   "topic": "4.3",
+   "text": "A servo system with transient negative velocity feedback",
+   "opts": [
+    "is underdamped with high velocity lag",
+    "is damped with high velocity lag",
+    "is damped with little velocity lag"
+   ],
+   "answer": 2,
+   "explain": "Transient velocity feedback is a variable feedback which can be switched on when the system is about to overshoot (and anticipates the overshoot). But it can also be switched off when it is not required to reduce the velocity lag."
+  },
+  {
+   "exam": 12,
+   "n": 8,
+   "topic": "4.1",
+   "text": "To reverse the direction of rotation of a two phase induction motor",
+   "opts": [
+    "reverse the polarity of the control phase",
+    "reverse the polarity of both the control phase and reference phase",
+    "shift the reference by 90o"
+   ],
+   "answer": 0,
+   "explain": "To reverse the direction of a two phase induction motor the control phase must be out of phase with the reference phase."
+  },
+  {
+   "exam": 12,
+   "n": 9,
+   "topic": "4.3",
+   "text": "In a rate servo (speed control) the signal into the servo amplifier is",
+   "opts": [
+    "input voltage minus tachogenerator output",
+    "input voltage plus tachogenerator output",
+    "input voltage plus position feedback voltage"
+   ],
+   "answer": 0,
+   "explain": "In a rtate servo the input voltage makes the load rotate and the tachogenerator output (which is negative feedback) prevents it rotating too fast."
+  },
+  {
+   "exam": 12,
+   "n": 10,
+   "topic": "4.3",
+   "text": "Loss of DC to a servo amplifier causes the motor to",
+   "opts": [
+    "reverse",
+    "run continuously",
+    "stop"
+   ],
+   "answer": 2,
+   "explain": "Loss of DC to the servo-amplifier will cause the amplifier to stop working and the motor will therefore stop running."
+  },
+  {
+   "exam": 13,
+   "n": 1,
+   "topic": "4.1",
+   "text": "Avalanche breakdown occurs when",
+   "opts": [
+    "reverse bias exceeds a certain value",
+    "forward bias exceeds a certain value",
+    "forward current becomes excessive"
+   ],
+   "answer": 0,
+   "explain": "Reverse biasing a diode will cause avalanche breakdown at a certain value. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 13,
+   "n": 2,
+   "topic": "4.3",
+   "text": "An AC servo demand can be converted to drive a DC motor by the introduction of a",
+   "opts": [
+    "rectifier",
+    "modulator",
+    "demodulator"
+   ],
+   "answer": 2,
+   "explain": "A demodulator differs from a rectifier in that it can sense the phase of the AC input, and give an output either positive DC or negative DC accordingly. This then drives the DC motor in the correct direction."
+  },
+  {
+   "exam": 13,
+   "n": 3,
+   "topic": "4.3",
+   "text": "Synchro indicator systems are used when the indication is required to move",
+   "opts": [
+    "a fraction of the input distance",
+    "slower than the input rate",
+    "at the same rate as the input"
+   ],
+   "answer": 2,
+   "explain": "A synchro indicator moves at the same speed as the input."
+  },
+  {
+   "exam": 13,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A linear variable differential transformer is used to measure position feedback where",
+   "opts": [
+    "an output whose phase is related to direction of movement and amplitude linear over a wide range",
+    "360o of rotation and high angular accuracy is required",
+    "accuracy is of limited importance but robust construction and reliability is important"
+   ],
+   "answer": 0,
+   "explain": "An LVDT measures position and provides a different phase according to the direction of movement."
+  },
+  {
+   "exam": 13,
+   "n": 5,
+   "topic": "4.3",
+   "text": "A low frequency sinusoidal input will cause a closed loop servomechanism load to",
+   "opts": [
+    "move backwards and forwards at the input frequency",
+    "move to the demand position and then return to the datum position without any overshoot",
+    "move to a demand position with no overshoot"
+   ],
+   "answer": 2,
+   "explain": "A closed loop servo mechanism (whatever frequency) will move to the demand position with no or minimal overshoot."
+  },
+  {
+   "exam": 13,
+   "n": 6,
+   "topic": "4.3",
+   "text": "To reduce oscillations about a demand position",
+   "opts": [
+    "the amount of velocity feedback would be increased",
+    "the amount of position feedback would be increased",
+    "the amount of velocity feedback would be decreased"
+   ],
+   "answer": 0,
+   "explain": "If velocity feedback is increased, there is more opposition to the demand signal and the load will move slower and oscillations will be reduced."
+  },
+  {
+   "exam": 13,
+   "n": 7,
+   "topic": "4.3",
+   "text": "If a servo amplifier is suffering from drift",
+   "opts": [
+    "the load would move to a new position, proportional to the drift and stay there",
+    "the load would move to a new position, proportional to the drift and then return back to the datum position",
+    "the load would oscillate about the datum position"
+   ],
+   "answer": 0,
+   "explain": "If a servo amplifier suffers from drift (e.g. due to age or temperature), the load will move to a new position and stop when the position feedback cancels out the drift signal."
+  },
+  {
+   "exam": 13,
+   "n": 8,
+   "topic": "4.3",
+   "text": "In a transient velocity feedback circuit, the tachogenerator output is summated with the demand voltage",
+   "opts": [
+    "only when the load is speeding up or slowing down",
+    "at all times when the load is moving",
+    "only when the load is slowing down"
+   ],
+   "answer": 0,
+   "explain": "Automatic Flight Control EHJ Pallett Page 91."
+  },
+  {
+   "exam": 13,
+   "n": 9,
+   "topic": "4.3",
+   "text": "Positive feedback applied to a servomechanism",
+   "opts": [
+    "increases the response of the system",
+    "decreases the response of the system",
+    "opposes the demand signal"
+   ],
+   "answer": 0,
+   "explain": "Positive feedback will add to the input of the amplifier and increase the response of the system."
+  },
+  {
+   "exam": 13,
+   "n": 10,
+   "topic": "4.3",
+   "text": "A differential synchro rotor consists of",
+   "opts": [
+    "two windings at 90o apart",
+    "one winding parallel to the transmitter rotor",
+    "three windings at 120o apart"
+   ],
+   "answer": 2,
+   "explain": "See Pallett Aircraft Instruments and Integrated Systems pg 143."
+  },
+  {
+   "exam": 14,
+   "n": 1,
+   "topic": "4.3",
+   "text": "A differential synchro transmitter used for addition has",
+   "opts": [
+    "the TDX S1 and S3 connections cross connected to the TR",
+    "the TDX R1, R3 and S1, S3 connections cross connected to the TX",
+    "the TDX S1 and S3 connections cross connected to the TX"
+   ],
+   "answer": 1,
+   "explain": "To convert a differential synchro from subtraction to addition you must swap two of the stator leads AND swap two of the rotor leads at the differential transmitter."
+  },
+  {
+   "exam": 14,
+   "n": 2,
+   "topic": "4.1",
+   "text": "If forward bias is increased from zero on a p-n junction, a rapid increase in current flow for a relatively small increase in voltage occurs",
+   "opts": [
+    "only after the forward bias exceeds the potential barrier",
+    "when the flow of minority carriers is sufficient to cause an avalanche breakdown",
+    "when the depletion layer becomes larger than the space charge area"
+   ],
+   "answer": 0,
+   "explain": "A forward biased PN junction will conduct only when the forward bias voltage exceeds the juction barrier - i.e Si = 0.6V, Ge = 0.2V"
+  },
+  {
+   "exam": 14,
+   "n": 3,
+   "topic": "4.3",
+   "text": "An LVDT has",
+   "opts": [
+    "an output winding which is wound in series opposition",
+    "an input winding whose voltage will change with load movement",
+    "an output winding whose voltage and frequency is linear to load angular movement"
+   ],
+   "answer": 0,
+   "explain": "An LVDT has an output winding which is wound in series opposition."
+  },
+  {
+   "exam": 14,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A diode connected across a relay coil is used to",
+   "opts": [
+    "allow the coil to energize with only one polarity",
+    "cause a delay in switching on",
+    "dissipate coil spikes on switch off"
+   ],
+   "answer": 2,
+   "explain": "A diode connected accross a relay coil is to dissipate the voltage spike when the relay coil de-energises. Aircraft Electricity and Electronics 5th Edition Eismin Page 121"
+  },
+  {
+   "exam": 14,
+   "n": 5,
+   "topic": "4.3",
+   "text": "Differential transmitters are used to",
+   "opts": [
+    "add or subtract a mechanical signal to an electrical synchro signal",
+    "increase the operating speed of the synchro receiver",
+    "add or subtract two electrical signals"
+   ],
+   "answer": 0,
+   "explain": "A differential synchro is used to add or subtract a mechanical signal from an electrical signal derived from the synchro transmitter."
+  },
+  {
+   "exam": 14,
+   "n": 6,
+   "topic": "4.3",
+   "text": "To convert a differential synchro from subtraction to addition you would",
+   "opts": [
+    "change over two rotor and stator connections",
+    "change over all three stator windings",
+    "reverse the reference phase supply"
+   ],
+   "answer": 0,
+   "explain": "To convert a differential synchro from subtraction to addition you must swap two of the rotor leads AND swap two of the rotor leads."
+  },
+  {
+   "exam": 14,
+   "n": 7,
+   "topic": "4.1",
+   "text": "What is resistor R used for?",
+   "opts": [
+    "Amplification",
+    "Stabilisation",
+    "Bias"
+   ],
+   "answer": 1,
+   "explain": "The resister R is used to provide thermal stabilisation to the transistor by supplying negative feedback if the quiescent point moves."
+  },
+  {
+   "exam": 14,
+   "n": 8,
+   "topic": "4.1",
+   "text": "When resolving a Cartesian input to a Polar output",
+   "opts": [
+    "the outputs are two voltages",
+    "the inputs are a shaft angle and a voltage",
+    "the inputs are two voltages"
+   ],
+   "answer": 2,
+   "explain": "Cartesian inputs are the X and Y coordinates and are represented by two voltages. The outputs are represented by a voltage and an angular position."
+  },
+  {
+   "exam": 14,
+   "n": 9,
+   "topic": "4.1",
+   "text": "To check the forward resistance of a diode with a multimeter, the lead connected to the positive terminal is put to the",
+   "opts": [
+    "either anode or cathode",
+    "cathode",
+    "anode"
+   ],
+   "answer": 2,
+   "explain": "To forward bias a diode with a multimeter, the positive lead must be connected to the anode. Note: If it were a moving coil meter, you must connect the negative lead to the anode since the positive end of the battery is connected to the negative lead."
+  },
+  {
+   "exam": 14,
+   "n": 10,
+   "topic": "4.3",
+   "text": "A resolver synchro output is obtained from a rotor with",
+   "opts": [
+    "two coils at 90o to each other",
+    "three coils at 120o to each other",
+    "one single coil"
+   ],
+   "answer": 0,
+   "explain": "A resolver synchro has two coils at 90 degrees to each other."
+  },
+  {
+   "exam": 15,
+   "n": 1,
+   "topic": "4.1",
+   "text": "The input and output signals of a common emitter amplifier are",
+   "opts": [
+    "equal",
+    "in phase",
+    "out of phase"
+   ],
+   "answer": 2,
+   "explain": "The common emitter amplifier is the only configuration which provides an output which is anti-phase with the input."
+  },
+  {
+   "exam": 15,
+   "n": 2,
+   "topic": "4.3",
+   "text": "The output of a resolver synchro is",
+   "opts": [
+    "proportional to the speed of input rotation",
+    "a function of the rotor position and excitation voltage",
+    "dependant upon the position of the rotor only"
+   ],
+   "answer": 1,
+   "explain": "The output of a resolver synchro is angular position and a voltage to represent the distance."
+  },
+  {
+   "exam": 15,
+   "n": 3,
+   "topic": "4.3",
+   "text": "The rotor of an autosyn position indicating system is",
+   "opts": [
+    "a permanent magnet",
+    "an electromagnet",
+    "spring controlled"
+   ],
+   "answer": 1,
+   "explain": "The rotor of an autosyn position indicating system is an electromagnet."
+  },
+  {
+   "exam": 15,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A band pass filter excludes frequencies",
+   "opts": [
+    "above the frequency required only",
+    "below the frequency required only",
+    "above and below the frequency required"
+   ],
+   "answer": 2,
+   "explain": "A band-pass filter excludes frequencies above and below a particular frequency. Aircraft Electricity and Electronics 5th Edition Eismin Page 288"
+  },
+  {
+   "exam": 15,
+   "n": 5,
+   "topic": "4.3",
+   "text": "The rotor of a magnesyn transmitter is",
+   "opts": [
+    "an ac electromagnet",
+    "a dc electromagnet",
+    "a permanent magnet"
+   ],
+   "answer": 2,
+   "explain": "The rotor of a magnesyn transmitter (and reciever) is a permanent magnet."
+  },
+  {
+   "exam": 15,
+   "n": 6,
+   "topic": "4.3",
+   "text": "In general the accuracy of a synchro system increases if the",
+   "opts": [
+    "stator current is high",
+    "rotor current is high",
+    "stator current is low"
+   ],
+   "answer": 2,
+   "explain": "The synchro system is only accurate when the two rotors are in correspondence. At this time the stator current is zero."
+  },
+  {
+   "exam": 15,
+   "n": 7,
+   "topic": "4.3",
+   "text": "Torque synchro systems are normally used when the",
+   "opts": [
+    "system accuracy is of extreme importance",
+    "mechanical load is high",
+    "mechanical load is low"
+   ],
+   "answer": 2,
+   "explain": "Torque synchros are used for indication only, i.e. when the load is low."
+  },
+  {
+   "exam": 15,
+   "n": 8,
+   "topic": "4.3",
+   "text": "In a resolver synchro the stator windings are electrically disposed by",
+   "opts": [
+    "180o",
+    "90o",
+    "120o"
+   ],
+   "answer": 1,
+   "explain": "A resolver synchro has the windings 90 degrees apart."
+  },
+  {
+   "exam": 15,
+   "n": 9,
+   "topic": "4.3",
+   "text": "The induced signal in the output coils of the magnesyn system",
+   "opts": [
+    "damps the pointer oscillations",
+    "is of a value of 800 Hz",
+    "de-saturates the soft iron core"
+   ],
+   "answer": 1,
+   "explain": "A signal from the permanent magnet flux is induced every time the soft iron comes out of saturation. Therefore, if the supply is 400 Hz the induced signal is 800 Hz."
+  },
+  {
+   "exam": 15,
+   "n": 10,
+   "topic": "4.3",
+   "text": "The direction of the induced (secondary) magnetic field in a synchro transmitter",
+   "opts": [
+    "is 90o to the primary magnetic field",
+    "in the same direction as the primary field",
+    "is in the opposite direction to the primary field"
+   ],
+   "answer": 2,
+   "explain": "The rotor of a synchro transmitter induces a current into the stator coils. The stator coils produce a magnetic field which opposes the field in the rotor which created it. (Similar to the secondary field of a transformer)."
+  },
+  {
+   "exam": 16,
+   "n": 1,
+   "topic": "4.3",
+   "text": "The cogging effect in synchros is rectified by",
+   "opts": [
+    "using carbon brushes",
+    "using an elliptical cog",
+    "skewing the rotor"
+   ],
+   "answer": 2,
+   "explain": "The cogging effect in a synchro is prevented by skewing (or twisting) the rotor."
+  },
+  {
+   "exam": 16,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A transistor is said to be in the quiescent state when",
+   "opts": [
+    "no signal is applied to the input",
+    "no currents are flowing",
+    "it is unbiased"
+   ],
+   "answer": 0,
+   "explain": "The quiescent state of a transistor is when DC is supplied to the base to bias the transistor. No signal is applied."
+  },
+  {
+   "exam": 16,
+   "n": 3,
+   "topic": "4.1",
+   "text": "In an unbiased p-n junction, current flow is",
+   "opts": [
+    "zero, because no charges are crossing the junction",
+    "zero, because equal but opposite currents are crossing the junction",
+    "due to the diffusion of minority carriers only"
+   ],
+   "answer": 0,
+   "explain": "Read up on semiconductor theory."
+  },
+  {
+   "exam": 16,
+   "n": 4,
+   "topic": "4.3",
+   "text": "Reversal of the power supply to either the transmitter or the receiver of a torque synchro system would",
+   "opts": [
+    "cause a 180o displacement between the transmitter and the receiver",
+    "have no effect on the indication, but would cause a heavy current to flow",
+    "make the receiver rotor rotate in the opposite direction"
+   ],
+   "answer": 0,
+   "explain": "Reversal of the power supply to either the transmitter or the receiver will cause a 180 degree displacement of the receiver rotor."
+  },
+  {
+   "exam": 16,
+   "n": 6,
+   "topic": "4.1",
+   "text": "A common base transistor circuit is so called because",
+   "opts": [
+    "the base region is located between the emitter and collector region",
+    "the base is common to the emitter and collector circuits",
+    "the base is n-type material"
+   ],
+   "answer": 1,
+   "explain": "Read up on the three transistor amplifier configurations."
+  },
+  {
+   "exam": 16,
+   "n": 7,
+   "topic": "4.1",
+   "text": "What device transfers one energy type to another?",
+   "opts": [
+    "Transducer",
+    "Transponder",
+    "Transmitter"
+   ],
+   "answer": 0,
+   "explain": "The device that transfers one energy type to another is called a transducer. Aircraft Electricity and Electronics 5th Edition Eismin Page 171"
+  },
+  {
+   "exam": 16,
+   "n": 8,
+   "topic": "4.1",
+   "text": "Which way does conventional current flow in a PNP junction?",
+   "opts": [
+    "Collector to base",
+    "Collector to emitter",
+    "Emitter to base"
+   ],
+   "answer": 2,
+   "explain": "Conventional current in a PNP transistor flows from EMITTER to BASE. Note: In an NPN transistor it would be collector to emitter."
+  },
+  {
+   "exam": 16,
+   "n": 9,
+   "topic": "4.3",
+   "text": "Electrical power is supplied to a synchro rotor",
+   "opts": [
+    "through slip rings",
+    "through a commutator",
+    "directly"
+   ],
+   "answer": 0,
+   "explain": "Electrical power is connected to a synchro rotor through slip rings."
+  },
+  {
+   "exam": 16,
+   "n": 10,
+   "topic": "4.3",
+   "text": "The purpose of a flywheel incorporated in a synchro is to",
+   "opts": [
+    "increase the driving force",
+    "prevent insect ingress",
+    "prevent oscillations"
+   ],
+   "answer": 2,
+   "explain": "The purpose of a flywheel on a synchro is as part of a eddy current (coulomb friction) damping mechanism."
+  },
+  {
+   "exam": 17,
+   "n": 1,
+   "topic": "4.1",
+   "text": "In an operational amplifier, the two input waves are the same amplitude, same frequency, but exactly anti-phase. What would the output be?",
+   "opts": [
+    "Double",
+    "Half",
+    "Zero"
+   ],
+   "answer": 0,
+   "explain": "Although the input waves are anti-phase, the inerter input of the op amp inverts one of the inputs, so the two waves actually add to each other."
+  },
+  {
+   "exam": 17,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A thyristor has which of the following?",
+   "opts": [
+    "High resistance when switched off",
+    "High resistance when switched on",
+    "A positive temperature coefficient"
+   ],
+   "answer": 0,
+   "explain": "The thyrister (such as an SCR or TRIAC) is basically a switch which provides a high resistance when switched off."
+  },
+  {
+   "exam": 17,
+   "n": 3,
+   "topic": "4.1",
+   "text": "On an integrated circuit the hole in the top left corner is pin 1. The pins are counted",
+   "opts": [
+    "anticlockwise",
+    "clockwise",
+    "from left to right"
+   ],
+   "answer": 0,
+   "explain": "On an IC the pins are counted anti-clockwise. Aircraft Electricity and Electronics 5th Edition Eismin Page 140"
+  },
+  {
+   "exam": 17,
+   "n": 6,
+   "topic": "4.3",
+   "text": "In a synchro system, if two stator lines are crossed the receiver will",
+   "opts": [
+    "reverse direction",
+    "be 180o out",
+    "not be affected"
+   ],
+   "answer": 0,
+   "explain": "If two stator lines are crossed the receiver will reverse in direction."
+  },
+  {
+   "exam": 17,
+   "n": 7,
+   "topic": "4.1",
+   "text": "In the following Boolean algebra statement, which gate is described? F=A+B+C",
+   "opts": [
+    "Not",
+    "And",
+    "Or"
+   ],
+   "answer": 2,
+   "explain": "A+B+C represents an OR gate."
+  },
+  {
+   "exam": 17,
+   "n": 8,
+   "topic": "4.3",
+   "text": "In an E and I signal generator at datum, the voltage on the secondary windings",
+   "opts": [
+    "are equal and opposite",
+    "is zero",
+    "is maximum"
+   ],
+   "answer": 0,
+   "explain": "Since an EandI bar transformer secondary winding is wound in series opposition, at datum the voltage in the secondary windings will be equal and opposite and cancel."
+  },
+  {
+   "exam": 17,
+   "n": 9,
+   "topic": "4.3",
+   "text": "In a synchro resolver, the stator coils are at what angle in relation to one another?",
+   "opts": [
+    "80 degrees",
+    "45 degrees",
+    "90 degrees"
+   ],
+   "answer": 2,
+   "explain": "in a synchro resolver the stator coils are 90 degrees to each other."
+  },
+  {
+   "exam": 17,
+   "n": 10,
+   "topic": "4.3",
+   "text": "In a synchrotel, the",
+   "opts": [
+    "rotor coil and stator coil is fixed",
+    "rotor coil is fixed and the stator coil moves",
+    "stator coil is fixed and the rotor coil moves"
+   ],
+   "answer": 0,
+   "explain": "Aircarft Instruments and Integrated Systems Pallett Page 149/150"
+  },
+  {
+   "exam": 18,
+   "n": 1,
+   "topic": "4.2",
+   "text": "On a PCB, a decoupling capacitor is used to get rid of transient currents between which points?",
+   "opts": [
+    "The electronic circuit and the aircraft ground",
+    "The negative rail and the rest of the circuit",
+    "Interspaced along the circuit"
+   ],
+   "answer": 2,
+   "explain": "The decoupling capacitor decouples the AC signal from the DC quiescent current."
+  },
+  {
+   "exam": 18,
+   "n": 3,
+   "topic": "4.1",
+   "text": "In an LED, what is used to make the colour?",
+   "opts": [
+    "The plastic lens cover",
+    "The doping material",
+    "The electrons"
+   ],
+   "answer": 1,
+   "explain": "The dopant is what gives the LED its colour."
+  },
+  {
+   "exam": 18,
+   "n": 4,
+   "topic": "4.1",
+   "text": "An atom with 5 electrons in its outer shell is part of",
+   "opts": [
+    "a P type material",
+    "a C type material",
+    "an N type material"
+   ],
+   "answer": 2,
+   "explain": "An atom with five electrons in its outer shell (pentavalent) will provide an extra free electron and make the material an N type. Aircraft Electricity and Electronics 5th Edition Eismin Page 110"
+  },
+  {
+   "exam": 18,
+   "n": 5,
+   "topic": "4.1",
+   "text": "In a FET, the junction connections are called",
+   "opts": [
+    "base, collector and emitter",
+    "drain, source and gate",
+    "drain, collector and junctions"
+   ],
+   "answer": 1,
+   "explain": "The leads of a FET are called drain, source and gate. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 18,
+   "n": 7,
+   "topic": "4.1",
+   "text": "With a small amplitude voltage, what type of diode would you use to produce the output waveform?",
+   "opts": [
+    "Shottky",
+    "Gunn",
+    "Zener"
+   ],
+   "answer": 0,
+   "explain": "The first part of the device is a basic RC differentiator, providing positive and negative pulses from the square wave input. The diode blocks the negative pulses. Since the amplitude is small, a fast acting diode with a low forward bias voltage is required. The Schottky diode fits the bill."
+  },
+  {
+   "exam": 18,
+   "n": 8,
+   "topic": "4.3",
+   "text": "An increase in negative feedback to the servo amplifier",
+   "opts": [
+    "increases amplifier stability",
+    "decreases amplifier stability",
+    "has no effect"
+   ],
+   "answer": 0,
+   "explain": "Negative feedback helps to increase the stability of an amplifier with changes in temperature and the effects of age."
+  },
+  {
+   "exam": 18,
+   "n": 9,
+   "topic": "4.1",
+   "text": "How is a push-pull transistor arrangement connected?",
+   "opts": [
+    "emitter to emitter",
+    "collector to collector",
+    "base to base"
+   ],
+   "answer": 0,
+   "explain": "A push pull amplifier is wired emitter to emitter."
+  },
+  {
+   "exam": 18,
+   "n": 10,
+   "topic": "4.1",
+   "text": "Thermal runaway in a transistor is caused by",
+   "opts": [
+    "excessive heat causing maximum current flow",
+    "excessive heat causing minimum current flow",
+    "low heat causing minimum current flow"
+   ],
+   "answer": 0,
+   "explain": "Thermal runaway is caused by excessive temperature creating an increase in current flow and hence an increase in temperture etc. etc.."
+  },
+  {
+   "exam": 19,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A single integrated circuit Op Amp has how many pins?",
+   "opts": [
+    "4",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explain": "Inverting and non-inverting input, output, positive and negative supply, two offset null connections (for a potentiometer) plus one leg not used = 8. Aircraft Electricity and Electronics 5th Edition Eismin Page 140"
+  },
+  {
+   "exam": 19,
+   "n": 3,
+   "topic": "4.1",
+   "text": "A thyristor is commonly used for",
+   "opts": [
+    "rectification",
+    "voltage regulation",
+    "overvolts regulation"
+   ],
+   "answer": 0,
+   "explain": "A thyrister (especially an SCR) is often used for rectification."
+  },
+  {
+   "exam": 19,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A diode which emits photons when conducting is a",
+   "opts": [
+    "zener",
+    "light emitting",
+    "varactor"
+   ],
+   "answer": 1,
+   "explain": "Photons = light, so a diode which emits light is a Light Emitting Diode."
+  },
+  {
+   "exam": 19,
+   "n": 6,
+   "topic": "4.1",
+   "text": "The electrodes of an SCR are",
+   "opts": [
+    "anode, cathode, source",
+    "source, drain, gate",
+    "gate, cathode, anode"
+   ],
+   "answer": 2,
+   "explain": "The electrodes of an SCR are the anode, cathode and the gate. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 19,
+   "n": 7,
+   "topic": "4.1",
+   "text": "What gives an LED its colour?",
+   "opts": [
+    "Composition and impurity of the compound",
+    "The cover",
+    "A gas"
+   ],
+   "answer": 0,
+   "explain": "It is the doping element which gives an LED its colour."
+  },
+  {
+   "exam": 19,
+   "n": 8,
+   "topic": "4.1",
+   "text": "For conduction of a transistor the emitter junction is",
+   "opts": [
+    "reverse biased",
+    "fwd or reverse as appropriate to the input signal",
+    "fwd biased"
+   ],
+   "answer": 2,
+   "explain": "For a transistor to switch on, the base-emitter (or just emitter) junction must be forward biased. Aircraft Electricity and Electronics 5th Edition Eismin Page 116"
+  },
+  {
+   "exam": 19,
+   "n": 9,
+   "topic": "4.1",
+   "text": "In a PNP transistor which way does conventional current flow",
+   "opts": [
+    "collector to emitter",
+    "base to emitter",
+    "emitter to collector"
+   ],
+   "answer": 2,
+   "explain": "In a PNP transistor, the main current flow is Emitter to Collector (reverse of what it is with an NPN transistor)."
+  },
+  {
+   "exam": 19,
+   "n": 10,
+   "topic": "4.1",
+   "text": "Infinite gain, infinite input impedance & zero output impedance is characteristic of a",
+   "opts": [
+    "Class A amp",
+    "Op amp",
+    "Class B amp"
+   ],
+   "answer": 1,
+   "explain": "Infinite gain, infinite input impedance and zero output impedance are characteristics of the ideal op amp."
+  },
+  {
+   "exam": 20,
+   "n": 1,
+   "topic": "4.1",
+   "text": "Forward voltage of a silicon diode is",
+   "opts": [
+    "1.6V",
+    "0.2V",
+    "0.6V"
+   ],
+   "answer": 2,
+   "explain": "Si = 0.6V, Ge = 0.2V Aircraft Electricity and Electronics 5th Edition Eismin Page 111 or 113"
+  },
+  {
+   "exam": 20,
+   "n": 2,
+   "topic": "4.1",
+   "text": "An advantage of a common emitter is",
+   "opts": [
+    "it has high power gain",
+    "it is a voltage follower",
+    "it has high voltage gain"
+   ],
+   "answer": 0,
+   "explain": "Common emmitter configuration has a high power gain."
+  },
+  {
+   "exam": 20,
+   "n": 3,
+   "topic": "4.1",
+   "text": "What amplifier is biased at cut off",
+   "opts": [
+    "C",
+    "B",
+    "A"
+   ],
+   "answer": 1,
+   "explain": "Read up on amplifier types. Aircraft Electricity and Electronics 5th Edition Eismin Page 281"
+  },
+  {
+   "exam": 20,
+   "n": 4,
+   "topic": "4.1",
+   "text": "When testing a transistor with an ohmmeter, what is the resistance of the emitter/collector?",
+   "opts": [
+    "High resistance one way",
+    "High resistance both ways",
+    "Low resistance both ways"
+   ],
+   "answer": 1,
+   "explain": "Draw a transistor as 2 back to back diodes and work it out from there (same for PNP as NPN). Aircraft Electricity and Electronics 5th Edition Eismin Page 119"
+  },
+  {
+   "exam": 20,
+   "n": 5,
+   "topic": "4.1",
+   "text": "What is the typical volts drop across an LED",
+   "opts": [
+    "0.2V",
+    "1.6V",
+    "0.4V"
+   ],
+   "answer": 1,
+   "explain": "An LED volts drop is typically 1.6 - 2.4V. Aircraft Electricity and Electronics 5th Edition Eismin Page 121"
+  },
+  {
+   "exam": 20,
+   "n": 6,
+   "topic": "4.1",
+   "text": "What diode gives off light photons when forward biased",
+   "opts": [
+    "LED",
+    "Gunn diode",
+    "Shottky diode"
+   ],
+   "answer": 0,
+   "explain": "LEDs give off light (photons) when forward biased."
+  },
+  {
+   "exam": 20,
+   "n": 7,
+   "topic": "4.1",
+   "text": "A logic circuit with more than one gate will have",
+   "opts": [
+    "an analogue output",
+    "one of 2 states of logic output",
+    "2 or more outputs"
+   ],
+   "answer": 0,
+   "explain": "Components on an integrated circuit are on the surface of the substrate."
+  },
+  {
+   "exam": 21,
+   "n": 1,
+   "topic": "4.1",
+   "text": "What diode is used to stop power spikes in a coil?",
+   "opts": [
+    "Gunn diode",
+    "Two directional zener diode",
+    "Shottky diode"
+   ],
+   "answer": 1,
+   "explain": "A two directional zener diode (actually 2 zener diodes back-to-back) is used to stop power spikes."
+  },
+  {
+   "exam": 21,
+   "n": 2,
+   "topic": "4.1",
+   "text": "The anode of a diode is connected to a +4v DC supply and the cathode is connected to a +2v DC supply. The diode is",
+   "opts": [
+    "reverse biased not conducting",
+    "forward biased not conducting",
+    "forward biased conducting"
+   ],
+   "answer": 2,
+   "explain": "Forward bias is anode to cathode. 4V fwd bias and 2V reverse bias, the diode is 2V fwd bias in total."
+  },
+  {
+   "exam": 21,
+   "n": 3,
+   "topic": "4.1",
+   "text": "Using electron flow in a diode the current flows from",
+   "opts": [
+    "Cathode to Anode",
+    "Anode to Cathode",
+    "Cathode to Base"
+   ],
+   "answer": 0,
+   "explain": "ELECTRON FLOW (i.e. American notation) is cathode to anode (against the arrow direction). Aircraft Electricity and Electronics 5th Edition Eismin Page 111"
+  },
+  {
+   "exam": 21,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A control surface position feedback signal is",
+   "opts": [
+    "non-linear",
+    "proportional to surface position",
+    "inversely proportional to surface position"
+   ],
+   "answer": 1,
+   "explain": "Position feedback is proportional to surface position. Meaning, as control surface deflection increases, so does the feedback."
+  },
+  {
+   "exam": 21,
+   "n": 5,
+   "topic": "4.1",
+   "text": "In a PNP transistor, conventional current will flow when",
+   "opts": [
+    "the base is more positive than the emitter",
+    "the collector is more positive than the emitter",
+    "the emitter is more positive than the base"
+   ],
+   "answer": 2,
+   "explain": "To switch a PNP on, the emitter must be positive compared to the base (opposite to an NPN)."
+  },
+  {
+   "exam": 21,
+   "n": 6,
+   "topic": "4.3",
+   "text": "An E&I transformer out of datum has",
+   "opts": [
+    "equal and opposite voltages in each windings",
+    "unequal and opposite voltages in both windings",
+    "no voltage in either winding"
+   ],
+   "answer": 1,
+   "explain": "Off datum, the E&I transformer has unequal and oppsite voltages in the windings (and hence an output)."
+  },
+  {
+   "exam": 21,
+   "n": 7,
+   "topic": "4.1",
+   "text": "A gyro will provide",
+   "opts": [
+    "rate feedback",
+    "velocity feedback",
+    "positional feedback"
+   ],
+   "answer": 2,
+   "explain": "Presumably they are referring to a 'position gyro' (as in artificial horison and directional gyro) and not a 'rate gyro' (as in the slip indicator). The latter would make a) nad b) correct anyway since rate and velocity are the same thing. Worth a comment on the exam paper if you get this."
+  },
+  {
+   "exam": 21,
+   "n": 8,
+   "topic": "4.1",
+   "text": "In a common collector circuit the output and input are",
+   "opts": [
+    "out of phase by 90o",
+    "in phase",
+    "out of phase by 60o"
+   ],
+   "answer": 1,
+   "explain": "Common collector - output is in-phase with the input."
+  },
+  {
+   "exam": 21,
+   "n": 9,
+   "topic": "4.3",
+   "text": "In velocity feedback the signal is",
+   "opts": [
+    "out of phase",
+    "in phase",
+    "equal to the error signal"
+   ],
+   "answer": 0,
+   "explain": "The velocity feedback must be anti-phase with the error signal in order to oppose it (and thus be negative feedback)."
+  },
+  {
+   "exam": 21,
+   "n": 10,
+   "topic": "4.1",
+   "text": "When a hole diffuses from the p region to the n region",
+   "opts": [
+    "lowers the potential barrier",
+    "raises the potential barrier",
+    "it becomes a minority carrier in the n region"
+   ],
+   "answer": 1,
+   "explain": "The potential barrier is formed by holes diffusing from the P region to the N region, (and electrons diffusing from the N region to the P region)."
+  },
+  {
+   "exam": 22,
+   "n": 3,
+   "topic": "4.1",
+   "text": "A germanium diode",
+   "opts": [
+    "has a lower forward bias voltage than a silicon diode",
+    "has a higher forward bias voltage than a silicon diode",
+    "has the same forward bias voltage as a silicon diode"
+   ],
+   "answer": 0,
+   "explain": "Forward bias voltage of germanium diode = 0.2 V. Silicon diode = 0.6 V. Aircraft Electricity and Electronics 5th Edition Eismin Page 111"
+  },
+  {
+   "exam": 22,
+   "n": 4,
+   "topic": "4.1",
+   "text": "a VLSIC has",
+   "opts": [
+    "more than 1000 gates",
+    "less than 1000 gates",
+    "more than 10,000 gates"
+   ],
+   "answer": 0,
+   "explain": "VLSIC = Very Large Scale Integrated Circuit (> 1,000 gates). Aircraft Electricity and Electronics 5th Edition Eismin Page 138"
+  },
+  {
+   "exam": 22,
+   "n": 5,
+   "topic": "4.1",
+   "text": "A momentary input at the reset input of a flip flop will",
+   "opts": [
+    "reset the true output to 0",
+    "reset the true output to 1",
+    "clock in new data from the data inputs"
+   ],
+   "answer": 0,
+   "explain": "When the value on reset (R) is 1, the value of Q is set to 0 and vice versa."
+  },
+  {
+   "exam": 22,
+   "n": 6,
+   "topic": "4.1",
+   "text": "Which type of flip flop has only 1 data input",
+   "opts": [
+    "RS",
+    "JK",
+    "D"
+   ],
+   "answer": 2,
+   "explain": "The D type Flip Flop has only 1 input (besides the clock input)."
+  },
+  {
+   "exam": 22,
+   "n": 7,
+   "topic": "4.1",
+   "text": "A low pass filter has",
+   "opts": [
+    "a capacitor in series and an inductor in parallel",
+    "a capacitor in parallel and an inductor in series",
+    "both capacitor and inductor in parallel"
+   ],
+   "answer": 1,
+   "explain": "Read up on low pass, high pass, band stop and band pass filters. Aircraft Electricity and Electronics 5th Edition Eismin Page 143"
+  },
+  {
+   "exam": 22,
+   "n": 8,
+   "topic": "4.1",
+   "text": "When you use an op amp as a buffer it has",
+   "opts": [
+    "low input impedance and high output impedance",
+    "high input impedance and low output impedance",
+    "the same input an output impedance"
+   ],
+   "answer": 1,
+   "explain": "An op amp is characterised by its high input impedance and low output impedance. Aircraft Electricity and Electronics 5th Edition Eismin Page 288"
+  },
+  {
+   "exam": 22,
+   "n": 9,
+   "topic": "4.1",
+   "text": "What switches off a thyristor?",
+   "opts": [
+    "Reverse bias gate",
+    "Remove the gate voltage",
+    "Remove supply voltage"
+   ],
+   "answer": 2,
+   "explain": "To switch off a thyristor (such as an SCR) you must disconnect the supply voltage. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 22,
+   "n": 10,
+   "topic": "4.1",
+   "text": "When an SCR is switched on it has",
+   "opts": [
+    "high resistance",
+    "no change in resistance",
+    "low resistance"
+   ],
+   "answer": 2,
+   "explain": "An SCR is basically a switch, which, when switched on has a low resistance. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 23,
+   "n": 1,
+   "topic": "4.1",
+   "text": "What is required for the switching of a monostable multivibrator",
+   "opts": [
+    "one trigger pulse to switch on and another to switch off",
+    "one trigger pulse to both switch on and off",
+    "one trigger pulse to switch on and two trigger pulses to switch off"
+   ],
+   "answer": 1,
+   "explain": "Monostable multivibrators can remain only in one state permanently. When an external trigger pulse is applied, the circuit moves from its permamnent stable state then drops back after a short while."
+  },
+  {
+   "exam": 23,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A transistor at saturation has",
+   "opts": [
+    "zero resistance",
+    "low resistance",
+    "high resistance"
+   ],
+   "answer": 1,
+   "explain": "A transistor at saturation is switched on - therefore has low resistance."
+  },
+  {
+   "exam": 23,
+   "n": 3,
+   "topic": "4.1",
+   "text": "A capacitor resistor coupled multistage amp lets",
+   "opts": [
+    "AC and DC pass to the next stage",
+    "AC pass only",
+    "DC pass only"
+   ],
+   "answer": 1,
+   "explain": "A capacitor lets AC pass only."
+  },
+  {
+   "exam": 23,
+   "n": 4,
+   "topic": "4.1",
+   "text": "An oscillator operating at its natural frequency has feedback which is",
+   "opts": [
+    "inphase",
+    "180 degrees out of phase",
+    "90 degrees out of phase"
+   ],
+   "answer": 0,
+   "explain": "An oscillator provides positive inphase feedback to switch itself over."
+  },
+  {
+   "exam": 23,
+   "n": 5,
+   "topic": "4.1",
+   "text": "What type of diode when forward biased holes and electrons recombine producing photons?",
+   "opts": [
+    "gunn",
+    "photodiode",
+    "LED"
+   ],
+   "answer": 2,
+   "explain": "The word 'photons' imples light emission - i.e. a light emitting diode (LED)."
+  },
+  {
+   "exam": 23,
+   "n": 6,
+   "topic": "4.1",
+   "text": "What type of pulse is required to switch on a SCR",
+   "opts": [
+    "positive",
+    "positive and negative",
+    "negative"
+   ],
+   "answer": 0,
+   "explain": "A positive pulse is required to switch an SCR on."
+  },
+  {
+   "exam": 23,
+   "n": 7,
+   "topic": "4.1",
+   "text": "Which mathematical operation is performed by a modulator amplifier?",
+   "opts": [
+    "Subtraction",
+    "Addition",
+    "Multiplication"
+   ],
+   "answer": 2,
+   "explain": "A modulator amplfier is a basic input/output amplifier used for amplifying a signal. It 'multiplies' the input signal by the value of the gain."
+  },
+  {
+   "exam": 23,
+   "n": 8,
+   "topic": "4.1",
+   "text": "What is meant by a bistable circuit?",
+   "opts": [
+    "The circuit has 2 stable states and will stay in which one it is put",
+    "The circuit has 2 stable states and will stay in both at the same time",
+    "The circuit has 1 stable state and it can be negative or positive"
+   ],
+   "answer": 0,
+   "explain": "A bistable circuit has 2 stable states and it will be in only one at a time."
+  },
+  {
+   "exam": 23,
+   "n": 9,
+   "topic": "4.1",
+   "text": "A zener diode is designed to operate",
+   "opts": [
+    "above its breakdown voltage",
+    "below its breakdown voltage",
+    "either above or below its breakdown voltage"
+   ],
+   "answer": 0,
+   "explain": "A zener diode is designed to operate above its breakdown voltage continuously. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 23,
+   "n": 10,
+   "topic": "4.1",
+   "text": "A JFET is",
+   "opts": [
+    "voltage sensitive",
+    "current sensitive",
+    "either of the above depending on resistance in the circuit"
+   ],
+   "answer": 0,
+   "explain": "A JFET is voltage sensitive, whereas a normal transistor is current sensitive. Aircraft Electricity and Electronics 5th Edition Eismin Page 119"
+  },
+  {
+   "exam": 24,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A triac is a type of",
+   "opts": [
+    "transistor",
+    "thyristor",
+    "thermistor"
+   ],
+   "answer": 1,
+   "explain": "Thyristors include, SCRs, Triacs and diacs. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 24,
+   "n": 2,
+   "topic": "4.1",
+   "text": "A piece of pure Germanium",
+   "opts": [
+    "has a deficit of electrons",
+    "is electrically stable",
+    "has an excess of electrons"
+   ],
+   "answer": 1,
+   "explain": "In a solid piece of semiconductor material, all the valence electrons are occupied in the covalent bond. It does not conduct electricity. Aircraft Electricity and Electronics 5th Edition Eismin Page"
+  },
+  {
+   "exam": 24,
+   "n": 3,
+   "topic": "4.1",
+   "text": "If a junction diode is reverse biased too far, the output current would",
+   "opts": [
+    "cease to flow",
+    "increase",
+    "reverse direction"
+   ],
+   "answer": 1,
+   "explain": "If a junction diode is reverse biased too far, it will 'breakdown' and a high current will flow."
+  },
+  {
+   "exam": 24,
+   "n": 4,
+   "topic": "4.1",
+   "text": "An RC connected amp has",
+   "opts": [
+    "no AC across",
+    "even amounts of d.c and a.c across",
+    "no DC across"
+   ],
+   "answer": 2,
+   "explain": "The purpose of the capacitor between amplifier circuits is to block the DC. Hence only AC is fed across the amplifier"
+  },
+  {
+   "exam": 24,
+   "n": 5,
+   "topic": "4.1",
+   "text": "When a PN junction is forward biased, it conducts via",
+   "opts": [
+    "minority carrier",
+    "majority carrier",
+    "intrinsic carrier"
+   ],
+   "answer": 1,
+   "explain": "Forward biased - majority carriers"
+  },
+  {
+   "exam": 24,
+   "n": 6,
+   "topic": "4.1",
+   "text": "Thermal runaway in a transistor refers to",
+   "opts": [
+    "low current flow when temperature increases",
+    "high current flow when temperature decreases",
+    "high current flow when temperature increases"
+   ],
+   "answer": 2,
+   "explain": "Thermal runaway is caused by the 'negative temperature coefficient' of semiconductors. More heat, less resistant, hence more current. More current, more heat etc. etc."
+  },
+  {
+   "exam": 24,
+   "n": 7,
+   "topic": "4.3",
+   "text": "When is maximum voltage induced into the rotor of a control synchro transformer?",
+   "opts": [
+    "90 degrees (null position)",
+    "When spinning fast",
+    "0 degrees"
+   ],
+   "answer": 2,
+   "explain": "Study a diagram of the control synchro system. Maximum voltage induced in the rotor of the transformer is when the two rotors are at zero degrees to each other"
+  },
+  {
+   "exam": 24,
+   "n": 8,
+   "topic": "4.1",
+   "text": "Resistors and capacitors are used to couple stages of amplifiers so that",
+   "opts": [
+    "only d.c can be applied",
+    "equal amounts of a.c and d.c can be applied",
+    "only a.c can be applied"
+   ],
+   "answer": 2,
+   "explain": "Same as Question 4. The purpose of the capacitor between amplifier circuits is to block the DC. Hence only AC is fed across the amplifier."
+  },
+  {
+   "exam": 24,
+   "n": 9,
+   "topic": "4.1",
+   "text": "An astable multivibrator is a",
+   "opts": [
+    "one which requires no input whatsoever",
+    "one which requires an input to switch on and off",
+    "free running vibrator"
+   ],
+   "answer": 2,
+   "explain": "An astable multivibrator flips on/off continuously providing it has a power supply"
+  },
+  {
+   "exam": 24,
+   "n": 10,
+   "topic": "4.1",
+   "text": "Op amps use what power supply?",
+   "opts": [
+    "26v d.c",
+    "26v a.c",
+    "5v - 15v d.c"
+   ],
+   "answer": 2,
+   "explain": "Power supplies vary from op-amp to op-amp (manufacturer to manufacturer) but most are +/- 5v to +/- 15v"
+  },
+  {
+   "exam": 25,
+   "n": 1,
+   "topic": "4.3",
+   "text": "To check the output of a synchro stator it would be preferable to use",
+   "opts": [
+    "an Avometer",
+    "a Valve Voltmeter",
+    "a Cambridge Bridge"
+   ],
+   "answer": 1,
+   "explain": "Since the synchro stator output is a very low voltage, a high impedance multimeter would be used. Since this is not an answer provided (or the CAA guy is probably so old, he has never heard of one) the most sensitive of the three is the Valve Ohmmeter."
+  },
+  {
+   "exam": 25,
+   "n": 2,
+   "topic": "4.3",
+   "text": "Synchro capacitors are connected into synchro systems to",
+   "opts": [
+    "increase the accuracy of the control synchro",
+    "minimize the torque synchro stator current at null",
+    "act as spark suppression due to wear of the slip rings"
+   ],
+   "answer": 0,
+   "explain": "Synchro capacitors increase the accuracy of the synchro system"
+  },
+  {
+   "exam": 25,
+   "n": 3,
+   "topic": "4.3",
+   "text": "The purpose of the fly wheel incorporated in a synchro",
+   "opts": [
+    "to prevent oscillations",
+    "to prevent insect ingress",
+    "is to increase the driving force"
+   ],
+   "answer": 0,
+   "explain": "A flywheel prevents oscillations when used with friction or magnetic braking"
+  },
+  {
+   "exam": 25,
+   "n": 4,
+   "topic": "4.3",
+   "text": "In a slab desynn transmitter the",
+   "opts": [
+    "pick-offs are connected to a spark suppressor",
+    "pick-offs rotate on the slab resister",
+    "pick-offs form part of the circuit resistance"
+   ],
+   "answer": 1,
+   "explain": "The pick-offs rotate on the slab resistor. Aircraft Electricity and Electronics 5th Edition Eismin Page 352"
+  },
+  {
+   "exam": 25,
+   "n": 6,
+   "topic": "4.3",
+   "text": "A desynn instrument has a positive irregular increasing error, you would adjust",
+   "opts": [
+    "lever angle",
+    "lever angle and lever length",
+    "lever length"
+   ],
+   "answer": 0,
+   "explain": "A regular increasing error is an indication of incorrect lever angle."
+  },
+  {
+   "exam": 25,
+   "n": 7,
+   "topic": "4.3",
+   "text": "Torque synchro receiver bearing friction will cause",
+   "opts": [
+    "improved accuracy",
+    "misalignment",
+    "hunting"
+   ],
+   "answer": 1,
+   "explain": "Bearing friction will cause the delicate rotor to stop before the desired position"
+  },
+  {
+   "exam": 25,
+   "n": 8,
+   "topic": "4.3",
+   "text": "A control synchro system pointer is",
+   "opts": [
+    "actuated by a permanent magnet",
+    "displaced by the torque of the stator",
+    "motor driven"
+   ],
+   "answer": 2,
+   "explain": "The receiver of a control synchro is effectively a slow speed synchronous motor"
+  },
+  {
+   "exam": 25,
+   "n": 9,
+   "topic": "4.1",
+   "text": "A D.C. signal converted to a phase sensitive A.C. is",
+   "opts": [
+    "phase conversion",
+    "modulation",
+    "demodulation"
+   ],
+   "answer": 1,
+   "explain": "DC to phase sensitive AC = 'modulation'"
+  },
+  {
+   "exam": 26,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A device which has a high input impedance, low output impedance and high voltage gain is a",
+   "opts": [
+    "Class B amp",
+    "Op-Amp",
+    "Class A amp"
+   ],
+   "answer": 1,
+   "explain": "This is the definition of an Op-Amp"
+  },
+  {
+   "exam": 26,
+   "n": 2,
+   "topic": "4.1",
+   "text": "In an integrated circuit, the components are mounted by",
+   "opts": [
+    "wires connecting them using conformal coating",
+    "a three dimensional process with no connections between them required",
+    "metal oxide film etched onto surface"
+   ],
+   "answer": 2,
+   "explain": "All three answers are close to the truth. c) is probably the closest. Aircraft Electricity and Electronics 5th Edition Eismin Page 138"
+  },
+  {
+   "exam": 26,
+   "n": 3,
+   "topic": "4.1",
+   "text": "For a NPN transistor to conduct the collector circuit has to be",
+   "opts": [
+    "more positive than the base",
+    "less positive than the emitter",
+    "more positive than the emitter"
+   ],
+   "answer": 0,
+   "explain": "Sketch an NPN circuit and mark the two current flows. Aircraft Electricity and Electronics 5th Edition Eismin Page 116"
+  },
+  {
+   "exam": 26,
+   "n": 4,
+   "topic": "4.3",
+   "text": "The amount of rate feedback from a tachogenerator is",
+   "opts": [
+    "constant for all servo speeds",
+    "proportional to speed",
+    "inversely proportional to speed"
+   ],
+   "answer": 1,
+   "explain": "A tachogenerator provides feedback proportional to its rate (speed)"
+  },
+  {
+   "exam": 26,
+   "n": 5,
+   "topic": "4.1",
+   "text": "When forward biased, current flow is mainly due to the",
+   "opts": [
+    "germanium bias junction",
+    "minority carriers",
+    "majority carriers"
+   ],
+   "answer": 2,
+   "explain": "Forward bias = majority carriers"
+  },
+  {
+   "exam": 26,
+   "n": 6,
+   "topic": "4.1",
+   "text": "When forward biased the",
+   "opts": [
+    "positive lead is connected to the N type and negative to the P type",
+    "positive lead is connected to the P type and negative to the N type",
+    "positive lead is connected to both N and P type"
+   ],
+   "answer": 1,
+   "explain": "To forward biased, connect Positive to P, Negative to N. Aircraft Electricity and Electronics 5th Edition Eismin Page 117"
+  },
+  {
+   "exam": 26,
+   "n": 9,
+   "topic": "4.1",
+   "text": "In an integrated circuit, the components are inserted",
+   "opts": [
+    "by doping in successive layers",
+    "automatically",
+    "manually"
+   ],
+   "answer": 0,
+   "explain": "An integrated circuit is produced by masking and doping each P and N component successively. Aircraft Electricity and Electronics 5th Edition Eismin Page 121"
+  },
+  {
+   "exam": 26,
+   "n": 10,
+   "topic": "4.1",
+   "text": "The typical voltage drop across an L.E.D is",
+   "opts": [
+    "4V",
+    "2V",
+    "6V"
+   ],
+   "answer": 1,
+   "explain": "2V typical"
+  },
+  {
+   "exam": 27,
+   "n": 1,
+   "topic": "4.1",
+   "text": "In an electronic circuit with an operational amplifier connected in the push-pull configuration, the circuit",
+   "opts": [
+    "decreases impedance",
+    "utilizes both sides of the input signal",
+    "blocks half of the input signal"
+   ],
+   "answer": 1,
+   "explain": "During the positive portion of the AC input signal, the NPN follower drives the output, and during the negative half, the PNP drives the output."
+  },
+  {
+   "exam": 27,
+   "n": 2,
+   "topic": "4.1",
+   "text": "Pin 3 on an op-amp has a + symbol. This designates",
+   "opts": [
+    "positive input DC pin",
+    "positive offset null",
+    "non-inverting input"
+   ],
+   "answer": 2,
+   "explain": "Pin 3 of a 741 Op-Amp (for example) is the non-inverting input"
+  },
+  {
+   "exam": 27,
+   "n": 3,
+   "topic": "4.1",
+   "text": "An advantage of a FET when compared to a bi-polar transistor is",
+   "opts": [
+    "the input resistance is lower",
+    "the switching time is quicker",
+    "the input resistance is higher"
+   ],
+   "answer": 2,
+   "explain": "A FET has a high input resistance and a low output resistance"
+  },
+  {
+   "exam": 27,
+   "n": 4,
+   "topic": "4.1",
+   "text": "The semiconductor substrate used in 'chips' is most commonly",
+   "opts": [
+    "silicon",
+    "phiidide",
+    "germanium"
+   ],
+   "answer": 0,
+   "explain": "Silicon is most commonly used"
+  },
+  {
+   "exam": 27,
+   "n": 5,
+   "topic": "4.1",
+   "text": "Point X compared to point",
+   "opts": [
+    "Z is more positive",
+    "Y is more negative",
+    "Z is more negative"
+   ],
+   "answer": 0,
+   "explain": "NPN transistor. The collector is more positive than the base. Aircraft Electricity and Electronics 5th Edition Eismin Page 116/117"
+  },
+  {
+   "exam": 27,
+   "n": 7,
+   "topic": "4.3",
+   "text": "What control system is used on an input that gives a controlled predetermined output?",
+   "opts": [
+    "Open Loop",
+    "Closed Loop",
+    "Control Servo"
+   ],
+   "answer": 1,
+   "explain": "'Close' is an important requirement. The capacitor has to be as close as possible to the +ve power supply pin. Answer a) could also be true assuming pin 8 to be ground, but in the real world not all pin 8's are -ve, especially in DIL packages with more than 8 pins"
+  },
+  {
+   "exam": 28,
+   "n": 1,
+   "topic": "4.1",
+   "text": "What are the majority carriers for a forward biased PN junction device?",
+   "opts": [
+    "Holes",
+    "Electrons",
+    "Electrons and holes"
+   ],
+   "answer": 2,
+   "explain": "Majority carriers are electrons in the N material, and holes in the P material"
+  },
+  {
+   "exam": 28,
+   "n": 2,
+   "topic": "4.1",
+   "text": "The resistance measured using an AVO between the Collector and Emitter of a transistor is",
+   "opts": [
+    "same both ways",
+    "smaller Collector to Emitter",
+    "higher Collector to Emitter"
+   ],
+   "answer": 0,
+   "explain": "Without looking too deeply into it, a transistor is two diodes back-to-back, so have high resistance both ways. Aircraft Electricity and Electronics 5th Edition Eismin Page 119"
+  },
+  {
+   "exam": 28,
+   "n": 3,
+   "topic": "4.1",
+   "text": "Germanium in its pure state is",
+   "opts": [
+    "positively charged",
+    "neutral",
+    "negatively charged"
+   ],
+   "answer": 1,
+   "explain": "Both germanium and silicon are neutrally charged, even when doped. Aircraft Electricity and Electronics 5th Edition Eismin Page 110"
+  },
+  {
+   "exam": 28,
+   "n": 4,
+   "topic": "4.1",
+   "text": "Common Collector has the following characteristics",
+   "opts": [
+    "Medium Voltage Gain, High Current Gain, Non-Inverted Output",
+    "Low Voltage Gain, High Current Gain, Inverted Output",
+    "Medium Voltage Gain, Low Current Gain, Inverted Output"
+   ],
+   "answer": 0,
+   "explain": "Common collector is a voltage follower, with high current gain"
+  },
+  {
+   "exam": 28,
+   "n": 5,
+   "topic": "4.1",
+   "text": "Two push-pull transistors have what commoned?",
+   "opts": [
+    "Collectors",
+    "Emitters",
+    "Bases"
+   ],
+   "answer": 0,
+   "explain": "Negative feedback (position and/or rate) increases stability but makes the servo unresponsive to small changes."
+  },
+  {
+   "exam": 30,
+   "n": 1,
+   "topic": "4.3",
+   "text": "In a synchrotel the rotating winding is",
+   "opts": [
+    "the stator",
+    "neither",
+    "rotor"
+   ],
+   "answer": 2,
+   "explain": "Silicon about 0.6V, Germanium about 0.2V. Aircraft Electricity and Electronics 5th Edition Eismin Page 111"
+  },
+  {
+   "exam": 31,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A Zener diode is used for",
+   "opts": [
+    "voltage stabilisation",
+    "rectification",
+    "voltage regulation"
+   ],
+   "answer": 2,
+   "explain": "A Zener diode is used for voltage regulation. Aircraft Electricity and Electronics 5th Edition Eismin Page 120"
+  },
+  {
+   "exam": 31,
+   "n": 4,
+   "topic": "4.1",
+   "text": "A thyristor SCR is a",
+   "opts": [
+    "multidirectional device",
+    "unidirectional device",
+    "bi-directional device"
+   ],
+   "answer": 1,
+   "explain": "http://hyperphysics.phy-astr.gsu.edu/hbase/electronic/diac.html#c4"
+  },
+  {
+   "exam": 31,
+   "n": 5,
+   "topic": "4.1",
+   "text": "A bi-directional TRIAC has two SCRs connected in",
+   "opts": [
+    "inverse parallel",
+    "parallel series",
+    "series parallel"
+   ],
+   "answer": 0,
+   "explain": ""
+  },
+  {
+   "exam": 31,
+   "n": 6,
+   "topic": "4.1",
+   "text": "A thyristor can be forward biased by",
+   "opts": [
+    "positive pulse",
+    "negative pulse",
+    "positive or negative pulse"
+   ],
+   "answer": 0,
+   "explain": "Positive pulse only"
+  },
+  {
+   "exam": 31,
+   "n": 7,
+   "topic": "4.1",
+   "text": "'N' type materials are doped with",
+   "opts": [
+    "acceptors",
+    "donors",
+    "acceptors and donors"
+   ],
+   "answer": 0,
+   "explain": "Best amplifier is a Class A (if by 'suitable' they mean fidelity - but Class C is most efficient)"
+  },
+  {
+   "exam": 32,
+   "n": 1,
+   "topic": "4.1",
+   "text": "Under normal operating conditions X will be",
+   "opts": [
+    "negative with respect to Z",
+    "negative with respect to Y",
+    "positive with respect to Z"
+   ],
+   "answer": 2,
+   "explain": "The collector on a NPN transistor is more positive than the base and the emitter. Aircraft Electricity and Electronics 5th Edition Eismin Page 116/117"
+  },
+  {
+   "exam": 32,
+   "n": 2,
+   "topic": "4.2",
+   "text": "What is the base material of a PCB?",
+   "opts": [
+    "Semiconductor",
+    "Conductor",
+    "Insulator"
+   ],
+   "answer": 2,
+   "explain": "Insulator. Aircraft Electricity and Electronics 5th Edition Eismin Page 122"
+  },
+  {
+   "exam": 32,
+   "n": 3,
+   "topic": "4.1",
+   "text": "What does the output voltage of an op-amp depend upon?",
+   "opts": [
+    "The gain of the op-amp",
+    "The op amp bandwidth",
+    "The resistors in the circuit"
+   ],
+   "answer": 2,
+   "explain": "The output of an op-amp is controlled by the external resistor circuit."
+  },
+  {
+   "exam": 32,
+   "n": 4,
+   "topic": "4.1",
+   "text": "In which direction does the current flow on a PNP transistor when forward biased?",
+   "opts": [
+    "Emitter to base",
+    "Collector to emitter",
+    "Emitter to collector"
+   ],
+   "answer": 2,
+   "explain": "Ideal damping is one overshoot"
+  },
+  {
+   "exam": 33,
+   "n": 1,
+   "topic": "4.1",
+   "text": "The voltage drop of a silicon diode is",
+   "opts": [
+    "0.7 V",
+    "0.3 V",
+    "1V"
+   ],
+   "answer": 0,
+   "explain": "Aircraft Electricity and Electronics 5th Edition Eismin Page 111"
+  },
+  {
+   "exam": 33,
+   "n": 2,
+   "topic": "4.1",
+   "text": "The negative feedback for an integrator is connected across a",
+   "opts": [
+    "inductor",
+    "resistor",
+    "capacitor"
+   ],
+   "answer": 2,
+   "explain": "This is referring to an Op-Amp integrator"
+  },
+  {
+   "exam": 33,
+   "n": 3,
+   "topic": "4.1",
+   "text": "To decrease the capacitance of a varactor",
+   "opts": [
+    "reverse bias should be decreased",
+    "reverse bias should be increased",
+    "forward bias should be increased"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "exam": 33,
+   "n": 4,
+   "topic": "4.2",
+   "text": "In a printed circuit board , the surface resistance testing is",
+   "opts": [
+    "insulation resistance between adjacent printed conductor",
+    "between the board and the conductor.",
+    "the resistance between the tow inductors"
+   ],
+   "answer": 0,
+   "explain": "Yes, it really did refer to the multimeter's lead as the 'anode lead'"
+  },
+  {
+   "exam": 34,
+   "n": 1,
+   "topic": "4.1",
+   "text": "A diode is parallel to an LED in an AC circuit to",
+   "opts": [
+    "protect LED from AC current when switched on",
+    "prevent back EMF in the circuit when LED is switched off",
+    "provide correct amount of current for LED when circuit is switched on"
+   ],
+   "answer": 0,
+   "explain": "The negative half cycle of the AC must be bypassed around the LED"
+  },
+  {
+   "exam": 34,
+   "n": 2,
+   "topic": "4.1",
+   "text": "What type of gate has both inverted inputs and inverted outputs",
+   "opts": [
+    "NAND gate",
+    "AND gate",
+    "NOR gate"
+   ],
+   "answer": 0,
+   "explain": ""
+  }
+ ]
+}

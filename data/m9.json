@@ -1,0 +1,3329 @@
+{
+ "module": "M9",
+ "questions": [
+  {
+   "exam": 1,
+   "n": 1,
+   "topic": "9.1",
+   "text": "Accidents and engineering faults are",
+   "opts": [
+    "insignificant and increasing",
+    "insignificant and decreasing",
+    "significant and increasing"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.1 Para.2.5 CAP 716 App.G pg.2 Para 1.3.1"
+  },
+  {
+   "exam": 1,
+   "n": 2,
+   "topic": "9.4",
+   "text": "Information on drugs and alcohol can be found in",
+   "opts": [
+    "AWN 3",
+    "AWN 47",
+    "BCARs"
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47"
+  },
+  {
+   "exam": 1,
+   "n": 3,
+   "topic": "9.2",
+   "text": "70 - 80% of the total focusing ability of the eye is carried out by the",
+   "opts": [
+    "iris",
+    "lens",
+    "cornea"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.2"
+  },
+  {
+   "exam": 1,
+   "n": 4,
+   "topic": "9.2",
+   "text": "At what distance should a person without hearing difficulties be able to hear an average conversational voice in a quiet room",
+   "opts": [
+    "1 metre (3 feet)",
+    "2 metres (6 feet)",
+    "3 metres (9 feet"
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47 Para.3.5 and CAP 715 Ch.2 Para.3.10.1"
+  },
+  {
+   "exam": 1,
+   "n": 5,
+   "topic": "9.4",
+   "text": "If you have been prescribed new medicine by your doctor you should",
+   "opts": [
+    "continue with your normal shift pattern",
+    "give the new medication a 24 hour trial",
+    "take 3 days off work to try out the new medication"
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47 Para.3.7 and CAP 715 Ch.4 Para.6.4.3"
+  },
+  {
+   "exam": 1,
+   "n": 6,
+   "topic": "9.4",
+   "text": "After a general anaesthetic you should",
+   "opts": [
+    "return to work as soon as possible",
+    "take at least 7 days off work",
+    "not return to work for at least 24 to 48 hours (depending on the individual)"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47 Para.3.9"
+  },
+  {
+   "exam": 1,
+   "n": 7,
+   "topic": "9.4",
+   "text": "Your doctor has prescribed you tranquillizers as you are suffering from depression. You should",
+   "opts": [
+    "tell your employer and carry on work as normal",
+    "not work at all when taking the tranquillizers",
+    "not tell your employer and carry on work as normal"
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47 App.1 Para.1 (ii)"
+  },
+  {
+   "exam": 1,
+   "n": 8,
+   "topic": "9.4",
+   "text": "The use of 'pep' pills by an aircraft engineer",
+   "opts": [
+    "is recommended only when working late or on night shift as they stimulate the senses and make you less prone to accidents",
+    "can only be used if prescribed by your doctor",
+    "should never be done (except for coffee)"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47 App.1 Para.1 (v) and CAP 715 Ch.4 Para.6.4.3"
+  },
+  {
+   "exam": 1,
+   "n": 9,
+   "topic": "9.4",
+   "text": "You are taking SUDAFED to relief nasal congestion. You should",
+   "opts": [
+    "continue to take them at work because SUDAFED has no side effects",
+    "stay away from work until you no longer require the SUDAFED",
+    "avoid making engineering decisions or performing licensed duties"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47 App.1 Para.1 (ix) and CAP 715 Ch.4 Para.6.4.3"
+  },
+  {
+   "exam": 1,
+   "n": 10,
+   "topic": "9.2",
+   "text": "A perforated ear drum could occur if",
+   "opts": [
+    "you were subjected to continuous noise below 8 kHz",
+    "you blew your nose excessively",
+    "you were subjected to intermittent noise above 25 kHz"
+   ],
+   "answer": 0,
+   "explain": "Normal audible range is 20 - 20,000 Hz (CAP 715 Ch.5 Para.1.1). 8 kHz is high frequency. Anything below that can cause damage if sound level is too high."
+  },
+  {
+   "exam": 2,
+   "n": 1,
+   "topic": "9.2",
+   "text": "How long is the short term memory good for remembering 7 items?",
+   "opts": [
+    "Up to 30 seconds",
+    "30 to 60 seconds",
+    "Above 60 seconds"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.5."
+  },
+  {
+   "exam": 2,
+   "n": 2,
+   "topic": "9.3",
+   "text": "What is peer group pressure?",
+   "opts": [
+    "The influence the House of Lords have over the House of Commons",
+    "Our behaviour influenced by our friends and colleagues.",
+    "The influence an individual has over a group of people"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.3 Para.4.1"
+  },
+  {
+   "exam": 2,
+   "n": 3,
+   "topic": "9.5",
+   "text": "What is white finger?",
+   "opts": [
+    "A disorder of the finger which may occur through continuous use of pneumatic tools because of reduced blood flow",
+    "A reaction when the white blood cells die and contaminate the fingers",
+    "A skin disorder caused by extensive contact with oils and solvents"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.5 Para.5.2."
+  },
+  {
+   "exam": 2,
+   "n": 4,
+   "topic": "9.4",
+   "text": "What is slow wave sleep?",
+   "opts": [
+    "Stage 2- 4 sleep",
+    "REM",
+    "Paradoxical sleep"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.1.3."
+  },
+  {
+   "exam": 2,
+   "n": 5,
+   "topic": "9.7",
+   "text": "What constitutes a good work handover?",
+   "opts": [
+    "A written documentation of the work done",
+    "A verbal account of the work done",
+    "A written and verbal account of the work done"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 716 Ch.9 Para.1.4."
+  },
+  {
+   "exam": 2,
+   "n": 6,
+   "topic": "9.5",
+   "text": "Environmental stresses are",
+   "opts": [
+    "caused by noise, fumes, heat and vibration",
+    "not normally cumulative",
+    "tolerated by everyone equally"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch. 5 & Ch.4 Para.2.3.2."
+  },
+  {
+   "exam": 2,
+   "n": 7,
+   "topic": "9.8",
+   "text": "A regular behaviour of an individual is known as",
+   "opts": [
+    "the norm",
+    "habit",
+    "culture"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.8 Par.2.5.2."
+  },
+  {
+   "exam": 2,
+   "n": 8,
+   "topic": "9.4",
+   "text": "Phase 3/4 sleep",
+   "opts": [
+    "can be induced by alcohol",
+    "occurs only once per sleep cycle",
+    "is most beneficial for the body's restoration"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.1.3"
+  },
+  {
+   "exam": 2,
+   "n": 9,
+   "topic": "9.8",
+   "text": "Human error can be caused by",
+   "opts": [
+    "high body temperature",
+    "low body temperature",
+    "normal body temperature"
+   ],
+   "answer": 1,
+   "explain": "Both high and low body temperature can cause error. The answer here is taken from CAP 716 App.K Para.4.2"
+  },
+  {
+   "exam": 2,
+   "n": 10,
+   "topic": "9.3",
+   "text": "In a discussion, the person who is most likely to be agreed with is",
+   "opts": [
+    "the person with the highest status",
+    "the most argumentative person",
+    "the person who repeats the point most times"
+   ],
+   "answer": 0,
+   "explain": "No reference found in CAP 715 or 716, but this is one of the problems found with pilots 'steep cockpit status gradient'"
+  },
+  {
+   "exam": 3,
+   "n": 1,
+   "topic": "9.4",
+   "text": "What meal is most recommended after a long shift?",
+   "opts": [
+    "High carbohydrates",
+    "Low carbohydrates",
+    "High protein"
+   ],
+   "answer": 0,
+   "explain": "Carbohydrates replace blood sugar levels most quickly"
+  },
+  {
+   "exam": 3,
+   "n": 2,
+   "topic": "9.4",
+   "text": "Long shift work will",
+   "opts": [
+    "always increase your diagnostic and maintenance ability",
+    "always decrease your diagnostic and maintenance ability",
+    "initially decrease your diagnostic and maintenance ability but eventually increase your diagnostic and maintenance ability as you get used to it"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 Ch.4 Para.3"
+  },
+  {
+   "exam": 3,
+   "n": 3,
+   "topic": "9.9",
+   "text": "When someone is working in an enclosed space (such a fuel tank), another person should be outside the space in constant communication to",
+   "opts": [
+    "ensure compliance with the maintenance manual",
+    "provide instructions to the tradesman",
+    "for safety reasons"
+   ],
+   "answer": 2,
+   "explain": "CAP715 Ch.5 Para. 6 This is the normal procedure for the safety of the tradesman"
+  },
+  {
+   "exam": 3,
+   "n": 4,
+   "topic": "9.8",
+   "text": "An engineer who has developed his own way of performing a task",
+   "opts": [
+    "is in regular violation",
+    "should be commended for his resourcefulness",
+    "is improving maintenance efficiency"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4.5"
+  },
+  {
+   "exam": 3,
+   "n": 5,
+   "topic": "9.5",
+   "text": "The circadian cycle body temperature",
+   "opts": [
+    "varies by 1.5°F",
+    "varies by 1.5°C",
+    "does not vary"
+   ],
+   "answer": 0,
+   "explain": "Body temperature varies from 98.5 deg.F (daytime) and drops to about 97 deg.F (at about 3-4am)"
+  },
+  {
+   "exam": 3,
+   "n": 6,
+   "topic": "9.9",
+   "text": "The aim of human factors programs within an organizations is",
+   "opts": [
+    "to reduce costs by increasing efficiency, safety and quality and decreasing waste through human error",
+    "to optimize the relationship between maintenance personnel and systems with a view to improving safety, efficiency and well-being",
+    "to safeguard the health and safety of maintenance personnel by reducing accidents in the workplace"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.S Para.2.2 and CAp 715 Ch.1 Para.1.4.3"
+  },
+  {
+   "exam": 3,
+   "n": 7,
+   "topic": "9.1",
+   "text": "The scientific study of measurements of the human body is known as",
+   "opts": [
+    "anthropometrics",
+    "ergonomics",
+    "physiology"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.1 Para.1.4.4 From the Greek 'Anthropos' meaning 'a man' and 'Metron' meaning 'measurement'"
+  },
+  {
+   "exam": 3,
+   "n": 8,
+   "topic": "9.8",
+   "text": "The SHEL model of human factors takes into account",
+   "opts": [
+    "Software, hardware, efficiency and liveware",
+    "Software, hardware, environment and liveware",
+    "Software, hardware, environment and location"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.1 Para.1.5.1"
+  },
+  {
+   "exam": 3,
+   "n": 9,
+   "topic": "9.2",
+   "text": "How long can the aural reflex protect the ear from loud noise?",
+   "opts": [
+    "15 seconds",
+    "15 minutes",
+    "5 seconds"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.3"
+  },
+  {
+   "exam": 3,
+   "n": 10,
+   "topic": "9.4",
+   "text": "Acute stress is",
+   "opts": [
+    "typically intense but of short duration",
+    "a frequently reoccurring stress or of long duration",
+    "intense stress of long duration"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.2.3.1"
+  },
+  {
+   "exam": 4,
+   "n": 1,
+   "topic": "9.8",
+   "text": "What part of the SHEL model would the writing and interpretation of maintenance manuals fit into?",
+   "opts": [
+    "Software",
+    "Hardware",
+    "Environment"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.1 Para.1.5.2"
+  },
+  {
+   "exam": 4,
+   "n": 2,
+   "topic": "9.8",
+   "text": "The \"error chain\" theory refers to",
+   "opts": [
+    "a company is only as good as its weakest employee or employees, and removal of that/those employee from the chain should prevent errors",
+    "errors are caused by a chain of linked events, and the breaking of one link in the chain will prevent the error",
+    "a chain of errors within an organizations can be investigated, and similar errors prevented by determining a common link between them."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.1 Para.2.7.2"
+  },
+  {
+   "exam": 4,
+   "n": 3,
+   "topic": "9.1",
+   "text": "Murphy's law is perpetuated mainly by",
+   "opts": [
+    "poor aircraft design",
+    "violations",
+    "complacency"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.1 Para.3.1"
+  },
+  {
+   "exam": 4,
+   "n": 4,
+   "topic": "9.2",
+   "text": "What part of the eye controls the amount of light that is allowed to enter the eye?",
+   "opts": [
+    "The cornea",
+    "The iris",
+    "The pupil"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.3"
+  },
+  {
+   "exam": 4,
+   "n": 5,
+   "topic": "9.2",
+   "text": "Learning of a routine by repeated practice is known as",
+   "opts": [
+    "episodic memory",
+    "motor programming",
+    "cognitive learning"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.6"
+  },
+  {
+   "exam": 4,
+   "n": 6,
+   "topic": "9.3",
+   "text": "An aircraft engineer who has 'responsibility'",
+   "opts": [
+    "must be licensed on the particular type of aircraft",
+    "is in a management position within their company hierarchy",
+    "are liable to be called to account as being in charge or control of, or answerable for something"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.3 Para.2.1"
+  },
+  {
+   "exam": 4,
+   "n": 7,
+   "topic": "9.2",
+   "text": "The ear is used to detect",
+   "opts": [
+    "acceleration",
+    "speed",
+    "neither acceleration or speed"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.1.1"
+  },
+  {
+   "exam": 4,
+   "n": 8,
+   "topic": "9.4",
+   "text": "Chronic stress is",
+   "opts": [
+    "typically intense but of short duration",
+    "a frequently reoccurring stress or of long duration",
+    "intense stress of long duration"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.2.3.1"
+  },
+  {
+   "exam": 4,
+   "n": 9,
+   "topic": "9.4",
+   "text": "Smoking cannabis",
+   "opts": [
+    "subtly impairs performance for up to 24 hours",
+    "has only a short term affect upon performance",
+    "has a noticeable affect on a persons behaviour and performance for up to 24 hours"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.5.2"
+  },
+  {
+   "exam": 4,
+   "n": 10,
+   "topic": "9.5",
+   "text": "Employers must provide their employees with personal ear protectors if the noise level reaches",
+   "opts": [
+    "60 dB",
+    "70 dB",
+    "85 dB"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.7.2"
+  },
+  {
+   "exam": 5,
+   "n": 1,
+   "topic": "9.1",
+   "text": "The impact of human factors and human error is most important to",
+   "opts": [
+    "technicians and engineers",
+    "planners and managers",
+    "It is equally important to technicians, engineers, planners and managers"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 716 App.S Para.3.1"
+  },
+  {
+   "exam": 5,
+   "n": 2,
+   "topic": "9.8",
+   "text": "What part of the SHEL model would the aircraft design fit into?",
+   "opts": [
+    "Environment",
+    "Hardware",
+    "Liveware"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.1 Para.1.5.2."
+  },
+  {
+   "exam": 5,
+   "n": 3,
+   "topic": "9.1",
+   "text": "Murphy's law can be regarded as the notion",
+   "opts": [
+    "\"If something can go wrong it will\"",
+    "\"If something goes wrong I am certain to get the blame\"",
+    "\"It can never happen to me\""
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.1 Para.3.1"
+  },
+  {
+   "exam": 5,
+   "n": 4,
+   "topic": "9.2",
+   "text": "Light enters the eye through the",
+   "opts": [
+    "cornea",
+    "retina",
+    "visual cortex"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.1"
+  },
+  {
+   "exam": 5,
+   "n": 5,
+   "topic": "9.2",
+   "text": "To focus on a near object, the lens of the eye must",
+   "opts": [
+    "be flattened",
+    "be thickened",
+    "be widened"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.4"
+  },
+  {
+   "exam": 5,
+   "n": 6,
+   "topic": "9.2",
+   "text": "Which type of memory is most susceptible to interference from external influences?",
+   "opts": [
+    "Ultra short term",
+    "Short term",
+    "Long term"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.8.8"
+  },
+  {
+   "exam": 5,
+   "n": 7,
+   "topic": "9.1",
+   "text": "Where are the responsibilities of Licensed Aircraft Engineers laid down?",
+   "opts": [
+    "The Air Navigation Order",
+    "CAP 715",
+    "AWN 3"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 3"
+  },
+  {
+   "exam": 5,
+   "n": 8,
+   "topic": "9.4",
+   "text": "Performance is",
+   "opts": [
+    "directly proportional to the individual's state of arousal",
+    "inversely proportional to the individual's state of arousal",
+    "greatest only at one optimum level of arousal but diminishes as arousal decreases or increases"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.4.3.1"
+  },
+  {
+   "exam": 5,
+   "n": 9,
+   "topic": "9.4",
+   "text": "Missing a break in an effort to get a job done within a certain time frame",
+   "opts": [
+    "can be done by those actually doing the job providing the supervisors take regular breaks",
+    "can be done providing adequate rest period is available at the end of the shift",
+    "can be counterproductive, as fatigue diminishes motor skills, perception, awareness and standards."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.6 Para.1.2.5"
+  },
+  {
+   "exam": 5,
+   "n": 10,
+   "topic": "9.5",
+   "text": "The maximum allowable noise dose is",
+   "opts": [
+    "85 dB",
+    "any combination of noise and time which exceeds 90 dB TWA",
+    "90 dB for 24 hours"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.7.4"
+  },
+  {
+   "exam": 6,
+   "n": 1,
+   "topic": "9.2",
+   "text": "Tiredness causes visual acuity to",
+   "opts": [
+    "increase",
+    "decrease",
+    "Visual acuity is not affected by tiredness"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.4"
+  },
+  {
+   "exam": 6,
+   "n": 2,
+   "topic": "9.2",
+   "text": "Peripheral vision is detected by the",
+   "opts": [
+    "cones",
+    "rods",
+    "fovea"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.5.1"
+  },
+  {
+   "exam": 6,
+   "n": 3,
+   "topic": "9.2",
+   "text": "Extreme discomfort experienced by a maintenance engineer due to working in a confined space is known as",
+   "opts": [
+    "claustrophobia",
+    "agoraphobia",
+    "acrophobia"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.5.1.1"
+  },
+  {
+   "exam": 6,
+   "n": 4,
+   "topic": "9.3",
+   "text": "Diffusion of responsibility may occur",
+   "opts": [
+    "to an individual working alone",
+    "to an individual working as a member of a team",
+    "with certain people whether they are working in a team or alone"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.3 Para.2.5.2"
+  },
+  {
+   "exam": 6,
+   "n": 5,
+   "topic": "9.8",
+   "text": "Which part of the SHEL model is most difficult to protect from errors by 'designing out' or to 'work around'",
+   "opts": [
+    "Software",
+    "Environment",
+    "Liveware"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.1 Para.1.5.4"
+  },
+  {
+   "exam": 6,
+   "n": 6,
+   "topic": "9.2",
+   "text": "Narrowing of attention occurs at",
+   "opts": [
+    "high levels of arousal",
+    "low levels of arousal",
+    "both high and low levels of arousal"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.4.3.2"
+  },
+  {
+   "exam": 6,
+   "n": 7,
+   "topic": "9.6",
+   "text": "A good shift handover should include details of",
+   "opts": [
+    "tasks that have been completed; tasks in progress, their status, any problems encountered etc.; tasks to be carried out and general company and technical information.",
+    "tasks that have been completed; persons who carried out the tasks; tasks to be carried out and general company and technical information.",
+    "tasks that have been completed; tasks in progress, their status, any problems encountered etc.; tasks to be carried out and tools required to carry out the tasks."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.7 Para.1.5.1 and CAP 716 App.M Para.3.7.3"
+  },
+  {
+   "exam": 6,
+   "n": 8,
+   "topic": "9.4",
+   "text": "The blood/alcohol limit is",
+   "opts": [
+    "20 milligrams of alcohol per 100 millilitres of blood for commercial aircrew, air traffic controllers and 40 milligrams of alcohol per 100 millilitres of blood for maintenance engineers",
+    "40 milligrams of alcohol per 100 millilitres of blood",
+    "20 milligrams of alcohol per 100 millilitres of blood for commercial aircrew, air traffic controllers and maintenance engineers"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.2"
+  },
+  {
+   "exam": 6,
+   "n": 9,
+   "topic": "9.9",
+   "text": "A company's safety policy should be defined in",
+   "opts": [
+    "the Maintenance Organization Exposition",
+    "the Maintenance Schedule",
+    "in CAP 716"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.1"
+  },
+  {
+   "exam": 6,
+   "n": 10,
+   "topic": "9.1",
+   "text": "Which of the following is least associated with the study of human factors?",
+   "opts": [
+    "Ergonomics",
+    "Health and Safety",
+    "Human error"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.9 (1st Para.)"
+  },
+  {
+   "exam": 7,
+   "n": 1,
+   "topic": "9.2",
+   "text": "What part of the eye is colour sensitive?",
+   "opts": [
+    "The cones",
+    "The rods",
+    "The iris"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.5.1"
+  },
+  {
+   "exam": 7,
+   "n": 2,
+   "topic": "9.3",
+   "text": "'Risky shift' is",
+   "opts": [
+    "the tendency for a group of workers to arrive at a course of action which is riskier than that which any individual member might pursue",
+    "the probability of being assigned to a work task which involves some element of risk or physical danger",
+    "the name given to an inadequate shift handover"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.2.5.5"
+  },
+  {
+   "exam": 7,
+   "n": 3,
+   "topic": "9.4",
+   "text": "Paradoxical sleep is also known as",
+   "opts": [
+    "Stage 3 sleep",
+    "Stage 4 sleep",
+    "REM sleep"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.1.2"
+  },
+  {
+   "exam": 7,
+   "n": 5,
+   "topic": "9.2",
+   "text": "What type of lens is used to overcome short sightedness?",
+   "opts": [
+    "Convex",
+    "Concave",
+    "Bi-focal"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.7.2"
+  },
+  {
+   "exam": 7,
+   "n": 6,
+   "topic": "9.7",
+   "text": "To ensure that a technician remains reasonably current on the aircraft types to which they hold authorizations, they are required that",
+   "opts": [
+    "they are involved in at least 6 months of actual aircraft maintenance experience in any 2 year period only.",
+    "they have appropriate continuation/refresher training only",
+    "they are involved in at least 6 months of actual aircraft maintenance experience in any 2 year period and they have appropriate continuation/refresher training"
+   ],
+   "answer": 2,
+   "explain": "Reference: JAR 145 and AWN 3 and CAP 716 Ch.4 Para.4.3"
+  },
+  {
+   "exam": 7,
+   "n": 7,
+   "topic": "9.4",
+   "text": "When taking medicine for the first time",
+   "opts": [
+    "take the first dose at least 24 hours before any duty to ensure that it does not have any adverse effects",
+    "consult a doctor if you need to carry out any duties",
+    "absent yourself from work for the duration of use of the medicine"
+   ],
+   "answer": 0,
+   "explain": "Reference: AWN 47 Para.3.7 (b)"
+  },
+  {
+   "exam": 7,
+   "n": 8,
+   "topic": "9.4",
+   "text": "For a man to maintain his fitness and health the conducive maximum recommended alcohol intake is",
+   "opts": [
+    "3 - 4 units per week",
+    "28 units per week",
+    "28 units per day"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.1.6.1"
+  },
+  {
+   "exam": 7,
+   "n": 9,
+   "topic": "9.2",
+   "text": "The type of memory which is most easily influenced by a person's expectations of what should have happened is the",
+   "opts": [
+    "semantic memory",
+    "episodic memory",
+    "long term memory"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.8"
+  },
+  {
+   "exam": 7,
+   "n": 10,
+   "topic": "9.2",
+   "text": "The inability for the eyes to accommodate sufficiently is known as",
+   "opts": [
+    "myopia",
+    "Hypermetropia",
+    "Presbyopia"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.7.4"
+  },
+  {
+   "exam": 8,
+   "n": 1,
+   "topic": "9.2",
+   "text": "An aircraft maintenance engineer who wears glasses or contact lenses should",
+   "opts": [
+    "have their duties restricted accordingly.",
+    "should not require their duties to be restricted providing they have frequent checks to ensure the adequacy of their glasses/contact lenses.",
+    "should not require their duties to be restricted providing they wear their glasses/contact lenses at all times they carry out their duties"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.12.2 and Ch.6 Para.3.3"
+  },
+  {
+   "exam": 8,
+   "n": 2,
+   "topic": "9.3",
+   "text": "The difference between what a person 'can' do and what he 'will' do is largely determined by his",
+   "opts": [
+    "physical and mental health",
+    "motivation",
+    "education and training"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.3 Para.3.1"
+  },
+  {
+   "exam": 8,
+   "n": 3,
+   "topic": "9.4",
+   "text": "Human Circadian rhythms cycle on a",
+   "opts": [
+    "24 hour time scale",
+    "25 hour timescale",
+    "8 hour timescale"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.2.1"
+  },
+  {
+   "exam": 8,
+   "n": 4,
+   "topic": "9.7",
+   "text": "Whose responsibility is it that an engineer remains current on new technology and procedures?",
+   "opts": [
+    "The engineer's",
+    "The organization's",
+    "The CAA's"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.7 Para.3.4"
+  },
+  {
+   "exam": 8,
+   "n": 5,
+   "topic": "9.6",
+   "text": "When inspecting an airframe structure for small cracks, to avoid a crack being missed you should",
+   "opts": [
+    "constantly move the eye across and around the area of interest to avoid the crack falling into the eye's natural blind spot",
+    "hold the vision stationary for several seconds on each area to allow the eye to focus correctly.",
+    "not use a mirror as mirrors absorb and refract light and may obscure a crack"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.5.2"
+  },
+  {
+   "exam": 8,
+   "n": 6,
+   "topic": "9.7",
+   "text": "A good practice for a shift handover is for shifts to be specifically rostered so there is an overlap of",
+   "opts": [
+    "5 - 10 minutes",
+    "20 - 30 minutes",
+    "2 - 3 hours"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 Ch.9 Para.1.3"
+  },
+  {
+   "exam": 8,
+   "n": 7,
+   "topic": "9.2",
+   "text": "Ultra short term memory has a duration of about",
+   "opts": [
+    "2 seconds",
+    "10 to 20 seconds",
+    "80 - 100 milliseconds"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.4"
+  },
+  {
+   "exam": 8,
+   "n": 8,
+   "topic": "9.2",
+   "text": "What type of lens is used to correct long sightedness?",
+   "opts": [
+    "Convex",
+    "Concave",
+    "Bi-focal"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.7.1"
+  },
+  {
+   "exam": 8,
+   "n": 9,
+   "topic": "9.8",
+   "text": "A violation in an aircraft maintenance procedure",
+   "opts": [
+    "is always considered an act of vandalism or sabotage",
+    "is usually carried out with the best intentions from a genuine desire to 'get the job done'",
+    "is always carried out to satisfy some personal need, often unrelated to the actual task"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4.5"
+  },
+  {
+   "exam": 8,
+   "n": 10,
+   "topic": "9.4",
+   "text": "Removal of alcohol from the blood stream",
+   "opts": [
+    "can be speeded up by drinking strong coffee",
+    "can be speeded up by sleeping",
+    "cannot be speeded up"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.3.2"
+  },
+  {
+   "exam": 9,
+   "n": 1,
+   "topic": "9.2",
+   "text": "Visual Acuity is the ability",
+   "opts": [
+    "to differentiate between different colours",
+    "to detect objects in the peripheral vision",
+    "of the eye to discriminate sharp detail at varying distances"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.4"
+  },
+  {
+   "exam": 9,
+   "n": 2,
+   "topic": "9.3",
+   "text": "According to Maslow, safety needs (protection from potentially dangerous objects or situations)",
+   "opts": [
+    "is the most primal need of humans",
+    "is second only to physiological needs (food drink, oxygen etc.)",
+    "is the last need of human after all other needs have been satisfied."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.3 Para.3.4"
+  },
+  {
+   "exam": 9,
+   "n": 3,
+   "topic": "9.4",
+   "text": "For a person with normal Circadian rhythms, the body temperature will be lowest",
+   "opts": [
+    "at midday",
+    "upon waking",
+    "between 4 and 6 o'clock in the morning"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.2.3"
+  },
+  {
+   "exam": 9,
+   "n": 4,
+   "topic": "9.8",
+   "text": "Which type of human error is easiest to correct?",
+   "opts": [
+    "Variable error",
+    "Constant error",
+    "Reversible error"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.2.1"
+  },
+  {
+   "exam": 9,
+   "n": 5,
+   "topic": "9.4",
+   "text": "If a maintenance engineer has a cold or flu he should",
+   "opts": [
+    "only absent himself from duty if his work contract includes sickness pay",
+    "only absent himself from duty if there are no staff shortages at his workplace or within his work team",
+    "absent himself from duty until fully recovered, regardless of other factors"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.1.5.5"
+  },
+  {
+   "exam": 9,
+   "n": 6,
+   "topic": "9.8",
+   "text": "'Environmental capture' is a type of error possible when an engineer does the same job repeatedly",
+   "opts": [
+    "on the same type of aircraft",
+    "but on different types of aircraft",
+    "in a short timescale"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.5.4"
+  },
+  {
+   "exam": 9,
+   "n": 7,
+   "topic": "9.4",
+   "text": "Consumption of alcohol",
+   "opts": [
+    "increases mental and physical reaction times",
+    "decreases mental and physical reaction times",
+    "has no affect upon mental and physical reaction times"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.3.1"
+  },
+  {
+   "exam": 9,
+   "n": 8,
+   "topic": "9.7",
+   "text": "'Asynchronous' communication includes",
+   "opts": [
+    "technical manuals, memos, Advisory Circulars and Airworthiness Directives",
+    "face-to-face communications",
+    "immediate voice communication by radio link"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch. Para."
+  },
+  {
+   "exam": 9,
+   "n": 9,
+   "topic": "9.2",
+   "text": "The \"working memory\" is",
+   "opts": [
+    "ultra short term memory",
+    "short term memory",
+    "long term memory"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.3"
+  },
+  {
+   "exam": 9,
+   "n": 10,
+   "topic": "9.2",
+   "text": "Colour defective vision affects",
+   "opts": [
+    "almost 1 in 10 of men",
+    "almost 1 in 10 of women",
+    "more women than men"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.11.2"
+  },
+  {
+   "exam": 10,
+   "n": 1,
+   "topic": "9.2",
+   "text": "At lower light levels, the visual sensing is performed mainly by the",
+   "opts": [
+    "cones",
+    "rods",
+    "fovea"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.5.1"
+  },
+  {
+   "exam": 10,
+   "n": 2,
+   "topic": "9.3",
+   "text": "The symptoms of de-motivation are very similar to the symptoms of",
+   "opts": [
+    "stress",
+    "tiredness",
+    "mental illness"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.3.5.3"
+  },
+  {
+   "exam": 10,
+   "n": 3,
+   "topic": "9.4",
+   "text": "Alertness and performance is reduced when the body temperature is",
+   "opts": [
+    "below normal",
+    "above normal",
+    "either above or below normal"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.2.3"
+  },
+  {
+   "exam": 10,
+   "n": 4,
+   "topic": "9.8",
+   "text": "In the 'slips, lapses and mistakes' definition of errors, forgetting to replace an engine cowling would be considered a",
+   "opts": [
+    "slip",
+    "lapse",
+    "mistake"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4.3"
+  },
+  {
+   "exam": 10,
+   "n": 5,
+   "topic": "9.2",
+   "text": "If an image formed on the retina of the eye is inverted relative to the viewers normal perception of the image, the viewer will",
+   "opts": [
+    "become disoriented and dizzy",
+    "behave and feel normal",
+    "consciously mentally revert the image so as to make sense of his/her surroundings"
+   ],
+   "answer": 1,
+   "explain": "The lens of the eye inverts the image, which is subconsciously reverted by the brain."
+  },
+  {
+   "exam": 10,
+   "n": 6,
+   "topic": "9.2",
+   "text": "People with colour defective vision usually have difficulty differentiating between",
+   "opts": [
+    "blue and yellow",
+    "red and green",
+    "blue and green"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.11.2"
+  },
+  {
+   "exam": 10,
+   "n": 7,
+   "topic": "9.2",
+   "text": "The \"cocktail party effect\" is descriptive of",
+   "opts": [
+    "selective attention",
+    "divided attention",
+    "focused attention"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.3.3"
+  },
+  {
+   "exam": 10,
+   "n": 8,
+   "topic": "9.1",
+   "text": "Hypermetropia is the medical name for",
+   "opts": [
+    "long sightedness",
+    "short sightedness",
+    "deafness"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.7.1"
+  },
+  {
+   "exam": 10,
+   "n": 9,
+   "topic": "9.2",
+   "text": "What range of sound is usually impaired first with the onset of presbycusis",
+   "opts": [
+    "high pitch sound",
+    "mid range sound",
+    "low pitch sound"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.9"
+  },
+  {
+   "exam": 10,
+   "n": 10,
+   "topic": "9.5",
+   "text": "In the UK, an airside ramp vehicle driver is most likely to go deaf in",
+   "opts": [
+    "the right ear",
+    "the left ear",
+    "both ears"
+   ],
+   "answer": 0,
+   "explain": "Because he usually has the window open"
+  },
+  {
+   "exam": 11,
+   "n": 1,
+   "topic": "9.2",
+   "text": "The amount of light which is allowed to enter the eye can vary by a factor of",
+   "opts": [
+    "5:1",
+    "50:1",
+    "500:1"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.3"
+  },
+  {
+   "exam": 11,
+   "n": 2,
+   "topic": "9.3",
+   "text": "The desire of an individual to 'conform' to a group by allowing one's opinions, attitudes and actions to be affected by prevailing conditions is known as",
+   "opts": [
+    "culture issues",
+    "esteem needs",
+    "peer pressure"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.3 Para.4.3"
+  },
+  {
+   "exam": 11,
+   "n": 3,
+   "topic": "9.4",
+   "text": "A good rule of thumb for an adequate amount of sleep is",
+   "opts": [
+    "two hours of high quality sleep is good for one hour of activity",
+    "one hour of high quality sleep is good for one hour of activity",
+    "one hour of high quality sleep is good for two hours of activity"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.5.1"
+  },
+  {
+   "exam": 11,
+   "n": 4,
+   "topic": "9.8",
+   "text": "In the 'slips, lapses and mistakes' definition of errors, a mistake would typically occur at the",
+   "opts": [
+    "execution stage",
+    "storage (memory) stage",
+    "planning stage"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4.4"
+  },
+  {
+   "exam": 11,
+   "n": 5,
+   "topic": "9.2",
+   "text": "Presbyopia often effects the eyes of people after the age of",
+   "opts": [
+    "40",
+    "55",
+    "70"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.7.4"
+  },
+  {
+   "exam": 11,
+   "n": 6,
+   "topic": "9.2",
+   "text": "When a person moves from a poorly lit area to a well lit area, what is the minimum time they should allow for the eyes to adapt?",
+   "opts": [
+    "7 minutes",
+    "7 seconds",
+    "30 seconds"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.9.1"
+  },
+  {
+   "exam": 11,
+   "n": 7,
+   "topic": "9.2",
+   "text": "From what age does hearing ability normally begin to decline?",
+   "opts": [
+    "30",
+    "40",
+    "50"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.9"
+  },
+  {
+   "exam": 11,
+   "n": 8,
+   "topic": "9.2",
+   "text": "'Confirmation bias' is",
+   "opts": [
+    "the subconscious attention to evidence which confirms an engineer's beliefs, and inattention to evidence which contradicts his beliefs",
+    "an inspection of work carried out by an independent inspector or supervisor",
+    "error in work carried out by a supervisor who has also inspected and signed for his own work"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.5.7"
+  },
+  {
+   "exam": 11,
+   "n": 9,
+   "topic": "9.4",
+   "text": "Finding that familiar tasks (such as programming the video recorder) seems more complicated than usual, could be an early indication of",
+   "opts": [
+    "acute stress",
+    "chronic fatigue",
+    "a cold or flu"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.5.4"
+  },
+  {
+   "exam": 11,
+   "n": 10,
+   "topic": "9.5",
+   "text": "Up to what proximity to an aircraft with engines running is the use of ear protection recommended for maintenance personnel?",
+   "opts": [
+    "20 - 30 metres",
+    "200 - 300 metres",
+    "2 - 3 metres"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.8.2"
+  },
+  {
+   "exam": 12,
+   "n": 1,
+   "topic": "9.2",
+   "text": "A person with 20/40 vision has",
+   "opts": [
+    "better eyesight than a person with 20/20 vision",
+    "worse eyesight as a person with 20/20 vision",
+    "the same eyesight as a person with 20/20 vision"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.6.3"
+  },
+  {
+   "exam": 12,
+   "n": 2,
+   "topic": "9.3",
+   "text": "A person with low self-esteem is",
+   "opts": [
+    "more likely to conform to peer pressure",
+    "less likely to conform to peer pressure",
+    "Conformity to peer pressure is not affected by level of self-esteem"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.4.4.4"
+  },
+  {
+   "exam": 12,
+   "n": 3,
+   "topic": "9.2",
+   "text": "Long term memory capacity is usually",
+   "opts": [
+    "4 - 8 years",
+    "12 months",
+    "unlimited"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.7"
+  },
+  {
+   "exam": 12,
+   "n": 6,
+   "topic": "9.4",
+   "text": "The only permitted stimulant is",
+   "opts": [
+    "caffeine",
+    "bromine",
+    "amphetamine"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.4.3 and AWN 47 App. Para.(v)"
+  },
+  {
+   "exam": 12,
+   "n": 7,
+   "topic": "9.1",
+   "text": "The incident where a 737 lost oil from both engines is a direct result of",
+   "opts": [
+    "engine vibration",
+    "human factors",
+    "human error"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 716 Ch.5 Para.1.1 and App.F Para.1.7"
+  },
+  {
+   "exam": 12,
+   "n": 8,
+   "topic": "9.3",
+   "text": "Motivation is",
+   "opts": [
+    "the thing that drives someone to do something",
+    "a reward or punishment designed to reduce errors",
+    "a reward or punishment designed to increase work rate"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.3"
+  },
+  {
+   "exam": 12,
+   "n": 9,
+   "topic": "9.8",
+   "text": "On a task that is complex, an engineer uses his own procedures due to pressure. This is legally termed",
+   "opts": [
+    "violation",
+    "initiative",
+    "modification"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.2.4 and Para.1.4.5"
+  },
+  {
+   "exam": 12,
+   "n": 10,
+   "topic": "9.4",
+   "text": "Large amounts of caffeine can",
+   "opts": [
+    "cause anxiety, headaches and stress",
+    "improve alertness and increase awareness",
+    "reduce anxiety and stress"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.4.3"
+  },
+  {
+   "exam": 13,
+   "n": 1,
+   "topic": "9.4",
+   "text": "The symptoms of stress are",
+   "opts": [
+    "indications of improved work performance",
+    "violence, sickness, absence from work, drug and alcohol abuse",
+    "irritability, forgetfulness, sickness, absence from work, drug and alcohol abuse"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47 and CAP 715 Ch.4 Para.2.3.4"
+  },
+  {
+   "exam": 13,
+   "n": 2,
+   "topic": "9.4",
+   "text": "Sleeping tablets can",
+   "opts": [
+    "help REM sleep and realign circadian rhythms",
+    "slow reaction time and dull the senses",
+    "increase alertness after waking the following morning"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.4.3"
+  },
+  {
+   "exam": 13,
+   "n": 3,
+   "topic": "9.3",
+   "text": "Peer pressure is",
+   "opts": [
+    "typified by the expression \"the way we do it around here\"",
+    "the perceived pressure to carry out a task in the same way your colleagues would",
+    "the perceived pressure to conform to what you believe your colleagues expect of you."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.3 Para.4.1"
+  },
+  {
+   "exam": 13,
+   "n": 4,
+   "topic": "9.5",
+   "text": "Studies have shown that working outside in a temperature of 55°F will have what effect on hand dexterity?",
+   "opts": [
+    "None",
+    "Very slight",
+    "Around 50%"
+   ],
+   "answer": 2,
+   "explain": "Daanen H. Deterioration of manual performance in cold and windy climates. AGARD Conference Proceedings 540 'The support of air operations under extreme hot and cold weather conditions' 1993 May. Nato; 1993. p. 1-10"
+  },
+  {
+   "exam": 13,
+   "n": 5,
+   "topic": "9.5",
+   "text": "When working with bright lights consideration should be given to",
+   "opts": [
+    "glare",
+    "shadows",
+    "blurred image"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.5 Para.3.4"
+  },
+  {
+   "exam": 13,
+   "n": 6,
+   "topic": "9.6",
+   "text": "Visual inspection by an 'experienced' maintenance engineer is",
+   "opts": [
+    "knowledge and rule base behaviour",
+    "skill and knowledge based behaviour",
+    "skill and rule based behaviour"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.5.1 and Ch.6 Para.3.4"
+  },
+  {
+   "exam": 13,
+   "n": 7,
+   "topic": "9.4",
+   "text": "Information for certifying staff when medically unfit is found in",
+   "opts": [
+    "ANO",
+    "AWN 3",
+    "AWN 47"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47"
+  },
+  {
+   "exam": 13,
+   "n": 8,
+   "topic": "9.2",
+   "text": "The eyesight of an engineer is the responsibility of",
+   "opts": [
+    "the optician",
+    "the engineer",
+    "the Quality Manager"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.12.4"
+  },
+  {
+   "exam": 13,
+   "n": 9,
+   "topic": "9.4",
+   "text": "What effect would the consumption of 3 - 5 units of alcohol?",
+   "opts": [
+    "Loss of quality of sleep",
+    "Low REM sleep",
+    "A drop in body temperature"
+   ],
+   "answer": 0,
+   "explain": "Alcohol produces a loss of quality sleep."
+  },
+  {
+   "exam": 13,
+   "n": 10,
+   "topic": "9.7",
+   "text": "The best type of handover is",
+   "opts": [
+    "the use of handover logs and a brief by the shift supervisor",
+    "when each individual gets a personal handover of the job",
+    "when written instructions are given by the engineer finishing his shift to the engineer just beginning a shift."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 716 Ch.9 Para.1.4 and App.M Para.4 and AWN 3 Para.1.4"
+  },
+  {
+   "exam": 14,
+   "n": 1,
+   "topic": "9.4",
+   "text": "Long shift work",
+   "opts": [
+    "decreases the ability to recognize defects",
+    "increases the ability to recognize defects",
+    "has no effect on the ability to recognize defects"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 716 App.1 Para 1.5"
+  },
+  {
+   "exam": 14,
+   "n": 2,
+   "topic": "9.3",
+   "text": "A good team is one where every member has",
+   "opts": [
+    "an opinion",
+    "an input",
+    "a job"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.3 Para.6.1.1"
+  },
+  {
+   "exam": 14,
+   "n": 3,
+   "topic": "9.2",
+   "text": "The memory can be aided by",
+   "opts": [
+    "memory checking",
+    "mind logging",
+    "a checklist"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.6 Para.4.5 ('appropriate quidance material'"
+  },
+  {
+   "exam": 14,
+   "n": 4,
+   "topic": "9.2",
+   "text": "In AWN 47 what is the recommended hearing test?",
+   "opts": [
+    "The ability to hear an average conversation voice at a distance of 10 feet",
+    "The ability to hear a certain noise at 8 feet",
+    "The ability to hear an average conversation voice at a distance of 6 feet"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47 Par.3.5"
+  },
+  {
+   "exam": 14,
+   "n": 5,
+   "topic": "9.7",
+   "text": "The most effective form of communication is",
+   "opts": [
+    "written communication",
+    "explicit communication",
+    "verbal communication"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.M Para.3.5.1 a)"
+  },
+  {
+   "exam": 14,
+   "n": 6,
+   "topic": "9.4",
+   "text": "Circadian Rhythms control",
+   "opts": [
+    "urine output",
+    "body temperature",
+    "sleeping patterns"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.2.1"
+  },
+  {
+   "exam": 14,
+   "n": 7,
+   "topic": "9.4",
+   "text": "Cycles of sleep repeat",
+   "opts": [
+    "approximately each 4 hours",
+    "approximately each 90 minutes",
+    "approximately 20 minutes"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.1.4"
+  },
+  {
+   "exam": 14,
+   "n": 8,
+   "topic": "9.2",
+   "text": "Iconic memory",
+   "opts": [
+    "stores visual information and lasts up to 1/2 second",
+    "stores sounds and lasts up to 2 seconds",
+    "stores visual information and lasts up to 2 seconds"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.2"
+  },
+  {
+   "exam": 14,
+   "n": 9,
+   "topic": "9.2",
+   "text": "The first stage in information processing is",
+   "opts": [
+    "perception",
+    "memorizing",
+    "decision"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.3.8"
+  },
+  {
+   "exam": 14,
+   "n": 10,
+   "topic": "9.2",
+   "text": "Information, if not rehearsed is lost in",
+   "opts": [
+    "10 - 20 seconds",
+    "1 minute",
+    "30 - 40 seconds"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.5"
+  },
+  {
+   "exam": 15,
+   "n": 1,
+   "topic": "9.2",
+   "text": "In AWN 47, what is the standard hearing test?",
+   "opts": [
+    "The ability to hear a conversation in a quiet room at 2 metres",
+    "The ability to hear a conversation in a quiet room at 10 metres",
+    "The ability to hear a conversation in a noisy room at 2 metres"
+   ],
+   "answer": 0,
+   "explain": "Reference: AWN 47 Para.35"
+  },
+  {
+   "exam": 15,
+   "n": 2,
+   "topic": "9.5",
+   "text": "Which of the following is true?",
+   "opts": [
+    "Noise does not affect a person's standard of work",
+    "Noise does affect the standard of work with certain people",
+    "Noise affects the standard of work proportionately with the level of the noise"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.6.2 and CAP 716 App.K Para.5,2"
+  },
+  {
+   "exam": 15,
+   "n": 3,
+   "topic": "9.4",
+   "text": "AWN 47 states that the engineer",
+   "opts": [
+    "is responsible for the work he has signed for",
+    "is responsible for health and safety",
+    "does not report for work if unfit"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47"
+  },
+  {
+   "exam": 15,
+   "n": 4,
+   "topic": "9.2",
+   "text": "Information in the short term memory not rehearsed will be lost is",
+   "opts": [
+    "1 - 3 months",
+    "2 - 3 weeks",
+    "10 - 20 seconds"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.5"
+  },
+  {
+   "exam": 15,
+   "n": 5,
+   "topic": "9.5",
+   "text": "The effect on an engineer of environmental noise is",
+   "opts": [
+    "it improves concentration and quality of work",
+    "it decreases concentration and quality of work",
+    "it has no affect on concentration of quality of work"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.K Para.5"
+  },
+  {
+   "exam": 15,
+   "n": 6,
+   "topic": "9.1",
+   "text": "If a 737 had both engines serviced and lost oil from both engines in flight, this",
+   "opts": [
+    "can be considered an acceptable probability",
+    "can be expected to happen statistically due to the number of aircraft in service",
+    "would be a direct result of human error"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 716 App.F Para 1.7"
+  },
+  {
+   "exam": 15,
+   "n": 7,
+   "topic": "9.5",
+   "text": "Excess noise in a working environment can",
+   "opts": [
+    "not affect performance",
+    "lower resistance to other stresses",
+    "raise resistance to other stresses"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.K Para 5.5"
+  },
+  {
+   "exam": 15,
+   "n": 8,
+   "topic": "9.9",
+   "text": "What do you do when someone is hypothermic?",
+   "opts": [
+    "Warm them up",
+    "Give them a drink because of dehydration",
+    "Feed them sweet things because of their diabetes"
+   ],
+   "answer": 0,
+   "explain": "Hypothermia is dangerously low body temperature"
+  },
+  {
+   "exam": 15,
+   "n": 9,
+   "topic": "9.3",
+   "text": "An effective group work is when",
+   "opts": [
+    "everyone discusses ideas and opinions",
+    "everyone has a job to do",
+    "everyone contributes in some way"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.3 Para 6.1.1"
+  },
+  {
+   "exam": 15,
+   "n": 10,
+   "topic": "9.4",
+   "text": "A stimulant allowed to be taken without a doctor's prescription is",
+   "opts": [
+    "bromine",
+    "caffeine",
+    "antihistamine"
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47 App. Para (v) and CAP 715 Ch.4 Para.6.4.3"
+  },
+  {
+   "exam": 16,
+   "n": 1,
+   "topic": "9.4",
+   "text": "The conditions laid down in AWN 47 are applicable to aircraft engineers",
+   "opts": [
+    "who sign for work completed",
+    "for their safety at work",
+    "when under the influence of drink or drugs"
+   ],
+   "answer": 2,
+   "explain": "Reference: AWN 47 Paras 2.1 and 2.2"
+  },
+  {
+   "exam": 16,
+   "n": 2,
+   "topic": "9.3",
+   "text": "Which of the following defines a peer pressure situation?",
+   "opts": [
+    "Your girlfriend telling you to go out with her",
+    "Your supervising manager pressuring you to complete the current task on time",
+    "Your colleagues pressuring you to work faster so they can go home"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.3 Para.4"
+  },
+  {
+   "exam": 16,
+   "n": 3,
+   "topic": "9.5",
+   "text": "If the temperature is - 15°C and you are working on the line, you should",
+   "opts": [
+    "stop all maintenance until the weather improves",
+    "carry on regardless of the weather to keep the aircraft flying",
+    "rotate engineers regularly and have a supervisor keep an eye on them"
+   ],
+   "answer": 0,
+   "explain": "Reference: JAR 145 AMC 145.25(c) and CP 715 Ch.5 Para.4.4"
+  },
+  {
+   "exam": 16,
+   "n": 4,
+   "topic": "9.2",
+   "text": "What is the CAA standard for vision?",
+   "opts": [
+    "Acceptable uncorrected vision",
+    "Acceptable corrected vision",
+    "18/20 vision"
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47 Para.3.4"
+  },
+  {
+   "exam": 16,
+   "n": 5,
+   "topic": "9.8",
+   "text": "Trouble shooting is",
+   "opts": [
+    "rule based",
+    "skill based",
+    "knowledge based"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.5"
+  },
+  {
+   "exam": 16,
+   "n": 6,
+   "topic": "9.8",
+   "text": "A violation is",
+   "opts": [
+    "a deliberate departure from the rules",
+    "an unintentional error",
+    "an intentional act of sabotage"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4.5"
+  },
+  {
+   "exam": 16,
+   "n": 7,
+   "topic": "9.8",
+   "text": "A mistake is",
+   "opts": [
+    "a deliberate departure from the rules",
+    "an unintentional error",
+    "an intentional act of sabotage"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4.3"
+  },
+  {
+   "exam": 16,
+   "n": 8,
+   "topic": "9.4",
+   "text": "Consumption of 3 - 4 units of alcohol before sleep can",
+   "opts": [
+    "lower the body temperature",
+    "decrease the quality of sleep",
+    "increase REM sleep"
+   ],
+   "answer": 1,
+   "explain": "Alcohol has no beneficial qualities (as far as work and sleep is concerned anyway)."
+  },
+  {
+   "exam": 16,
+   "n": 9,
+   "topic": "9.4",
+   "text": "The cycles of body temperature, sleep requirement and alertness are called",
+   "opts": [
+    "earth cycles",
+    "ecto - meridian cycles",
+    "circadian rhythms"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.2"
+  },
+  {
+   "exam": 16,
+   "n": 10,
+   "topic": "9.5",
+   "text": "Studies have shown that working outside in a temperature of 55°F will have what effect on hand dexterity?",
+   "opts": [
+    "None",
+    "Very slight reduction",
+    "Around 50% reduction"
+   ],
+   "answer": 2,
+   "explain": "So studies have shown - but you won't find it in either CAP 715 or 716"
+  },
+  {
+   "exam": 17,
+   "n": 1,
+   "topic": "9.1",
+   "text": "The percentage of accidents attributable to aircraft maintenance and inspection causes is",
+   "opts": [
+    "significant and rising",
+    "now less significant due to more advanced maintenance practices",
+    "now less significant due to the introduction of more sophisticated aircraft"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 718 Ch.1 Para.1 and 4. CAP 716 App.G Para.1.3.1."
+  },
+  {
+   "exam": 17,
+   "n": 2,
+   "topic": "9.1",
+   "text": "Whilst working on an aircraft a spanner placed on the wing surface is kicked off and subsequently falls into an open engine cowl, breaking off a sensor connector. This is an example of",
+   "opts": [
+    "a skill based error",
+    "a punishable occurrence",
+    "Murphy's law"
+   ],
+   "answer": 2,
+   "explain": "'Murphy's Law' is defined as 'If it can happen it will happen'. However, a Skill based error are errors associated with 'intrinsic variability of force, space or time coordination' (Human Error, James Reason pg.43)."
+  },
+  {
+   "exam": 17,
+   "n": 3,
+   "topic": "9.2",
+   "text": "In the human eye most of the refraction required to bring an image into focus on the retina is accomplished by the",
+   "opts": [
+    "cornea",
+    "iris",
+    "lens"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.2"
+  },
+  {
+   "exam": 17,
+   "n": 4,
+   "topic": "9.2",
+   "text": "The average capacity of the working memory is about",
+   "opts": [
+    "4 chunks of information",
+    "12 chunks of information",
+    "7 chunks of information"
+   ],
+   "answer": 2,
+   "explain": "CAP 715 Ch.2 Para.4.5.5 Short term memory (aka working memory) is also known as the 7 +/-2 memory"
+  },
+  {
+   "exam": 17,
+   "n": 5,
+   "topic": "9.6",
+   "text": "Itemized checklists should be dealt with",
+   "opts": [
+    "as memorized",
+    "item by item, in order, to cover every step diligently",
+    "in any order, provided all steps are completed"
+   ],
+   "answer": 1,
+   "explain": "Closest reference found to this is CAP 715 Ch.6 Para.4.5"
+  },
+  {
+   "exam": 17,
+   "n": 6,
+   "topic": "9.3",
+   "text": "Successful working teams have the following attributes:-",
+   "opts": [
+    "Members participate in team activities but retain their own individual requirements",
+    "All the team members work in isolation and therefore provide highly individual solutions to the same problems",
+    "All the members participate in team activities and discussions"
+   ],
+   "answer": 0,
+   "explain": "Closest reference found to this is CAP 715 Ch.3 Para.6"
+  },
+  {
+   "exam": 17,
+   "n": 7,
+   "topic": "9.3",
+   "text": "Good aircraft maintenance supervisory judgment is usually based upon",
+   "opts": [
+    "knowledge and experience and reference to course notes",
+    "the evidence available and forceful management ability",
+    "knowledge and experience and reference to approved data"
+   ],
+   "answer": 2,
+   "explain": "Closest reference found to this is CAP 715 Ch.6 Para.4.5"
+  },
+  {
+   "exam": 17,
+   "n": 8,
+   "topic": "9.4",
+   "text": "The intake of caffeine in moderate quantities can result in",
+   "opts": [
+    "lack of sleep and subsequent disruption to the circadian rhythms",
+    "a temporary increase in the ability to sustain vigilance and increased alertness",
+    "anxiety, headaches and negative mood states"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.4.3 ('Pep' pills)."
+  },
+  {
+   "exam": 17,
+   "n": 9,
+   "topic": "9.5",
+   "text": "Cold stress can be influenced by",
+   "opts": [
+    "the wind chill factor",
+    "insufficient vitamins in the diet",
+    "a drop in body temperature"
+   ],
+   "answer": 0,
+   "explain": "Contributory factors of cold stress are temperature, wind speed and wetness."
+  },
+  {
+   "exam": 17,
+   "n": 10,
+   "topic": "9.4",
+   "text": "Working excessively long shifts during unsociable hours can lead to",
+   "opts": [
+    "decreased ability to detect defects during aircraft maintenance",
+    "increased ability to detect defects during aircraft maintenance",
+    "an increased immunity to stress"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.5.4"
+  },
+  {
+   "exam": 18,
+   "n": 1,
+   "topic": "9.7",
+   "text": "To establish a reliable means of communication between teams",
+   "opts": [
+    "a detailed written handover is the most effective method",
+    "change-over logs and verbal communication are essential",
+    "detailed verbal communication is the most effective method"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 Ch.9 Para.1.4"
+  },
+  {
+   "exam": 18,
+   "n": 2,
+   "topic": "9.4",
+   "text": "In theory, human error is most likely to occur",
+   "opts": [
+    "when the body temperature is stable",
+    "during very hot weather",
+    "when the body temperature is at its lowest"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.5.2.3"
+  },
+  {
+   "exam": 18,
+   "n": 3,
+   "topic": "9.1",
+   "text": "What happened to contribute towards the incident in 1995 where a Boeing 737 lost oil pressure and had to divert?",
+   "opts": [
+    "The boroscope inspection had been inadequate",
+    "The HP rotor drive covers of both engines had not been refitted after a boroscope inspection",
+    "Both warning indications were faulty, due to crossed connections"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.6 App.F Para.1.7 or CAP715. Ch.1 Para. 2.6.1"
+  },
+  {
+   "exam": 18,
+   "n": 4,
+   "topic": "9.1",
+   "text": "What is the most common cause of in-flight engine shutdown?",
+   "opts": [
+    "Foreign object damage",
+    "Improper fault isolation, inspection or test",
+    "Incomplete installation"
+   ],
+   "answer": 2,
+   "explain": "In a Boeing study of 276 inflight shutdowns, 94% of were due to incomplete, improper instalation, damage on instalation, equipment not installed - FOD was a contributing factor."
+  },
+  {
+   "exam": 18,
+   "n": 5,
+   "topic": "9.3",
+   "text": "Organizational culture (whether good or bad) is best described as",
+   "opts": [
+    "\"the way we do things around here\"",
+    "written procedures",
+    "team resource management"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.1.2"
+  },
+  {
+   "exam": 18,
+   "n": 6,
+   "topic": "9.6",
+   "text": "The main disadvantage of carrying out critical inspections under very bright artificial light is",
+   "opts": [
+    "shadows",
+    "glare",
+    "filtered light"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.5 Para.3.4"
+  },
+  {
+   "exam": 18,
+   "n": 7,
+   "topic": "9.4",
+   "text": "An individual suffering from stress when confronted with a task within his capability is likely to think the task is",
+   "opts": [
+    "too demanding",
+    "someone else's responsibility",
+    "not demanding enough"
+   ],
+   "answer": 1,
+   "explain": "CAP 715 Ch.4 Para.2.6 One defence strategy of a person under stress is to avoid additional stressors, by (for example) shifting responsibility."
+  },
+  {
+   "exam": 18,
+   "n": 9,
+   "topic": "9.8",
+   "text": "An experienced engineer fits the wrong seal during a routine component change, this is",
+   "opts": [
+    "skill based",
+    "knowledge based",
+    "rule based"
+   ],
+   "answer": 2,
+   "explain": "Using the IPC is a rule based behaviour."
+  },
+  {
+   "exam": 18,
+   "n": 10,
+   "topic": "9.8",
+   "text": "An engineer is working on a wing and kicks a spanner off into an engine cowl and breaks a sensor, this is",
+   "opts": [
+    "skill based error",
+    "knowledge based error",
+    "rule based error"
+   ],
+   "answer": 0,
+   "explain": "A skill based error (slip) is an error in force, space or time coordination (Reason, Human Error pg 43)."
+  },
+  {
+   "exam": 19,
+   "n": 1,
+   "topic": "9.4",
+   "text": "AWN 47 does not mention",
+   "opts": [
+    "sudafed",
+    "pep's",
+    "melatonin"
+   ],
+   "answer": 2,
+   "explain": "Melatonin is mentioned in CAP 715, Ch.4 Para.6.4.4 (even though the section is a transcript from AWN47)."
+  },
+  {
+   "exam": 19,
+   "n": 2,
+   "topic": "9.1",
+   "text": "The incident in 1995 where a Boeing 737 lost oil pressure and had to divert was",
+   "opts": [
+    "a typical human factors related error",
+    "to be expected due to the number of flights each day",
+    "due to Murphy's law"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 716 App.F Para.1.7"
+  },
+  {
+   "exam": 19,
+   "n": 3,
+   "topic": "9.4",
+   "text": "3 - 4 units of alcohol taken before sleep reduces",
+   "opts": [
+    "quality of sleep",
+    "quantity of sleep",
+    "both"
+   ],
+   "answer": 2,
+   "explain": "See separate download 'Alcohol and Sleep'."
+  },
+  {
+   "exam": 19,
+   "n": 4,
+   "topic": "9.2",
+   "text": "The retina is situated",
+   "opts": [
+    "in front of the cornea",
+    "behind the cornea with the lens",
+    "at the back of the eye with the optic nerve"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.1"
+  },
+  {
+   "exam": 19,
+   "n": 5,
+   "topic": "9.7",
+   "text": "An effective shift handover will comprise of",
+   "opts": [
+    "the outgoing and incoming personnel individually handing over ongoing tasks",
+    "the shift supervisor informing personnel of all ongoing work",
+    "handing over ongoing tasks in a designated area"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 716 App.M Para 3.7.4 & CAP715 Ch.7 Para.1.5.2"
+  },
+  {
+   "exam": 19,
+   "n": 6,
+   "topic": "9.4",
+   "text": "Which is important in sleep?",
+   "opts": [
+    "Quality",
+    "Quantity",
+    "Both"
+   ],
+   "answer": 2,
+   "explain": "See separate download 'Alcohol and Sleep'."
+  },
+  {
+   "exam": 19,
+   "n": 7,
+   "topic": "9.8",
+   "text": "The difference between a mistake and a violation is",
+   "opts": [
+    "a mistake is less serious than a violation",
+    "a violation is not deliberate",
+    "a mistake is unintentional and a violation is deliberate"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4"
+  },
+  {
+   "exam": 19,
+   "n": 8,
+   "topic": "9.5",
+   "text": "Stressors in the environment of noise and heat will cause",
+   "opts": [
+    "a total loss of attention",
+    "a loss of attention and a distraction",
+    "no loss of attention"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.5"
+  },
+  {
+   "exam": 19,
+   "n": 9,
+   "topic": "9.4",
+   "text": "When going from day shift to night shift, efficiency",
+   "opts": [
+    "stays the same",
+    "will drop off in the first four weeks",
+    "will drop off after the first four weeks"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.I"
+  },
+  {
+   "exam": 19,
+   "n": 10,
+   "topic": "9.8",
+   "text": "An engineer finds his own method of doing a repetitive job.",
+   "opts": [
+    "He should be commended for his resourcefulness",
+    "He should hand it on to his junior colleagues",
+    "He is in regular violation"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.4"
+  },
+  {
+   "exam": 20,
+   "n": 1,
+   "topic": "9.4",
+   "text": "When working on aircraft, the consumption of alcohol",
+   "opts": [
+    "a certain amount is permissible",
+    "is permissible providing the drink driving limit is not exceeded",
+    "you cannot work on aircraft even 8 hours after consuming large quantities of alcohol"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.2 (1/2 drink-drive limit) and Para.6.3.3"
+  },
+  {
+   "exam": 20,
+   "n": 2,
+   "topic": "9.8",
+   "text": "An experienced engineer is fitting a valve. A required seal is not fitted. What type of error is this?",
+   "opts": [
+    "Rule based",
+    "Skill based",
+    "Knowledge based"
+   ],
+   "answer": 0,
+   "explain": "This is a rule based error. In Rule Base errors are typically associated with misclassification of situations leading to the application of the wrong rule or with the incorrect recall of procedures. (Reason, Human Error pg 43)"
+  },
+  {
+   "exam": 20,
+   "n": 3,
+   "topic": "9.1",
+   "text": "Most engineering related incidents are due to",
+   "opts": [
+    "dirty electrical connections",
+    "incorrect installations",
+    "worn parts"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.1 Para.2"
+  },
+  {
+   "exam": 20,
+   "n": 4,
+   "topic": "9.7",
+   "text": "What is the most important means of communication in aircraft maintenance engineering?",
+   "opts": [
+    "Written",
+    "Implicit",
+    "Verbal"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 716 App.M Para.1.3 & 1.4"
+  },
+  {
+   "exam": 20,
+   "n": 5,
+   "topic": "9.4",
+   "text": "Drinking 3 - 4 units of alcohol before sleeping results in",
+   "opts": [
+    "a drop in body temperature",
+    "loss of quality sleep",
+    "loss of non-REM sleep"
+   ],
+   "answer": 1,
+   "explain": "See separate download 'Alcohol and Sleep'."
+  },
+  {
+   "exam": 20,
+   "n": 6,
+   "topic": "9.5",
+   "text": "Environmental stresses in an extreme high temperature and noisy environment causes",
+   "opts": [
+    "no loss of attention or distraction",
+    "total loss of attention",
+    "attention to be disturbed and distributed"
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.5"
+  },
+  {
+   "exam": 20,
+   "n": 7,
+   "topic": "9.9",
+   "text": "In an organization which practices human factors there is",
+   "opts": [
+    "a no blame culture",
+    "no blame unless there is a deliberate violation",
+    "punishment for all violations"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.E"
+  },
+  {
+   "exam": 20,
+   "n": 8,
+   "topic": "9.4",
+   "text": "What effect does alcohol have on sleep?",
+   "opts": [
+    "Decreases quantity of sleep",
+    "Decreases quality of sleep",
+    "Both"
+   ],
+   "answer": 2,
+   "explain": "See separate download 'Alcohol and Sleep'."
+  },
+  {
+   "exam": 20,
+   "n": 9,
+   "topic": "9.7",
+   "text": "The most effective form of communication is",
+   "opts": [
+    "written communication",
+    "implicit communication",
+    "verbal communication"
+   ],
+   "answer": 2,
+   "explain": "Interrogation and confirmation can be used in verbal communication to ensure that the receiver has understood. 'Implicit communication' is implied (non-verbal) communication and is open to interpretation and errors.."
+  },
+  {
+   "exam": 20,
+   "n": 10,
+   "topic": "9.8",
+   "text": "The hub of the SHEL model of human factors is",
+   "opts": [
+    "liveware",
+    "hardware",
+    "enviroment"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.1 Para. 1.5"
+  },
+  {
+   "exam": 21,
+   "n": 1,
+   "topic": "9.2",
+   "text": "Motor programme refers to",
+   "opts": [
+    "a task that has been carried out so many times that it becomes automatic",
+    "motivational computer software",
+    "a task that becomes programmed into short term memory"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.6"
+  },
+  {
+   "exam": 21,
+   "n": 2,
+   "topic": "9.2",
+   "text": "Memory which can be influenced by a persons expections of what should have happened is",
+   "opts": [
+    "episodic",
+    "semantic",
+    "echoic"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.8. Page"
+  },
+  {
+   "exam": 21,
+   "n": 3,
+   "topic": "9.6",
+   "text": "Little black books are",
+   "opts": [
+    "not to be used as information stored may be out of date",
+    "a good time saving device for an engineer",
+    "ok as long as the information stored is from an approved source"
+   ],
+   "answer": 0,
+   "explain": ""
+  },
+  {
+   "exam": 21,
+   "n": 4,
+   "topic": "9.3",
+   "text": "A person can be said to be motivated if",
+   "opts": [
+    "they are taking action to achieve something",
+    "they cut corners to get the job done quickly",
+    "they are on a productivity bonus"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.3"
+  },
+  {
+   "exam": 21,
+   "n": 5,
+   "topic": "9.3",
+   "text": "Group polarisation can result in",
+   "opts": [
+    "a group making a more cautious or extreme decision",
+    "a group making a better decision than the individual",
+    "members of the group not talking to one another"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.3 Para.2.5.5"
+  },
+  {
+   "exam": 21,
+   "n": 6,
+   "topic": "9.2",
+   "text": "Narrowing of attention occurs in states of",
+   "opts": [
+    "low arousal",
+    "high arousal",
+    "optimum arousal"
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 Para.4.3.2"
+  },
+  {
+   "exam": 21,
+   "n": 7,
+   "topic": "9.6",
+   "text": "If you are given a task that you are unsure of you should",
+   "opts": [
+    "ask someone thats done it before",
+    "consult the appropriate approved data",
+    "consult type course notes"
+   ],
+   "answer": 1,
+   "explain": ""
+  },
+  {
+   "exam": 21,
+   "n": 8,
+   "topic": "9.6",
+   "text": "A type 1 visual inspection error occurs when",
+   "opts": [
+    "a good item is incorrectly identified as faulty",
+    "a faulty item is missed",
+    "a duplicate inspection is not carried out"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.2.6"
+  },
+  {
+   "exam": 21,
+   "n": 9,
+   "topic": "9.2",
+   "text": "Hypoxia can",
+   "opts": [
+    "impair the sensitivity of the rods and hence have a detrimental effect on eyesight",
+    "improve the night vision of the cones of the eyes",
+    "cause a person to slip into a coma if they are not quickly warmed up again"
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.4.3 'Pep' pills and AWN 47"
+  },
+
+  {
+   "exam": 501,
+   "n": 1,
+   "topic": "9.1",
+   "text": "Which of the following environments is best suited to aircraft maintenance?.",
+   "opts": [
+    "Working outside, at night, in the rain.",
+    "Working inside in a well lit, comfortable hangar.",
+    "Working outside, in the direct midday sun."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 2,
+   "topic": "9.5",
+   "text": "Intense or loud noise may lead to.",
+   "opts": [
+    "no effects.",
+    "deafness.",
+    "fatigue."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.6.1. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 3,
+   "topic": "9.5",
+   "text": "Facility lighting in a hangar should be.",
+   "opts": [
+    "provided by fixed light units giving light to shadow ratio of 3:1.",
+    "portable so that individual tasks may be well lit.",
+    "no brighter than 10 lux."
+   ],
+   "answer": 0,
+   "explain": "CAP 716 Appendix L Para.2.2.3 (although no reference can be found for the 3 to 1 bit)",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 4,
+   "topic": "9.6",
+   "text": "When tasks are being designed, the maximum mass an engineer should lift is.",
+   "opts": [
+    "32 kg.",
+    "50 kg.",
+    "23 kg."
+   ],
+   "answer": 2,
+   "explain": "23 kg or 50 lbs",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 5,
+   "topic": "9.5",
+   "text": "Sensing and perception errors are most likely to result from.",
+   "opts": [
+    "poor lighting or noise.",
+    "distraction of other engineers.",
+    "lack of adequate training."
+   ],
+   "answer": 0,
+   "explain": "Sensing and perception are 2 stages in the Information Processing Model (CAP 715 Ch.2 Para.4.1) and affected by lighting and noise",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 6,
+   "topic": "9.6",
+   "text": "Task lighting in a hangar is mainly.",
+   "opts": [
+    "portable so that individual tasks may be well lit.",
+    "provided by fixed lighting.",
+    "provided by fluorescent tubes."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.5 Para.3.2 and 3.3",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 7,
+   "topic": "9.2",
+   "text": "When carrying out a visual inspection, an engineer is likely to make a parallax error when.",
+   "opts": [
+    "inspecting a component using a 5x or 10x magnifying glass.",
+    "using precision measuring instruments such as a vernier gauge or AVO meter.",
+    "Nothing."
+   ],
+   "answer": 1,
+   "explain": "Parallax = 'The apparent displacement of an object as seen. from two different points that are not on a line with the object'",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 8,
+   "topic": "9.8",
+   "text": "Which type of human error is easiest to correct?.",
+   "opts": [
+    "Variable error.",
+    "Reversible error.",
+    "Constant error."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.2.1",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 9,
+   "topic": "9.8",
+   "text": "Troubleshooting is.",
+   "opts": [
+    "rule based.",
+    "skill based.",
+    "knowledge based."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.5",
+   "source": "bank 2"
+  },
+  {
+   "exam": 501,
+   "n": 10,
+   "topic": "9.1",
+   "text": "Whilst working on an aircraft a spanner placed on the wing surface is kicked off and subsequently falls into an open engine cowl, breaking off a sensor connector. This is an example of",
+   "opts": [
+    "Murphy's law.",
+    "a punishable occurrence.",
+    "a skill based error."
+   ],
+   "answer": 0,
+   "explain": "A Skill based error are errors associated with 'intrinsic variability of force, space or time coordination' (Human Error, James Reason pg.43)",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 11,
+   "topic": "9.8",
+   "text": "What is a latent failure?.",
+   "opts": [
+    "Receiving bad instruction from a manager who is out of touch with maintenance.",
+    "A failure which could not have been predicted.",
+    "A mistake that has already been made, but has not yet caused an accident."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.8 Para.1.6.2",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 12,
+   "topic": "9.8",
+   "text": "What happens when you break the 'chain of error'?.",
+   "opts": [
+    "Pilot submits report within 72 hours.",
+    "Accident does not happen.",
+    "Accident happens."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.1 Para.2.7.2",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 13,
+   "topic": "9.8",
+   "text": "An engineer who has developed his or her own method of performing a complex task.",
+   "opts": [
+    "is performing a rule based behaviour.",
+    "should be commended for his/her resourcefulness.",
+    "is violating on a regular basis."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.8 Para.2.4.2",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 14,
+   "topic": "9.8",
+   "text": "Engineers often work on raised platforms, ladders etc. What dangers can this contribute to?.",
+   "opts": [
+    "Staging may be made of wood.",
+    "Ladder may slip and man falls.",
+    "Two workers may be carrying out maintenance on the same lift."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 Ch.5 Para.5.1",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 15,
+   "topic": "9.9",
+   "text": "Risk assessment and management is.",
+   "opts": [
+    "the investigation of risks and totally removing them and the monitoring of new work practices.",
+    "reduction of risks to a tolerable standard and monitoring the situation.",
+    "choosing a cheaper supplier or manufacturer for parts."
+   ],
+   "answer": 1,
+   "explain": "Reference: NIL. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 16,
+   "topic": "9.9",
+   "text": "When carrying out a risk assessment.",
+   "opts": [
+    "Nothing.",
+    "a hard hat should be worn.",
+    "it is necessary to identify where equipment/procedures might fail."
+   ],
+   "answer": 2,
+   "explain": "NIL.",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 17,
+   "topic": "9.6",
+   "text": "Who is most likely to deviate from standard procedure?.",
+   "opts": [
+    "Over confident, young man.",
+    "Young, inexperienced man.",
+    "Old tired man."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 716 App.R Para.1.2. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 18,
+   "topic": "9.1",
+   "text": "The ideal behaviour of a professional aircraft engineer is.",
+   "opts": [
+    "goal directed rather than person directed.",
+    "both person and goal directed.",
+    "neither person or goal directed."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 19,
+   "topic": "9.4",
+   "text": "If a maintenance engineer has a cold or flu he should. 3 - 4 units per week. ",
+   "opts": [
+    "only absent himself from duty if his work contract includes sickness pay.",
+    "only absent himself from duty if there are no staff shortages at his workplace or within his work team.",
+    "absent himself from duty until fully recovered, regardless of other factors."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.1.5.5",
+   "source": "bank 2"
+  },
+  {
+   "exam": 502,
+   "n": 20,
+   "topic": "9.4",
+   "text": "The conditions laid down in AWN 47 are applicable to aircraft engineers.",
+   "opts": [
+    "for their safety at work.",
+    "when under the influence of drink or drugs.",
+    "who sign for work completed."
+   ],
+   "answer": 1,
+   "explain": "Reference: AWN 47 Paras 2.1 and 2.2",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 21,
+   "topic": "9.4",
+   "text": "important in sleep?.",
+   "opts": [
+    "Quantity.",
+    "Quality.",
+    "Both."
+   ],
+   "answer": 2,
+   "explain": "NIL. Which is",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 22,
+   "topic": "9.4",
+   "text": "You are taking prescribed drugs.",
+   "opts": [
+    "Work and don't care about other things.",
+    "Do not work.",
+    "Carry on working, as long as you know the primary and secondary side effects."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 Para.6.4. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 23,
+   "topic": "9.4",
+   "text": "After drinking alcohol, absorption is dependant on.",
+   "opts": [
+    "weight.",
+    "time.",
+    "age."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 716 App.R Para.1.1",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 24,
+   "topic": "9.9",
+   "text": "An engineer has a body mass index of 28. Thiswould normally be classed as.",
+   "opts": [
+    "underweight with no real risk of developing health problems.",
+    "overweight and at a risk of developing health problems.",
+    "a healthy weight with no real risk of developing healthproblems."
+   ],
+   "answer": 2,
+   "explain": "Good BMI is 17 - 22 (men). 28 is considerably overweight. See. http://nhlbisupport.com/bmi/bmicalc.htm",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 25,
+   "topic": "9.4",
+   "text": "If an average adult has consumed the equivalent of four units of alcohol, how long will it take for this level to drop to two units.",
+   "opts": [
+    "eight hours.",
+    "four hours.",
+    "two hours."
+   ],
+   "answer": 2,
+   "explain": "Reference: IAS Fact Sheet Pg.4",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 26,
+   "topic": "9.4",
+   "text": "How many stages of sleep are there?.",
+   "opts": [
+    "4.",
+    "5.",
+    "3."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 chapter 4 page 11",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 27,
+   "topic": "9.4",
+   "text": "REM sleep can also be referred to as.",
+   "opts": [
+    "paranormal sleep.",
+    "paradoxical sleep.",
+    "slow wave sleep."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 chapter 4 page 11",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 28,
+   "topic": "9.4",
+   "text": "Aircraft engineers can take common sense steps to maintain their fitness and health. These are known as.",
+   "opts": [
+    "positive self-improvement.",
+    "positive measures.",
+    "self-improvement measures."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 chapter 4 page 3 1.6 Positive Measures",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 29,
+   "topic": "9.4",
+   "text": "The amount of stress experienced with a particular task is dependent on.",
+   "opts": [
+    "the actual demand and actual ability.",
+    "the perceived demand and perceived ability.",
+    "the perceived demand and actual ability."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.4 para 2.3",
+   "source": "bank 2"
+  },
+  {
+   "exam": 503,
+   "n": 30,
+   "topic": "9.4",
+   "text": "Clinical insomnia can be caused by.",
+   "opts": [
+    "jet lag.",
+    "caffeine.",
+    "a change of environment."
+   ],
+   "answer": 1,
+   "explain": "",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 31,
+   "topic": "9.4",
+   "text": "The normal recovery for Circadian dysrhythmia is.",
+   "opts": [
+    "at a rate 1.5 hours a day.",
+    "at a rate 2.5 hours a day.",
+    "at a rate 2 hours a day."
+   ],
+   "answer": 0,
+   "explain": "http://en.wikipedia.org/wiki/Jet_Lag 1 day per time zone is quoted here Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 32,
+   "topic": "9.7",
+   "text": "What causes the most aircraft accidents?.",
+   "opts": [
+    "Communication.",
+    "Misunderstanding between ATC and pilot on approach.",
+    "Technical faults."
+   ],
+   "answer": 0,
+   "explain": "Deduced from CAP 715 Ch.1 Para.2.2 since 'inadequate cross check' is a communication problem",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 33,
+   "topic": "9.2",
+   "text": "Information in the long term memory.",
+   "opts": [
+    "is only available under hypnosis.",
+    "is easily lost.",
+    "is easily transferred to the short term memory."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.4.5.7 - 8",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 34,
+   "topic": "9.2",
+   "text": "How many things can be stored in the short term memory?.",
+   "opts": [
+    "9 - 15.",
+    "No limit.",
+    "0 - 5."
+   ],
+   "answer": 0,
+   "explain": "CAP 715 Ch.2 Para.4.5.5 7+/-2 makes 5 or 9, but b is considered correct due to memory enhancement techniques (grouping)",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 35,
+   "topic": "9.2",
+   "text": "In the eye, the cones are used mainly in.",
+   "opts": [
+    "bright light levels and they give poor colour vision.",
+    "low light levels and they give poor colour vision.",
+    "bright light to give fine detail."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.5.1",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 36,
+   "topic": "9.2",
+   "text": "A person suffering from presbyopia would normally.",
+   "opts": [
+    "have defective colour vision and not be allowed to carry out maintenance work on cable looms.",
+    "wear spectacles when reading or carrying out close detail work.",
+    "be short sighted and need to wear spectacles to see objects more than 30 cm away."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.2.7.4",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 37,
+   "topic": "9.5",
+   "text": "carried to the brain by the. Noise signals are",
+   "opts": [
+    "sensory nerve.",
+    "auditory nerve.",
+    "Eustachian nerve."
+   ],
+   "answer": 1,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.4",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 38,
+   "topic": "9.2",
+   "text": "Poking sharp objects into the ear should be avoided as it is likely to result in.",
+   "opts": [
+    "conductive hearing loss.",
+    "tinnitus ringing.",
+    "tympanic membrane perforation."
+   ],
+   "answer": 2,
+   "explain": "Tympanic membrane is the technical name for the ear drum",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 39,
+   "topic": "9.2",
+   "text": "Attention Getters are designed to.",
+   "opts": [
+    "to get the operators full attention.",
+    "to gain the operators attention whilst allowing them to continue with the task in hand.",
+    "to make the operator focus his/her attention fully on the task in hand."
+   ],
+   "answer": 0,
+   "explain": "Attention Getters are used in advertisements and posters etc to grab the operators full attention. Page",
+   "source": "bank 2"
+  },
+  {
+   "exam": 504,
+   "n": 40,
+   "topic": "9.2",
+   "text": "At what maximum frequency does the human ear hear?.",
+   "opts": [
+    "20 kHz.",
+    "16 kHz.",
+    "8 kHz."
+   ],
+   "answer": 0,
+   "explain": "Reference: CAP 715 Ch.2 Para.3.5.1",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 41,
+   "topic": "9.2",
+   "text": "Motor programmes.",
+   "opts": [
+    "require conscious thought to engage.",
+    "are behaviour subroutines.",
+    "are stored as working rules in long term memory."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.4 para 4.6",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 42,
+   "topic": "9.2",
+   "text": "The pupil of the eye grows smaller.",
+   "opts": [
+    "to focus the fovea.",
+    "in condition of reduced light.",
+    "in condition of increased light."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 para 2.3",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 43,
+   "topic": "9.1",
+   "text": "Conductive deafness can be caused by damage to the.",
+   "opts": [
+    "otoliths.",
+    "semi circular canals.",
+    "cochlea."
+   ],
+   "answer": 2,
+   "explain": "Nil. http://www.encyclopedia.com/html/sectio n/deafness_ConductiveDeafness.asp",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 44,
+   "topic": "9.2",
+   "text": "If a person is colour blind, which colours would be most difficult to see?.",
+   "opts": [
+    "Yellow and red.",
+    "Blue and red.",
+    "Red and green."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 para 2.11.2. Explanation. Nil. http://www.sirinet.net/~jgjohnso/respirat ory.html",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 45,
+   "topic": "9.1",
+   "text": "The most common cause of myopia is.",
+   "opts": [
+    "a shortened eyeball.",
+    "weak accommodation.",
+    "an elongated eyeball."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 para 2.7.2",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 46,
+   "topic": "9.2",
+   "text": "Myopia is _______ and a ______ lens is needed to correct it.",
+   "opts": [
+    "long sightedness and concave.",
+    "short sightedness and convex.",
+    "short sightedness and concave."
+   ],
+   "answer": 2,
+   "explain": "Reference: CAP 715 Ch.2 para 2.7.2",
+   "source": "bank 2"
+  },
+  {
+   "exam": 505,
+   "n": 47,
+   "topic": "9.2",
+   "text": "The Otoliths detect.",
+   "opts": [
+    "angular acceleration.",
+    "linear acceleration.",
+    "both angular and linear acceleration."
+   ],
+   "answer": 1,
+   "explain": "Nil. http://www.tchain.com/otoneurology/dis orders/bppv/otoliths.html#orientation",
+   "source": "bank 2"
+  }
+ ]
+}
