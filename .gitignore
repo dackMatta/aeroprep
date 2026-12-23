@@ -1,0 +1,17 @@
+# Aviation textbooks and reference materials
+references/
+data/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Credentials
+.env
+.env.*
+
+# Logs
+*.log
+
+conf/
