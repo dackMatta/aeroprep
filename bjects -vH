@@ -1,0 +1,41 @@
+[33m6ff0274[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Initial commit: AeroPrep exam-prep platform
+ .gitignore                 |   17 [32m+[m
+ README.md                  |   22 [32m+[m
+ aeroprep.db                |  Bin [31m1986560[m -> [32m0[m bytes
+ conf/app.conf              |    2 [32m+[m[31m-[m
+ controllers/controllers.go | 1153 [32m++++++++++++++++++++++++++++++++++++++++++++[m
+ controllers/security.go    |  507 [32m+++++++++++++++++++[m
+ controllers/syllabus.go    |  296 [32m++++++++++++[m
+ go.mod                     |   32 [32m++[m
+ go.sum                     |   76 [32m+++[m
+ main.go                    |   16 [32m+[m
+ models/models.go           |  328 [32m+++++++++++++[m
+ payments/mpesa.go          |   94 [32m++++[m
+ static/css/app.css         |  383 [32m+++++++++++++++[m
+ views/admin.tpl            |   10 [32m+[m
+ views/auth.tpl             |   10 [32m+[m
+ views/forgot.tpl           |    7 [32m+[m
+ views/home.tpl             |    9 [32m+[m
+ views/layout.tpl           |   14 [32m+[m
+ views/module.tpl           |   32 [32m++[m
+ views/privacy.tpl          |   20 [32m+[m
+ views/refunds.tpl          |   12 [32m+[m
+ views/reset.tpl            |    5 [32m+[m
+ views/terms.tpl            |   18 [32m+[m
+ views/test.tpl             |  126 [32m+++++[m
+ 24 files changed, 3188 insertions(+), 1 deletion(-)
+[33mc238a76[m Initial clean AeroPrep project
+ aeroprep.db   |   Bin [31m0[m -> [32m1986560[m bytes
+ conf/app.conf |    15 [32m+[m
+ data/m10.json |  7386 [32m++++++++++++++++[m
+ data/m11.json | 25530 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ data/m15.json | 12984 [32m++++++++++++++++++++++++++++[m
+ data/m17.json |  3939 [32m+++++++++[m
+ data/m3.json  |  9248 [32m++++++++++++++++++++[m
+ data/m4.json  |  3437 [32m++++++++[m
+ data/m5.json  |  5790 [32m+++++++++++++[m
+ data/m6.json  |  8628 [32m+++++++++++++++++++[m
+ data/m7.json  |  8520 [32m+++++++++++++++++++[m
+ data/m8.json  |  9435 [32m+++++++++++++++++++++[m
+ data/m9.json  |  3329 [32m++++++++[m
+ 13 files changed, 98241 insertions(+)

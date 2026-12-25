@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="/static/css/app.css"></head>
 <body>
 <header class="bar"><a class="brand" href="/">AeroPrep</a>
-<nav>{{if .Uid}}{{if .Admin}}<a href="/admin/reports">Reports</a>{{end}}<span>{{.Name}}</span><a href="/logout">Log out</a>{{else}}<a href="/login">Log in</a><a class="btn" href="/register">Create account</a>{{end}}</nav></header>
+<nav>{{if .Uid}}{{if .Admin}}<a href="/admin/reports">Reports</a>{{end}}<span>{{.Name}}<a href="/pass">All-access</a></span><a href="/logout">Log out</a>{{else}}<a href="/login">Log in</a><a class="btn" href="/register">Create account</a>{{end}}</nav></header>
 {{if .Flash}}<p class="flash" role="status">{{.Flash}}</p>{{end}}
 {{if and .Uid (not .Verified)}}<form method="post" action="/verify/resend" class="verify"><span>Please confirm your email address. We sent you a link.</span> <button class="linkbtn">Send it again</button></form>{{end}}
 <main>{{.LayoutContent}}</main>
