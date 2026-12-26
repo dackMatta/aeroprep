@@ -17,6 +17,7 @@ func (c *Auth) RegisterForm() { c.Data["Mode"] = "register"; c.TplName = "auth.t
 
 func (c *Auth) sign(u *models.User) {
 	c.SessionRegenerateID()
+	c.newLogin(u.Id)
 	c.SetSession("uid", u.Id)
 	c.SetSession("name", u.Name)
 	c.go_("/", "")

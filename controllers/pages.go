@@ -50,6 +50,7 @@ func (c *Home) Get() {
 	c.Data["Best"] = best
 	c.Data["Refs"] = hasRefs
 	c.summary(mods)
+	c.Data["Free"] = freeModules
 	c.TplName = "home.tpl"
 }
 
@@ -134,6 +135,7 @@ func (c *ModuleCtl) Get() {
 		}
 		c.Data["Saved"] = saved
 	}
+	c.access(m)
 	c.TplName = "module.tpl"
 }
 
@@ -143,9 +145,6 @@ type Ref struct{ Base }
 func (c *Ref) Get() {
 	c.need()
 	m := c.module()
-	if !models.HasAccess(c.uid(), m.Id) {
-		c.go_("/module/"+strconv.Itoa(m.Id), "Unlock this module to read its references.")
-	}
 	name := filepath.Base(c.GetString("f"))
 	if !strings.HasSuffix(strings.ToLower(name), ".pdf") {
 		c.Abort("404")

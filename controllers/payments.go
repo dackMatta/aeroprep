@@ -23,8 +23,11 @@ func (c *Pay) Post() {
 	if !userVerified(u) {
 		c.go_(back, "Please confirm your email before paying. We sent you a link when you registered.")
 	}
-	if models.HasAccess(u, m.Id) || len(refFiles(m)) == 0 {
+	if freeModules[m.Code] || models.HasAccess(u, m.Id) {
 		c.go_(back, "")
+	}
+	if web.BConfig.RunMode == "prod" && !payments.Live() {
+		c.go_(back, "Payments are not open yet.")
 	}
 	if hit("pay:"+strconv.Itoa(u), 5, 30*time.Minute) {
 		c.go_(back, "Too many payment attempts. Please wait a few minutes.")

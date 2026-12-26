@@ -20,6 +20,9 @@ type Topic struct {
 }
 
 func topicLabel(code, key string) string {
+	if key == "mistakes" {
+		return "My mistakes"
+	}
 	for _, t := range topicList[code] {
 		if t.Key == key {
 			return t.Label
@@ -246,13 +249,20 @@ func (c *Test) run(m *models.Module) *Run {
 func (c *Test) start(m *models.Module, topic string) *Run {
 	var qs []*models.Question
 	q := c.db.QueryTable("question").Filter("module_id", m.Id)
-	if topic != "" {
+	if topic == "mistakes" {
+		ids := c.mistakeIDs(m.Id)
+		if len(ids) == 0 {
+			c.go_("/module/"+strconv.Itoa(m.Id), "No mistakes to practise. Well done.")
+		}
+		q = q.Filter("id__in", ids)
+	} else if topic != "" {
 		q = q.Filter("topic", topic)
 	}
 	q.Limit(-1).All(&qs)
 	if len(qs) == 0 {
 		c.go_("/module/"+strconv.Itoa(m.Id), "This module has no questions yet.")
 	}
+	c.gate(m, topic)
 	rand.Shuffle(len(qs), func(i, j int) { qs[i], qs[j] = qs[j], qs[i] })
 	size := testSize(len(qs))
 	if topic == "" { // the full test follows the real exam length and spread
@@ -330,6 +340,7 @@ func (c *Test) scoreExam(r *Run) {
 
 func (c *Test) finishExam(r *Run, m *models.Module, timedOut bool) {
 	c.scoreExam(r)
+	c.markExam(r, m.Id)
 	r.Finished, r.TimedOut = true, timedOut
 	c.db.Insert(&models.Attempt{UserId: c.uid(), ModuleId: m.Id, Score: r.Score, Total: len(r.IDs)})
 	c.store(r)
@@ -415,8 +426,7 @@ func (c *Test) Show() {
 			c.SetSession("run", sr)
 			c.go_(clean, "")
 		} else if r == nil || r.Topic != topic {
-			c.start(m, topic)
-			c.go_(clean, "")
+			c.go_("/module/"+strconv.Itoa(m.Id), "")
 		}
 	}
 	c.expire(r, m)
@@ -589,7 +599,9 @@ func (c *Test) advance(r *Run, m *models.Module) {
 	r.Answered, r.Pick = false, -1
 	if r.I >= len(r.IDs) {
 		r.Finished = true
-		c.db.Insert(&models.Attempt{UserId: c.uid(), ModuleId: m.Id, Score: r.Score, Total: len(r.IDs)})
+		if r.Topic != "mistakes" {
+			c.db.Insert(&models.Attempt{UserId: c.uid(), ModuleId: m.Id, Score: r.Score, Total: len(r.IDs)})
+		}
 	}
 }
 
@@ -633,6 +645,7 @@ func (c *Test) Answer() {
 	} else {
 		r.Missed = append(r.Missed, Miss{Pos: r.I + 1, ID: q.Id, Pick: pick})
 	}
+	c.mark(m.Id, q.Id, pick == q.Answer)
 	c.store(r)
 	c.go_(back, "")
 }

@@ -1,32 +1,29 @@
 <a class="back" href="/">All modules</a>
 <h1><b class="code">{{.M.Code}}</b> {{.M.Title}}</h1>
 <p class="lead">{{.M.Summary}}</p>
-
 <section class="box"><h2>Test</h2>
-<p>{{.QCount}} questions. Pass mark 75%. Free.</p>
-{{if .Uid}}{{if .QCount}}
-<a class="btn" href="/test/{{.M.Id}}?start=1">Take the full test ({{.FullCount}} questions)</a>{{with index .Saved ""}}<em class="badge">In progress {{.Done}}/{{.Total}}</em>{{end}}
-<p><small>The full test is timed: 75 seconds per question, like the real exam.</small></p>
-{{if ne .FullCount .QCount}}<p><small>The full test has {{.FullCount}} questions, the same length as the real exam, picked at random from a bank of {{.QCount}} and spread across the sub-modules in line with the syllabus. Every attempt is different.</small></p>{{end}}
-{{if .Topics}}<h3>Or practise a sub-module</h3>
-<ul class="subs">{{range .Topics}}{{$k := .Key}}<li>
-<a href="/test/{{$.M.Id}}?start=1&topic={{$k}}"><span>{{.Label}}</span>{{with index $.Saved $k}}<em class="badge">In progress {{.Done}}/{{.Total}}</em>{{end}}<small>{{if ne .Take .Count}}{{.Take}} of {{.Count}}{{else}}{{.Count}}{{end}} questions</small></a></li>{{end}}</ul>{{end}}
-{{else}}<p>Questions for this module are being added.</p>{{end}}{{else}}<a class="btn" href="/login">Log in to take the test</a>{{end}}
-{{if .Attempts}}<h3>Your recent attempts</h3><ul class="att">{{range .Attempts}}<li>{{.Score}} of {{.Total}}<span>{{.Created.Format "2 Jan 2006"}}</span></li>{{end}}</ul>{{end}}
-</section>
-
-<section class="box"><h2>References</h2>
-{{if not .Refs}}<p>References for this module are being prepared.</p>
-{{else if .Owned}}
-{{range .Refs}}<details class="ref"><summary>{{.Title}}</summary>
-<p><a href="/ref/{{$.M.Id}}?f={{.File}}" target="_blank" rel="noopener">Open in a new tab</a></p>
-<iframe class="pdf" src="/ref/{{$.M.Id}}?f={{.File}}" title="{{.Title}}" loading="lazy"></iframe>
-</details>{{end}}
+{{if not .Uid}}<a class="btn" href="/login">Log in to take a test</a>
 {{else}}
-<ul class="locked">{{range .Refs}}<li>{{.Title}}</li>{{end}}</ul>
-{{if .Uid}}<p>One-off access to all references in this module for KES {{.M.Price}}. You will get an M-Pesa prompt on your phone.</p>
-<form method="post" action="/pay/{{.M.Id}}"><label>M-Pesa number<input name="phone" placeholder="0712 345 678" inputmode="tel" required></label><button>Pay KES {{.M.Price}} and unlock</button></form>
-{{if .Pending}}<p>A payment is waiting for your PIN. Refresh this page once you have approved it.</p>{{end}}
-{{else}}<a class="btn" href="/login">Log in to unlock</a>{{end}}
+{{if .Free}}<p>Free module: unlimited attempts.</p>{{else if .Unlocked}}<p>Unlocked: unlimited attempts.</p>{{else}}<p>Free: <b>1 full test</b> and <b>3 attempts on each sub-module</b>.</p>{{end}}
+{{if .QCount}}
+{{$full := index .Saved ""}}
+{{if or .Unlocked $full (gt (index .Left "") 0)}}<a class="btn" href="/test/{{.M.Id}}?start=1">Full test ({{.FullCount}} questions)</a>{{with $full}}<em class="badge">In progress {{.Done}}/{{.Total}}</em>{{end}}
+{{else}}<p><em class="badge">Free full test used</em></p>{{end}}
+{{if .Mistakes}}<p>{{if .Unlocked}}<a class="btn ghost" href="/test/{{.M.Id}}?start=1&topic=mistakes">Practise my mistakes ({{.Mistakes}})</a>{{else}}<small>Unlock to practise your {{.Mistakes}} mistakes.</small>{{end}}</p>{{end}}
+{{if .Topics}}<h3>Sub-modules</h3>
+<ul class="subs">{{range .Topics}}{{$k := .Key}}{{$s := index $.Saved $k}}{{$n := index $.Left $k}}<li>
+{{if or $.Unlocked $s (gt $n 0)}}<a href="/test/{{$.M.Id}}?start=1&topic={{$k}}"><span>{{.Label}}</span>{{with $s}}<em class="badge">In progress {{.Done}}/{{.Total}}</em>{{end}}<small>{{if not $.Unlocked}}{{$n}} of 3 left, {{end}}{{.Take}} questions</small></a>
+{{else}}<a href="#unlock"><span>{{.Label}}</span><small>Locked</small></a>{{end}}</li>{{end}}</ul>{{end}}
+{{else}}<p>Questions are being added.</p>{{end}}
+{{if not .Unlocked}}<div id="unlock"><h3>Unlock this module</h3>
+<form method="post" action="/pay/{{.M.Id}}"><label>M-Pesa number<input name="phone" inputmode="tel" placeholder="0712 345 678" required></label><button>Unlock for KES {{.M.Price}}</button></form>
+<p><a href="/pass">Or get every module with one pass</a></p>
+{{if .Pending}}<p>A payment is waiting for your PIN. Refresh once you have approved it.</p>{{end}}</div>{{end}}
+{{if .Attempts}}<h3>Recent attempts</h3><ul class="att">{{range .Attempts}}<li>{{.Score}} of {{.Total}}<span>{{.Created.Format "2 Jan 2006"}}</span></li>{{end}}</ul>{{end}}
 {{end}}
+</section>
+<section class="box"><h2>References</h2>
+{{if not .Refs}}<p>References are being prepared.</p>
+{{else if .Uid}}{{range .Refs}}<details class="ref"><summary>{{.Title}}</summary><p><a href="/ref/{{$.M.Id}}?f={{.File}}" target="_blank" rel="noopener">Open in a new tab</a></p><iframe class="pdf" src="/ref/{{$.M.Id}}?f={{.File}}" title="{{.Title}}" loading="lazy"></iframe></details>{{end}}
+{{else}}<a class="btn" href="/login">Log in to read them</a>{{end}}
 </section>

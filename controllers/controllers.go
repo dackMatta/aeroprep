@@ -67,6 +67,7 @@ type Base struct {
 
 func (c *Base) Prepare() {
 	c.db = orm.NewOrm()
+	c.singleLogin()
 	c.Layout = "layout.tpl"
 	uid := c.uid()
 	c.Data["Uid"] = uid
